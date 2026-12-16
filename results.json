@@ -1,0 +1,59 @@
+{
+ "by_stage_mean": {
+  "Foundation": 7.592274678111588,
+  "Frame": 15.982832618025752,
+  "Walls & masonry": 31.549356223175966,
+  "Networks & utilities": 21.896995708154506,
+  "Facade & finishing": 15.227467811158798,
+  "Acceptance": 6.901287553648069
+ },
+ "pair1": {
+  "n_projects": 233,
+  "mean_walls": 31.5,
+  "mean_others": 13.5,
+  "mean_diff": 18.0,
+  "ci95": [
+   13.6,
+   22.5
+  ],
+  "t": 8.0,
+  "p_t": 3.167378149097334e-14,
+  "p_wilcoxon": 1.7778475717186173e-24
+ },
+ "pair2": {
+  "n_west": 42,
+  "n_other": 191,
+  "share_west": 28.6,
+  "share_other": 17.3,
+  "diff_pp": 11.3,
+  "chi2": 2.82,
+  "p_chi2": 0.09320558367901155,
+  "p_fisher_greater": 0.07522562102732674,
+  "min_expected": 8.1,
+  "median_slip_west": 73.0,
+  "median_slip_other": 60.0
+ },
+ "project_slip": {
+  "median_all": 61.0,
+  "share_gt150_all": 19.3
+ },
+ "log": {
+  "raw_rows": 1467,
+  "after_dedup": 1446,
+  "bad_floors": 4,
+  "bad_planned": 2,
+  "bad_actual": 8,
+  "floors_left_missing": 0,
+  "planned_recovered": 2,
+  "planned_left_missing": 0,
+  "actual_missing_rows": 8,
+  "material_missing": 57,
+  "permit_missing": 43,
+  "projects_total": 241,
+  "projects_complete": 233,
+  "overrun_above_fence": 114,
+  "overrun_max": 365.0,
+  "clean_rows": 1446,
+  "clean_cols": 17
+ }
+}

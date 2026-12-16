@@ -1,0 +1,18 @@
+name,meaning,type,unit,allowed_range,missing_value_code
+record_id,Row ID in the raw file,text,-,R00000..,none
+project_id,Anonymous project label (simulated),text,-,BIP-001..BIP-241,none
+city,City of the project,categorical,-,"Astana, Almaty, Shymkent, Atyrau, Aktobe, Karaganda, Aktau",none
+region_group,"West = Atyrau, Aktobe, Aktau; Other = rest",categorical,-,West/Other,none
+segment,Market segment,categorical,-,Economy/Comfort/Business,none
+floors,Number of floors (one value per project),integer,floors,9..25,recovered from the project's other rows
+apartments,Number of apartments (one value per project),integer,apartments,54..250,recovered from the project's other rows; raw codes ''/N/A/-999
+planned_start,Planned start date of the stage,date,YYYY-MM-DD,2022-07-01..2026-06-30,none
+stage_no,Order of the stage,integer,-,1..6,none
+stage_name,"Foundation, Frame, Walls & masonry, Networks & utilities, Facade & finishing, Acceptance",categorical,-,6 values,none
+planned_days,Planned stage duration,numeric,days,30..400,2 impossible values recovered from peers with same floors and stage
+actual_days,Actual stage duration,numeric,days,1..3000,"empty (NaN) for 8 impossible values (-45, 99999); project then excluded from project-level tests"
+overrun_days,actual_days - planned_days (negative = early). TARGET for H0 pair 1,numeric,days,-10..400,empty where actual_days is empty
+material_delay_days,"Days of the overrun attributed to material supply (concrete, blocks)",numeric,days,0..300,"empty (NaN), codes ''/N/A/-999; not used in tests"
+permit_wait_days,Days of the overrun attributed to permits / utility connection / acceptance,numeric,days,0..300,"empty (NaN), codes ''/N/A/-999; not used in tests"
+project_slip_days,"Sum of the six stage overruns of the project, same value on its 6 rows",numeric,days,-60..1000,empty if any stage of the project is missing
+slip_gt_150,1 if project_slip_days > 150 (beyond the 5-month window). TARGET for H0 pair 2,binary,0/1,"0,1",empty if project_slip_days is empty

@@ -1,0 +1,1468 @@
+record_id,project_id,city,segment,floors,apartments,planned_start,stage_no,stage_name,planned_days,actual_days,material_delay_days,permit_wait_days
+R01022,BIP-171,Astana,Comfort,10,80,2023-09-21,3,Walls & masonry,100,151,26,2
+R00148,BIP-025,Astana,Economy,18,144,2024-12-10,5,Facade & finishing,154,158,3,2
+R00217,BIP-037,Atyrau,Comfort,19,152,2023-07-05,2,Каркас,228,228,2,1
+R00495,BIP-083,Karaganda,комфорт,18,126,2024-02-13,4,networks,88,119,2,21
+R00324,BIP-055,Nur-Sultan,Business,15,150,28/06/2023,1,Фундамент,90,80,2,1
+R01304,BIP-218,Atyrau,Economy,10,90,31/08/2023,3,walls,100,132,14,0
+R00384,BIP-065,Нур-Султан,комфорт,17,136,2023-07-29,1,Foundation,94,147,3,0
+R00394,BIP-066,Almaty,Business,20,180,2024-06-21,5,Facade & finishing,160,175,N/A,2
+R00352,BIP-059,Karaganda,Economy,21,168,2024-11-03,5,Facade & finishing,163,5.77 мес,2,1
+R00666,BIP-112,Astana,Economy,13,91,02.12.2022,1,Фундамент,86,114,0,0
+R01026,BIP-172,Almaty,Business,13,104,05.01.2024,1,Foundation,86,101,3,0
+R00333,BIP-056,Astana,Economy,15,120,2024-10-04,4,Networks & utilities,85,101,3,11
+R01184,BIP-198,Shymkent,бизнес,17,170,24.08.2024,3,Кладка стен,156,217,43,2
+R00039,BIP-007,Astana,Comfort,16,144,2023-12-17,4,networks,86,147,0,21
+R00828,BIP-139,Aktobe,Comfort,17,153,2022-09-23,1,Foundation,94,98,0,1
+R00954,BIP-160,Astana,Business,10,90,2023-11-15,1,Фундамент,80,82,3,2
+R00323,BIP-054,Shymkent,Economy,21,189,24.09.2024,6,Acceptance,30,32,2,1
+R00531,BIP-089,Astana,Comfort,17,153,2024-07-27,4,Networks & utilities,87,125,3,16
+R00780,BIP-131,Almaty,Business,17,102,02/12/2023,1,Foundation,94,108,0,0
+R00404,BIP-068,Almaty,Business,10,100,2024-03-11,3,Walls & masonry,100,119,14,0
+R00844,BIP-141,Aktobe,Comfort,14,112,2024-06-27,5,Facade & finishing,142,145,3,2
+R00508,BIP-085,Aktobe,Economy,16,160,2024-07-23,5,Фасад и отделка,148,349,0,0
+R00937,BIP-157,Шымкент,эконом,24,168,24/01/2024,2,Frame,288,307,8,1
+R00712,BIP-119,Atyrau,Economy,15,120,2023-12-21,5,Facade & finishing,145,156,0,1
+R00059,BIP-010,Atyrau,Comfort,17,102,2025-11-05,6,Acceptance,30,32,0,1
+R00122,BIP-021,Astana,Comfort,11,66,07/05/2023,3,Walls & masonry,108,120,8,1
+R01097,BIP-183,Almaty,Comfort,14,98,2024-04-04,6,Приёмка,30,21,1,2
+R00824,BIP-138,Almaty,Comfort,19,133,23.12.2023,3,Walls & masonry,172,232,35,0
+R00912,BIP-153,Shymkent,Economy,20,120,06.11.2022,1,Foundation,100,113,1,0
+R00326,BIP-055,Astana,Business,15,150,2024-03-24,3,Walls & masonry,140,137,0,0
+R00267,BIP-045,Almaty,комфорт,14,112,24.12.2023,4,Networks & utilities,84,108,3,8
+R01087,BIP-182,Almaty,Comfort,12,120,02/04/2024,2,Frame,144,171,16,2
+R00910,BIP-152,Shymkent,Economy,14,126,2024-06-08,5,Facade & finishing,142,160,3,1
+R01056,BIP-177,Шымкент,Economy,14,126,23/02/2023,1,Foundation,88,95,1,2
+R00764,BIP-128,Aktau,Economy,18,144,30/08/2024,3,Walls & masonry,164,216,21,2
+R00689,BIP-115,Almaty,Economy,19,114,2025-06-16,6,acceptance,30,35,1,3
+R00317,BIP-053,Almaty,Economy,14,112,2025-02-16,6,Приёмка,30,1.0 мес,0,1
+R00552,BIP-093,Atyrau,Comfort,16,144,09/07/2022,1,Foundation,92,85 дн,0,0
+R00532,BIP-089,Nur-Sultan,Comfort,17,153,22.10.2024,5,Facade & finishing,151,165,3,1
+R01325,BIP-221,Karaganda,Comfort,18,108,03.11.2025,6,Acceptance,30,41,1,4
+R01244,BIP-208,Shymkent,Comfort,14,98,2024-08-08,3,Walls & masonry,132,136,2,1
+R01061,BIP-177,Shymkent,Economy,14,126,29.10.2024,6,acceptance,30,35,2,3
+R00865,BIP-145,Karaganda,Business,15,135,30.06.2023,2,Frame,180,229,24,2
+R00890,BIP-149,Almaty,Comfort,22,198,25/05/2024,3,walls,196,195,3,2
+R01245,BIP-208,Шымкент,Comfort,14,98,2024-12-18,4,Инженерные сети,84,87,1,2
+R01344,BIP-225,Шымкент,Comfort,15,150,2023-03-10,1,Фундамент,90,96,1,0
+R00458,BIP-077,Almaty,Comfort,18,162,14.06.2024,3,Кладка стен,164,168,3,1
+R00258,BIP-044,ALMATY,эконом,14,112,25/09/2023,1,Фундамент,88,81,2,1
+R00160,BIP-027,Astana,Comfort,9,72,02/11/2023,5,finishing,127,123,3,0
+R01376,BIP-230,Astana,Business,13,78,10/08/2024,3,Walls & masonry,124,135,8,2
+R00716,BIP-120,Almaty,бизнес,20,200,11.06.2024,3,Walls & masonry,180,217,25,2
+R00626,BIP-105,Atyrau,Comfort,19,152,2023-08-30,3,Walls & masonry,172,170,1,0
+R00637,BIP-107,астана,Comfort,18,162,2024-04-20,2,Frame,216,296,55,-999
+R00916,BIP-153,Shymkent,эконом,20,120,2024-07-08,5,Фасад и отделка,160,178,0,0
+R00166,BIP-028,Almaty,комфорт,13,130,30.10.2023,5,Facade & finishing,139,141,3,0
+R00222,BIP-038,Astana,Economy,15,150,2022-09-29,1,Foundation,90,90,2,0
+R00900,BIP-151,Karaganda,Comfort,21,210,2023-11-10,1,Foundation,102,101,1,1
+R00002,BIP-001,Almaty,Economy,18,162,2023-06-23,3,Walls & masonry,164,356,127,2
+R00429,BIP-072,Shymkent,Comfort,19,114,2025-03-22,4,Networks & utilities,89,96,3,5
+R00051,BIP-009,Atyrau,Business,13,91,24.11.2024,4,Networks & utilities,83,81,3,1
+R01182,BIP-198,Шымкент,Business,17,170,2023-10-31,1,Foundation,94,96,3,0
+R00587,BIP-098,Karaganda,Business,25,250,2026-04-20,6,Acceptance,30,60,0,21
+R00131,BIP-022,алматы ,Economy,23,230,30.06.2025,6,Acceptance,30,32,0,1
+R01339,BIP-224,Almaty,Comfort,19,114,14/10/2022,2,Frame,228,224,0,0
+R00765,BIP-128,Aktau,Economy,18,144,10.02.2025,4,Networks & utilities,88,119,1,12
+R00894,BIP-150,ASTANA ,Comfort,21,210,2023-09-04,1,Foundation,102,107,1,1
+R00572,BIP-096,Karaganda,Business,19,190,2023-06-01,3,Кладка стен,172,170,0,2
+R00655,BIP-110,Shymkent,комфорт,14,140,30.07.2023,2,Монолит,168,203,20,1
+R00674,BIP-113,Karaganda,Comfort,13,78,2024-08-12,3,Walls & masonry,124,152,14,2
+R00611,BIP-102,Almaty,Comfort,9,81,16/02/2025,6,Acceptance,30,27,1,1
+R00800,BIP-134,Shymkent,Comfort,11,88,2023-08-18,3,Walls & masonry,108,98,0,1
+R00301,BIP-051,Нур-Султан,Comfort,9,90,2023-06-01,2,Frame,108,112,3,0
+R00489,BIP-082,Karaganda,Comfort,20,160,27/09/2024,4,Networks & utilities,90,102,0,7
+R01230,BIP-206,Aktobe,Economy,9,63,2023-01-13,1,Foundation,78,82,0,2
+R00367,BIP-062,Shymkent,Comfort,24,144,09.04.2023,2,Каркас,288,291,2,1
+R01314,BIP-220,Shymkent,Business,10,60,2022-12-10,1,Фундамент,80,101,3,1
+R01209,BIP-202,Shymkent,Comfort,14,126,2023-08-21,4,Networks & utilities,84,93,0,5
+R00584,BIP-098,Karaganda,Business,25,250,16/12/2024,3,Кладка стен,220,252,25,2
+R00055,BIP-010,Atyrau,Comfort,17,102,17.03.2024,2,Каркас,204,215,6,1
+R00005,BIP-001,Almaty,Economy,18,162,2024-08-02,6,Acceptance,30,37 дн,0,4
+R00705,BIP-118,ASTANA ,Comfort,17,136,27/02/2025,4,Networks & utilities,87,99,1,5
+R00514,BIP-086,Актобе,Comfort,19,152,2025-04-30,5,finishing,157,161,0,-999
+R01406,BIP-235,Atyrau,Comfort,19,171,2023-12-08,3,Walls & masonry,172,6.1 мес,5,1
+R00247,BIP-042,Astana,Business,18,108,2023-05-09,2,Frame,216,295,60,0
+R00304,BIP-051,Astana,Comfort,9,90,06.03.2024,5,Фасад и отделка,127,133,3,1
+R00437,BIP-073,алматы ,Comfort,16,128,27.01.2025,6,Acceptance,30,37,2,4
+R00880,BIP-147,Karaganda,Economy,19,133,24.02.2025,5,Facade & finishing,157,180,1,0
+R00639,BIP-107,Нур-Султан,Comfort,18,162,05.05.2025,4,Networks & utilities,88,128,2,22
+R01107,BIP-185,Shymkent,комфорт,13,91,2024-11-16,4,Networks & utilities,83,92,1,3
+R01175,BIP-196,ALMATY,Comfort,18,108,17.12.2025,6,Acceptance,30,41,2,4
+R00805,BIP-135,Almaty,Economy,17,119,2023-01-02,2,Frame,204,217,7,2
+R01407,BIP-235,Atyrau,Comfort,19,171,28.05.2024,4,Networks & utilities,89,85,3,0
+R00965,BIP-161,Шымкент,Comfort,19,133,09.09.2025,6,Acceptance,30,37,1,3
+R01006,BIP-168,Astana,комфорт,15,120,2024-10-01,5,Facade & finishing,145,141,0,1
+R01133,BIP-189,Astana,Economy,19,190,2025-06-17,6,Acceptance,30,39,1,5
+R01345,BIP-225,Shymkent,Comfort,15,150,08.06.2023,2,Каркас,180,180,0,0
+R00610,BIP-102,Almaty,Comfort,9,81,12.10.2024,5,Фасад и отделка,127,126,0,1
+R01215,BIP-203,ASTANA ,Comfort,16,128,13.05.2024,4,Networks & utilities,86,129,N/A,22
+R00917,BIP-153,Shymkent,Economy,20,120,15.12.2024,6,Acceptance,30,39,3,4
+R00704,BIP-118,Astana,Comfort,17,136,2024-09-24,3,Кладка стен,156,151,3,1
+R00796,BIP-133,Atyrau,Economy,23,184,2024-12-20,5,Facade & finishing,169,172,1,0
+R01114,BIP-186,алматы ,Comfort,13,104,2025-04-17,5,Facade & finishing,139,152,1,1
+R01156,BIP-193,Astana,Comfort,15,120,2025-01-06,5,finishing,145,141,0,2
+R01377,BIP-230,Astana,Business,13,78,12.12.2024,4,Networks & utilities,83,84,2,1
+R00259,BIP-044,ALMATY,эконом,14,112,22.12.2023,2,Frame,168,169,1,0
+R01171,BIP-196,Almaty,Comfort,18,108,2024-04-04,2,Frame,216,258,23,2
+R00471,BIP-079,Almaty,Economy,18,144,2025-04-14,4,networks,88,90,0,1
+R01435,BIP-240,Karaganda,бизнес,18,180,14/05/2023,2,Frame,216,228,6,0
+R00390,BIP-066,ALMATY,Business,20,N/A,2022-10-20,1,Foundation,100,113,0,2
+R00997,BIP-167,Шымкент,Comfort,10,100,2022-12-17,2,Frame,120,129,5,2
+R00870,BIP-146,алматы ,Business,15,150,2022-07-28,1,Foundation,90,87,0,0
+R01004,BIP-168,ASTANA ,Comfort,15,120,19.02.2024,3,Walls & masonry,140,130,0,0
+R00461,BIP-077,Almaty,Comfort,18,162,25/07/2025,6,acceptance,30,34,2,2
+R01255,BIP-210,Astana,Economy,18,180,16/12/2022,2,Монолит,216,213,3,0
+R00257,BIP-043,Astana,бизнес,12,84,2024-04-03,6,Acceptance,30,56,3,14
+R00977,BIP-163,Almaty,Comfort,19,152,07/08/2025,6,Acceptance,30,39,0,4
+R00767,BIP-128,Aktau,Economy,18,144,10.10.2025,6,Acceptance,30,46,3,10
+R01074,BIP-180,Atyrau,Economy,15,120,28.06.2023,1,Foundation,90,86,0,0
+R00618,BIP-104,Astana,Comfort,20,140,02.10.2023,1,Foundation,100,102,0,2
+R01260,BIP-211,Актау,эконом,19,114,26/12/2022,1,Foundation,98,104 дн,1,2
+R00196,BIP-033,Shymkent,комфорт,11,77,2024-11-10,5,Facade & finishing,133,138,1,2
+R01222,BIP-204,Astana,эконом,11,99,14.07.2024,5,Фасад и отделка,133,132,0,2
+R00762,BIP-128,Актау,Economy,18,144,2023-10-23,1,Foundation,96,106,3,N/A
+R00080,BIP-014,астана,Comfort,18,144,05.09.2023,3,Walls & masonry,164,265,79,0
+R01400,BIP-234,Nur-Sultan,Business,19,114,2023-11-03,3,Кладка стен,172,162,3,0
+R00570,BIP-096,Karaganda,Business,19,190,10/07/2022,1,Foundation,98,103,2,1
+R00211,BIP-036,Karaganda,Economy,10,60,04/09/2023,2,Frame,120,110,0,1
+R00896,BIP-150,Нур-Султан,Comfort,21,210,2024-08-23,3,Кладка стен,188,240,39,2
+R00706,BIP-118,Нур-Султан,комфорт,17,136,2025-05-25,5,Facade & finishing,151,141,2,2
+R01221,BIP-204,Astana,Economy,11,99,2024-04-24,4,Networks & utilities,81,99,1,7
+R00544,BIP-091,Astana,бизнес,17,170,2025-07-04,5,Facade & finishing,151,168,2,0
+R00760,BIP-127,Astana,Economy,15,135,2024-03-10,5,Facade & finishing,145,149,3,2
+R01374,BIP-230,Astana,Business,13,78,12.12.2023,1,Foundation,86,81,1,2
+R01289,BIP-215,Almaty,Business,14,84,2024-05-09,6,Acceptance,30,35,0,2
+R00575,BIP-096,Karaganda,Business,19,190,23/07/2024,6,Приёмка,30,29,0,0
+R00006,BIP-002,Almaty,Business,9,63,2023-03-01,1,Foundation,78,79,2,1
+R00891,BIP-149,Almaty,Comfort,22,198,07.12.2024,4,Networks & utilities,92,93,1,0
+R00934,BIP-156,Nur-Sultan,Comfort,12,120,2024-07-08,5,Facade & finishing,136,166,3,2
+R00236,BIP-040,Nur-Sultan,Business,16,128,2023-11-13,3,Walls & masonry,148,175,20,0
+R00021,BIP-004,Almaty,Business,12,96,2024-08-17,4,Networks & utilities,82,96,3,5
+R01370,BIP-229,Нур-Султан,Business,15,120,20.05.2023,3,walls,140,144,3,2
+R01357,BIP-227,Алматы,Comfort,9,81,2023-08-16,2,Каркас,108,109,0,0
+R01321,BIP-221,Karaganda,Comfort,18,108,2024-02-20,2,Frame,216,243,17,N/A
+R01445,BIP-241,Atyrau,комфорт,11,99,25.06.2025,6,Acceptance,30,38,2,5
+R00295,BIP-050,Almaty,Comfort,9,72,2022-09-26,2,Монолит,108,115,4,2
+R00477,BIP-080,Atyrau,Comfort,16,112,09/11/2024,4,Networks & utilities,86,108,3,10
+R00114,BIP-020,Aktobe,Economy,15,90,20.10.2023,1,Foundation,90,90 дн,3,1
+R01122,BIP-188,Aktau,Comfort,14,112,17.01.2024,1,Фундамент,88,83,3,0
+R01002,BIP-168,Astana,Comfort,15,120,25.05.2023,1,Фундамент,90,92,1,0
+R01082,BIP-181,Almaty,Business,15,135,2024-09-09,3,walls,140,153,6,2
+R00425,BIP-071,Караганда,Comfort,16,96,2025-06-06,6,Acceptance,30,35,2,3
+R00617,BIP-103,Shymkent,Economy,10,60,26.01.2025,6,Acceptance,30,30,0,0
+R00185,BIP-031,Актобе,Business,19,190,25/12/2025,6,Приёмка,30,27,N/A,1
+R00271,BIP-046,Aktobe,эконом,21,210,26.01.2023,2,Frame,252,280,12,2
+R01169,BIP-195,Atyrau,Economy,18,108,2024-08-21,6,Acceptance,30,37,3,2
+R00854,BIP-143,алматы ,Comfort,14,112,26/06/2024,3,Walls & masonry,132,142,5,2
+R00216,BIP-037,Atyrau,Comfort,19,152,2023-03-29,1,Foundation,98,94,1,2
+R00614,BIP-103,Shymkent,Economy,10,60,2024-03-22,3,Walls & masonry,100,116,-999,2
+R01041,BIP-174,Актобе,Business,21,210,26.12.2024,4,networks,91,95,1,2
+R00053,BIP-009,Atyrau,Business,13,91,2025-07-04,6,Acceptance,30,38,1,4
+R00866,BIP-145,Караганда,Business,15,135,2023-12-27,3,walls,140,148,5,0
+R00904,BIP-151,Karaganda,Comfort,21,210,04.08.2025,5,Facade & finishing,163,164,2,2
+R00231,BIP-039,алматы ,комфорт,14,84,03/06/2024,4,Networks & utilities,84,87,1,1
+R00034,BIP-006,алматы ,комфорт,20,180,2025-09-11,5,finishing,160,182 дн,N/A,2
+R00135,BIP-023,Astana,Economy,22,198,2024-11-16,4,Networks & utilities,92,119,0,18
+R00356,BIP-060,Almaty,эконом,16,160,08/05/2023,3,walls,148,167,13,1
+R00057,BIP-010,Атырау,Comfort,17,102,12.03.2025,4,Networks & utilities,87,96,2,4
+R01418,BIP-237,ASTANA ,Business,9,72,2023-12-16,3,walls,92,102,6,1
+R01257,BIP-210,Astana,Economy,18,180,2023-12-31,4,Networks & utilities,88,90,2,N/A
+R00132,BIP-023,Нур-Султан,Economy,22,198,02.05.2023,1,Foundation,104,109,0,2
+R00683,BIP-114,Almaty,Comfort,17,102,2025-12-13,6,Acceptance,30,35,1,2
+R00456,BIP-077,Almaty,Comfort,18,162,07.08.2023,1,Фундамент,96,109,2,0
+R00485,BIP-081,Almaty,Economy,14,84,31.07.2024,6,acceptance,30,37,-999,5
+R01096,BIP-183,Almaty,Comfort,14,98,14.11.2023,5,Facade & finishing,142,138,3,2
+R01353,BIP-226,Atyrau,Business,13,117,2024-02-13,4,Networks & utilities,83,84,3,1
+R00672,BIP-113,Karaganda,комфорт,13,78,14.12.2023,1,Foundation,86,93,2,1
+R01140,BIP-191,Almaty,Comfort,12,120,07.09.2022,1,Фундамент,84,91,3,0
+R01292,BIP-216,Almaty,Comfort,15,150,13/05/2023,3,Walls & masonry,140,297,86,1
+R01311,BIP-219,астана,Economy,17,102,22/08/2024,4,Инженерные сети,87,98,2,6
+R01085,BIP-181,Almaty,Business,15,135,14.09.2025,6,Acceptance,30,39,0,4
+R00313,BIP-053,ALMATY,эконом,14,112,2023-09-09,2,Каркас,168,167,0,2
+R01080,BIP-181,Алматы,Business,15,135,2023-12-14,1,Фундамент,90,97,1,1
+R00784,BIP-131,Almaty,Business,17,102,26.05.2025,5,Facade & finishing,151,185,2,-999
+R01202,BIP-201,Almaty,Economy,17,119,2023-05-12,3,Walls & masonry,156,229,48,0
+R00108,BIP-019,Almaty,эконом,9,81,2023-06-05,1,Foundation,78,83,1,1
+R00557,BIP-093,Atyrau,Comfort,16,144,05/05/2024,6,Acceptance,30,33,3,1
+R00109,BIP-019,Almaty,Economy,9,81,2023-08-22,2,Frame,108,125,10,2
+R01402,BIP-234,Nur-Sultan,Business,19,114,21/07/2024,5,Фасад и отделка,157,155,2,0
+R00660,BIP-111,Shymkent,Business,10,100,12/12/2022,1,Foundation,80,166,0,0
+R00837,BIP-140,Astana,эконом,12,108,2023-07-29,4,Networks & utilities,82,106,2,14
+R00072,BIP-013,Astana,бизнес,18,126,01.08.2022,1,Foundation,96,97,2,2
+R00582,BIP-098,Karaganda,Business,25,250,02.11.2023,1,Foundation,110,124,2,2
+R00849,BIP-142,Astana,бизнес,14,126,2023-11-04,4,Networks & utilities,84,85,0,0
+R01086,BIP-182,Almaty,Comfort,12,120,09/01/2024,1,Foundation,84,98,0,2
+R00480,BIP-081,Almaty,Economy,14,84,25.11.2022,1,Фундамент,88,105,1,1
+R00516,BIP-087,Almaty,Economy,16,112,23.10.2022,1,Фундамент,92,99,1,1
+R00971,BIP-162,Astana,Comfort,18,126,16/11/2025,6,acceptance,30,1.8 мес,2,16
+R00732,BIP-123,Karaganda,Comfort,13,117,2023-08-20,1,Foundation,86,2.97 мес,0,0
+R01023,BIP-171,астана,Comfort,10,80,2023-12-30,4,Инженерные сети,80,126,3,18
+R01163,BIP-194,Astana,Comfort,19,114,2025-07-17,6,Acceptance,30,41,2,4
+R01394,BIP-233,Shymkent,комфорт,16,144,2024-11-02,3,Walls & masonry,148,183,19,1
+R00321,BIP-054,Шымкент,Economy,21,189,2024-01-14,4,Networks & utilities,91,103,1,6
+R00180,BIP-031,Актобе,Business,19,190,12/12/2023,1,Foundation,98,94,3,0
+R01284,BIP-215,Almaty,Business,14,84,2022-09-03,1,Foundation,88,90,1,0
+R00663,BIP-111,Шымкент,Business,10,100,08/10/2023,4,Инженерные сети,80,94,1,6
+R01217,BIP-203,Nur-Sultan,комфорт,16,128,2025-01-02,6,Acceptance,30,51,0,14
+R01123,BIP-188,Актау,Comfort,14,112,14.04.2024,2,Frame,168,173,4,1
+R01355,BIP-226,Atyrau,Business,13,117,22/09/2024,6,acceptance,30,35,2,3
+R00998,BIP-167,Shymkent,Comfort,10,100,2023-04-16,3,Walls & masonry,100,126,12,0
+R00601,BIP-101,Алматы,Comfort,14,140,2023-01-26,2,Монолит,168,191,16,0
+R00903,BIP-151,Karaganda,Comfort,21,210,05/05/2025,4,Networks & utilities,91,101,3,6
+R00077,BIP-013,Astana,Business,18,126,2024-07-19,6,Acceptance,30,33,2,2
+R00010,BIP-002,Алматы,Business,9,63,2024-02-21,5,Facade & finishing,127,148,2,1
+R00170,BIP-029,Astana,Comfort,13,130,21/09/2023,3,Walls & masonry,124,177,42,2
+R01071,BIP-179,Astana,Comfort,11,88,2024-01-02,4,Networks & utilities,81,93,1,6
+R01173,BIP-196,Almaty,Comfort,18,108,2025-04-19,4,networks,88,178,2,44
+R01234,BIP-206,Актобе,Economy,9,63,2024-01-05,5,Facade & finishing,127,148,0,0
+R01117,BIP-187,Almaty,Economy,11,66,2024-02-29,2,Frame,132,145,7,2
+R00344,BIP-058,Shymkent,комфорт,16,96,2024-10-22,3,Walls & masonry,148,152,3,2
+R00435,BIP-073,Almaty,комфорт,16,128,07/06/2024,4,Networks & utilities,86,93,3,3
+R00358,BIP-060,Алматы,Economy,16,160,2023-12-28,5,Facade & finishing,148,151,3,1
+R01035,BIP-173,Shymkent,Comfort,16,160,2024-12-04,4,Networks & utilities,86,113,3,17
+R01112,BIP-186,Almaty,Comfort,13,104,2024-09-22,3,Walls & masonry,124,146,14,1
+R00673,BIP-113,Karaganda,Comfort,13,78,2024-03-09,2,Каркас,156,99999,12,1
+R01058,BIP-177,Shymkent,Economy,14,126,06.11.2023,3,Кладка стен,132,145,7,0
+R00813,BIP-136,Актобе,Comfort,12,84,2023-06-17,4,Networks & utilities,82,117,2,23
+R01237,BIP-207,Нур-Султан,Comfort,10,80,14.08.2023,2,Каркас,120,117,1,2
+R00989,BIP-165,Shymkent,Comfort,200,153,2025-05-26,6,Приёмка,30,40,2,6
+R00309,BIP-052,ALMATY,комфорт,21,168,24/07/2025,4,networks,91,87,1,2
+R00145,BIP-025,Astana,эконом,18,144,30.08.2023,2,Frame,216,218 дн,1,0
+R00695,BIP-116,Astana,бизнес,14,84,29.04.2025,6,acceptance,30,25,1,1
+R00060,BIP-011,Karaganda,Business,200,133,05.09.2023,1,Foundation,98,93,3,1
+R00475,BIP-080,Atyrau,Comfort,16,112,2023-12-05,2,Frame,192,199,5,1
+R00901,BIP-151,Karaganda,Comfort,21,210,2024-02-20,2,Frame,252,254,1,0
+R01198,BIP-200,Aktau,Comfort,12,72,12.11.2024,5,finishing,136,161,0,2
+R01010,BIP-169,Atyrau,Business,16,160,2023-05-04,3,Кладка стен,148,393,99,0
+R00542,BIP-091,Nur-Sultan,Business,17,170,2024-11-03,3,Кладка стен,156,274,90,0
+R00134,BIP-023,Astana,Economy,22,198,04.05.2024,3,Walls & masonry,196,213,N/A,2
+R00766,BIP-128,Aktau,Economy,18,144,2025-05-09,5,Facade & finishing,154,184,3,1
+R00255,BIP-043,Нур-Султан,Business,12,84,29.08.2023,4,Networks & utilities,82,216,2,92
+R00681,BIP-114,ALMATY,Comfort,17,102,19.04.2025,4,Networks & utilities,87,93,0,2
+R01324,BIP-221,Karaganda,Comfort,18,108,02.06.2025,5,Фасад и отделка,154,168,3,0
+R01281,BIP-214,Karaganda,Business,14,126,2023-08-09,4,Networks & utilities,84,113,2,15
+R01200,BIP-201,Алматы,Economy,17,119,2022-07-18,1,Фундамент,94,106,3,2
+R00345,BIP-058,Shymkent,Comfort,16,96,19.03.2025,4,Инженерные сети,86,94,0,3
+R01000,BIP-167,Shymkent,Comfort,10,100,13.10.2023,5,finishing,130,139,1,0
+R00453,BIP-076,Aktobe,Comfort,17,102,25.03.2025,4,Networks & utilities,87,121,0,22
+R00506,BIP-085,Aktobe,Economy,16,160,02.12.2023,3,walls,148,513,273,0
+R00664,BIP-111,Шымкент,бизнес,10,100,27/12/2023,5,Facade & finishing,130,176,0,1
+R01134,BIP-190,Актобе,Comfort,14,N/A,2023-11-22,1,Foundation,88,89,3,1
+R01352,BIP-226,Atyrau,Business,13,117,12/10/2023,3,Walls & masonry,124,125,1,1
+R00486,BIP-082,Караганда,Comfort,20,160,26.04.2023,1,Foundation,100,102,0,2
+R01256,BIP-210,Astana,Economy,18,180,20/07/2023,3,Кладка стен,164,175,,1
+R00219,BIP-037,Atyrau,Comfort,19,152,08.08.2024,4,Networks & utilities,89,97,1,5
+R01079,BIP-180,Atyrau,Economy,15,120,29.03.2025,6,Acceptance,30,99999,3,4
+R00088,BIP-015,Atyrau,Business,23,207,06.07.2024,5,Facade & finishing,169,170,3,0
+R00488,BIP-082,Karaganda,Comfort,20,160,31.03.2024,3,Walls & masonry,180,199,8,2
+R00237,BIP-040,Astana,Business,16,128,2024-04-09,4,Networks & utilities,86,118,2,21
+R00181,BIP-031,Aktobe,Business,19,190,2024-03-19,2,Frame,228,258,14,0
+R00045,BIP-008,Astana,Economy,15,135,01.03.2025,4,Networks & utilities,85,95,1,6
+R00433,BIP-073,Almaty,Comfort,16,128,03.07.2023,2,Frame,192,199,5,0
+R00422,BIP-071,Karaganda,Comfort,16,96,2024-05-20,3,walls,148,146,1,1
+R01318,BIP-220,Shymkent,Business,10,60,25.12.2023,5,finishing,130,128,1,0
+R00351,BIP-059,Караганда,Economy,21,168,2024-08-04,4,Networks & utilities,91,94,2,1
+R01436,BIP-240,Karaganda,Business,18,180,2023-12-16,3,Walls & masonry,164,173,7,1
+R00027,BIP-005,Karaganda,Economy,16,112,2024-01-22,4,Инженерные сети,86,121,3,17
+R00246,BIP-042,Astana,Business,18,108,2023-02-02,1,Foundation,96,121,,2
+R01030,BIP-172,Almaty,Business,13,104,2025-03-29,5,Фасад и отделка,139,138,1,2
+R00281,BIP-047,Karaganda,Comfort,14,126,2025-06-06,6,Acceptance,30,29,2,1
+R00603,BIP-101,Almaty,Comfort,14,140,22/11/2023,4,networks,84,111,2,10
+R00850,BIP-142,Astana,Business,14,126,2024-01-27,5,finishing,142,136,3,1
+R00955,BIP-160,Nur-Sultan,Business,10,90,03.02.2024,2,Frame,120,163,20,2
+R01040,BIP-174,Aktobe,Business,21,210,21.06.2024,3,Кладка стен,188,181,0,2
+R00659,BIP-110,Shymkent,Comfort,14,140,2025-01-06,6,Acceptance,30,36,2,3
+R00981,BIP-164,Aktau,Comfort,15,105,2025-01-13,4,Networks & utilities,85,109,3,13
+R00863,BIP-144,Atyrau,Comfort,17,136,06.12.2024,6,Acceptance,30,28,0,1
+R01329,BIP-222,Astana,Comfort,19,152,02.12.2023,4,Networks & utilities,89,154,0,-999
+R01327,BIP-222,Нур-Султан,Comfort,19,152,28/10/2022,2,Монолит,228,288,27,2
+R00372,BIP-063,Almaty,Business,11,88,2022-11-22,1,Фундамент,82,84,N/A,1
+R00748,BIP-125,Nur-Sultan,Economy,14,84,2024-04-20,5,Facade & finishing,142,158,3,2
+R01196,BIP-200,Aktau,Comfort,12,72,28.04.2024,3,Walls & masonry,116,143,13,1
+R00447,BIP-075,Алматы,Economy,14,112,2025-01-18,4,Networks & utilities,84,82,2,2
+R00473,BIP-079,Almaty,Economy,18,144,12/12/2025,6,Acceptance,30,27,2,0
+R00223,BIP-038,Astana,Economy,15,150,2022-12-28,2,Frame,180,181,1,0
+R00111,BIP-019,Almaty,Economy,9,81,09.03.2024,4,Networks & utilities,79,107,1,18
+R00940,BIP-157,Shymkent,Economy,24,168,09.09.2025,5,Facade & finishing,172,197,1,0
+R00902,BIP-151,Караганда,комфорт,21,210,2024-10-29,3,Walls & masonry,188,191,2,0
+R00272,BIP-046,Aktobe,Economy,21,210,2023-10-05,3,walls,188,254,42,1
+R01361,BIP-227,Almaty,Comfort,9,81,25.09.2024,6,Acceptance,30,28,1,2
+R00700,BIP-117,Караганда,Comfort,15,105,29.12.2023,5,Facade & finishing,145,162,-999,2
+R01108,BIP-185,Shymkent,Comfort,13,91,2025-02-07,5,Facade & finishing,139,142 дн,3,1
+R01045,BIP-175,Astana,Business,15,120,03.08.2023,2,Frame,180,209,12,2
+R00139,BIP-024,Karaganda,Comfort,17,153,2023-01-04,2,Frame,204,206,2,2
+R00621,BIP-104,Nur-Sultan,Comfort,20,140,2025-03-05,4,networks,90,98,0,4
+R01020,BIP-171,Astana,Comfort,10,80,05.03.2023,1,Foundation,80,82,3,1
+R00709,BIP-119,Atyrau,Economy,15,120,2022-11-11,2,Каркас,180,192,5,2
+R01443,BIP-241,Atyrau,комфорт,11,99,23.11.2024,4,Networks & utilities,81,83,0,1
+R01261,BIP-211,Aktau,Economy,19,114,03.04.2023,2,Монолит,228,254,17,1
+R00100,BIP-017,Astana,Comfort,21,168,27.05.2024,5,Facade & finishing,163,159,0,0
+R00515,BIP-086,Aktobe,комфорт,19,152,2025-10-04,6,acceptance,30,30,0,
+R00445,BIP-075,Almaty,Economy,14,112,24.03.2024,2,Frame,168,172,2,1
+R00670,BIP-112,Nur-Sultan,Economy,13,91,2024-02-24,5,finishing,139,163,3,1
+R01093,BIP-183,Almaty,Comfort,14,98,26.10.2022,2,Каркас,168,161,0,0
+R00331,BIP-056,Astana,Economy,15,120,2023-11-19,2,Frame,180,180,3,0
+R00510,BIP-086,Aktobe,Comfort,19,152,2023-09-21,1,Foundation,98,-45,3,1
+R00102,BIP-018,Astana,Business,20,200,2022-12-29,1,Foundation,-1,108,3,0
+R01315,BIP-220,Shymkent,Business,10,60,2023-02-28,2,Frame,120,115,1,0
+R00030,BIP-006,Almaty,Comfort,20,180,10.01.2024,1,Фундамент,100,103,2,1
+R00337,BIP-057,Shymkent,Comfort,12,72,2022-12-28,2,Frame,144,144,1,1
+R00409,BIP-069,Astana,Business,13,91,2023-04-16,2,Frame,156,157,1,1
+R00538,BIP-090,алматы ,Economy,16,160,2024-08-31,5,Facade & finishing,148,144,0,2
+R00187,BIP-032,Shymkent,Business,14,98,01.12.2022,2,Frame,168,254,59,1
+R00335,BIP-056,Нур-Султан,Economy,15,120,22.05.2025,6,Acceptance,30,36,0,2
+R01385,BIP-231,астана,Comfort,10,90,2024-03-27,6,Acceptance,30,29,1,2
+R00755,BIP-126,Aktau,Comfort,9,63,2024-12-04,6,acceptance,30,40,2,3
+R01275,BIP-213,Shymkent,Comfort,14,84,05.11.2024,4,Networks & utilities,84,74,N/A,0
+R01438,BIP-240,Karaganda,Business,18,180,24.08.2024,5,Facade & finishing,154,163,3,0
+R01044,BIP-175,Astana,Business,15,120,05.05.2023,1,Foundation,90,111,1,2
+R00412,BIP-069,ASTANA ,Business,13,91,2024-04-13,5,Facade & finishing,139,146,0,0
+R00858,BIP-144,Atyrau,Comfort,17,136,2023-01-14,1,Foundation,94,103,-999,2
+R00540,BIP-091,Astana,Business,17,170,2024-01-10,1,Foundation,94,93,1,2
+R00731,BIP-122,Shymkent,комфорт,17,136,2024-09-10,6,Acceptance,30,34,1,2
+R01415,BIP-236,Алматы,бизнес,12,84,2024-05-26,6,Acceptance,30,27,0,0
+R00141,BIP-024,Karaganda,Comfort,17,153,30.12.2023,4,Networks & utilities,87,89,1,N/A
+R00260,BIP-044,ALMATY,Economy,14,112,2024-06-07,3,walls,132,146,9,2
+R01442,BIP-241,Atyrau,Comfort,11,99,2024-08-07,3,Кладка стен,108,113,3,2
+R01220,BIP-204,Astana,Economy,11,99,2024-01-07,3,Walls & masonry,108,139,13,1
+R00062,BIP-011,Karaganda,Business,19,N/A,2024-07-27,3,walls,172,162,1,1
+R01081,BIP-181,Almaty,Business,15,135,2024-03-13,2,Frame,180,184,3,0
+R00227,BIP-038,ASTANA ,эконом,15,150,30/06/2024,6,acceptance,30,35,2,2
+R00779,BIP-130,Aktobe,Business,12,108,08.06.2025,6,Acceptance,30,27 дн,1,2
+R01092,BIP-183,Almaty,Comfort,14,98,2022-07-30,1,Фундамент,88,85,3,2
+R00130,BIP-022,ALMATY,Economy,23,230,2025-01-12,5,Facade & finishing,169,176,0,2
+R00759,BIP-127,Astana,Economy,15,135,16/12/2023,4,Networks & utilities,85,90,,3
+R00279,BIP-047,Karaganda,Comfort,14,126,23.10.2024,4,networks,84,86,2,1
+R00749,BIP-125,Astana,Economy,14,84,2024-09-09,6,Acceptance,30,31,2,1
+R01181,BIP-197,Almaty,Economy,10,100,2024-12-23,6,Acceptance,30,30,0,0
+R01075,BIP-180,Atyrau,Economy,15,120,26.09.2023,2,Каркас,180,195,,2
+R00722,BIP-121,Almaty,Comfort,11,88,28.06.2024,3,Walls & masonry,108,116,4,0
+R00747,BIP-125,астана,Economy,14,84,2024-01-27,4,Networks & utilities,84,99,3,10
+R01135,BIP-190,Aktobe,Comfort,14,98,2024-02-18,2,Frame,168,168,2,1
+R00676,BIP-113,Karaganda,Comfort,13,78,2025-03-07,5,Facade & finishing,139,139,0,2
+R00507,BIP-085,Aktobe,Economy,16,160,28.04.2024,4,Networks & utilities,86,379,0,175
+R00756,BIP-127,Нур-Султан,Economy,15,135,01/11/2022,1,Foundation,90,99999,0,0
+R01240,BIP-207,Нур-Султан,Comfort,10,80,2024-06-09,5,Facade & finishing,130,141,0,1
+R00702,BIP-118,астана,Comfort,17,136,01/12/2023,1,Фундамент,94,93,3,0
+R00341,BIP-057,Shymkent,комфорт,12,72,2024-04-19,6,Acceptance,30,20,3,2
+R00159,BIP-027,Astana,комфорт,9,72,2023-08-15,4,Networks & utilities,79,82,2,1
+R01297,BIP-217,Atyrau,Comfort,14,126,2023-02-15,2,Frame,168,228,29,0
+R01251,BIP-209,ASTANA ,Comfort,17,136,2024-07-24,4,Networks & utilities,87,89,0,1
+R00595,BIP-100,Almaty,Comfort,16,-999,11.09.2023,2,Frame,192,196,2,0
+R01163,BIP-194,Astana,Comfort,19,114,2025-07-17,6,Acceptance,30,41,2,4
+R00142,BIP-024,Karaganda,Comfort,17,153,26.03.2024,5,finishing,151,146,3,0
+R00517,BIP-087,Almaty,Economy,16,112,2023-01-23,2,Frame,192,247,29,2
+R01296,BIP-217,Атырау,Comfort,14,126,2022-11-19,1,Foundation,88,118,3,2
+R01063,BIP-178,Almaty,Comfort,11,88,2023-12-05,2,Монолит,132,138,4,1
+R00590,BIP-099,Almaty,Business,20,160,2023-06-28,3,Walls & masonry,180,99999,11,0
+R00284,BIP-048,Aktobe,Economy,12,108,03.11.2023,3,Walls & masonry,116,123,4,2
+R00820,BIP-137,Shymkent,Economy,21,210,2025-07-06,5,Facade & finishing,163,192,1,1
+R01172,BIP-196,Almaty,Comfort,18,108,06.11.2024,3,Walls & masonry,164,202,23,2
+R01259,BIP-210,Astana,Economy,18,180,2024-08-29,6,Acceptance,30,33,2,1
+R00418,BIP-070,Karaganda,бизнес,11,77,2024-08-02,5,Facade & finishing,133,146,0,1
+R00374,BIP-063,Almaty,бизнес,11,88,24/06/2023,3,Кладка стен,108,122,9,2
+R00097,BIP-017,Nur-Sultan,Comfort,21,168,13.12.2022,2,Frame,252,250,0,2
+R00861,BIP-144,Atyrau,Comfort,17,136,12/04/2024,4,Networks & utilities,87,97,2,4
+R01125,BIP-188,Aktau,Comfort,14,112,08.02.2025,4,Networks & utilities,84,74,2,2
+R01391,BIP-232,Karaganda,Comfort,19,152,2026-01-17,6,Acceptance,30,32,1,1
+R00098,BIP-017,астана,Comfort,21,168,2023-08-22,3,Walls & masonry,188,179,0,2
+R00117,BIP-020,Актобе,Economy,15,90,03.12.2024,4,Инженерные сети,85,86,2,0
+R01177,BIP-197,Almaty,Economy,10,100,20.10.2023,2,Frame,120,129,6,1
+R00634,BIP-106,Актау,Economy,14,140,25/03/2025,5,Facade & finishing,142,183,2,0
+R01147,BIP-192,Nur-Sultan,комфорт,18,180,08/05/2023,2,Frame,216,221,2,2
+R00832,BIP-139,Aktobe,Comfort,17,153,2024-03-17,5,Facade & finishing,151,157,1,1
+R00370,BIP-062,Shymkent,комфорт,24,144,2024-11-23,5,Facade & finishing,172,174,1,2
+R00616,BIP-103,Shymkent,Economy,10,60,18/09/2024,5,Facade & finishing,130,135 дн,3,0
+R00442,BIP-074,Shymkent,Comfort,13,78,2025-01-12,5,Facade & finishing,139,153,1,0
+R01027,BIP-172,Almaty,Business,13,104,2024-03-31,2,Frame,156,154,3,1
+R00119,BIP-020,Aktobe,Economy,15,90,2025-07-21,6,Acceptance,30,23,3,2
+R01095,BIP-183,Алматы,Comfort,14,98,22.08.2023,4,networks,84,79,1,0
+R00860,BIP-144,Atyrau,комфорт,17,136,08/11/2023,3,Кладка стен,156,173,10,2
+R00229,BIP-039,алматы ,Comfort,14,84,2023-08-08,2,Frame,168,174,3,2
+R01247,BIP-208,Shymkent,Comfort,14,98,01.08.2025,6,Acceptance,30,38,2,3
+R00064,BIP-011,Karaganda,Business,19,133,2025-04-14,5,Facade & finishing,157,158,0,1
+R00568,BIP-095,астана,Economy,9,81,24/06/2023,5,Facade & finishing,127,117,2,1
+R00431,BIP-072,Shymkent,Comfort,19,114,2025-11-23,6,Приёмка,30,30,1,2
+R00164,BIP-028,Almaty,Comfort,13,130,06.04.2023,3,Walls & masonry,124,144,12,2
+R00199,BIP-034,Karaganda,Business,17,102,2022-10-30,2,Frame,204,221,8,1
+R01328,BIP-222,Astana,Comfort,19,152,2023-06-13,3,Walls & masonry,172,377,98,2
+R01384,BIP-231,Astana,Comfort,10,90,18/11/2023,5,finishing,130,131,2,0
+R01120,BIP-187,Almaty,Economy,11,66,2025-01-15,5,Facade & finishing,133,149,2,1
+R00073,BIP-013,Astana,Business,18,126,2022-11-05,2,Frame,216,227,,2
+R00740,BIP-124,Shymkent,Economy,17,153,2024-11-19,3,Кладка стен,156,223,34,1
+R00551,BIP-092,Актобе,бизнес,11,110,06.04.2025,6,Acceptance,30,31,1,1
+R00081,BIP-014,Astana,комфорт,18,144,16/02/2024,4,Networks & utilities,88,213,2,40
+R00248,BIP-042,Astana,Business,18,108,2023-12-11,3,Walls & masonry,164,274,57,2
+R00641,BIP-107,ASTANA ,Comfort,18,162,02.01.2026,6,Acceptance,30,45,3,5
+R00834,BIP-140,Astana,Economy,12,108,2022-08-19,1,Foundation,84,86,0,0
+R00200,BIP-034,Karaganda,Business,17,102,2023-05-22,3,Walls & masonry,156,181,14,0
+R00228,BIP-039,Almaty,Comfort,14,84,12.05.2023,1,Foundation,88,100,1,0
+R01379,BIP-230,Astana,Business,13,78,2025-07-22,6,Acceptance,30,27,2,2
+R00512,BIP-086,Aktobe,комфорт,19,152,12.08.2024,3,Walls & masonry,172,181,5,2
+R00376,BIP-063,алматы ,бизнес,11,88,2023-12-30,5,Facade & finishing,133,146,0,2
+R00886,BIP-148,Astana,Economy,13,117,07/07/2024,5,Facade & finishing,139,147,3,2
+R00644,BIP-108,Astana,Economy,18,162,2023-08-29,3,Walls & masonry,164,7.97 мес,45,2
+R01343,BIP-224,алматы ,Comfort,19,114,2024-07-21,6,Acceptance,30,33,1,1
+R00195,BIP-033,Shymkent,Comfort,11,77,21.08.2024,4,Networks & utilities,81,101,3,11
+R00815,BIP-136,Aktobe,Comfort,12,84,21.01.2024,6,Acceptance,30,38,3,5
+R01130,BIP-189,Astana,эконом,19,190,2024-04-25,3,walls,172,183,5,0
+R00009,BIP-002,Алматы,Business,9,63,04.12.2023,4,Networks & utilities,79,98,3,6
+R00667,BIP-112,Astana,Economy,13,91,26.02.2023,2,Frame,156,172,11,2
+R00520,BIP-087,Almaty,эконом,16,112,2024-03-24,5,Facade & finishing,148,5.67 мес,2,1
+R00983,BIP-164,Aktau,Comfort,15,105,2025-08-31,6,Acceptance,30,38,1,2
+R01199,BIP-200,Aktau,Comfort,12,72,2025-03-28,6,Приёмка,30,42,3,4
+R00991,BIP-166,Atyrau,Comfort,10,100,2023-08-02,2,Frame,120,128,5,0
+R00411,BIP-069,Astana,Business,13,91,21.01.2024,4,Networks & utilities,83,93,0,4
+R00188,BIP-032,Shymkent,Business,14,98,18/05/2023,3,Walls & masonry,132,212,55,0
+R01414,BIP-236,алматы ,Business,12,84,2024-01-11,5,Facade & finishing,136,140,0,2
+R00213,BIP-036,Karaganda,Economy,10,60,11.04.2024,4,Networks & utilities,80,88,3,2
+R01017,BIP-170,астана,Business,15,150,2024-09-03,4,Networks & utilities,85,84,1,0
+R00449,BIP-075,Almaty,Economy,14,112,2025-09-01,6,Приёмка,30,28,3,0
+R00426,BIP-072,Shymkent,Comfort,19,114,10/11/2023,1,Фундамент,98,100,1,
+R00087,BIP-015,Atyrau,Business,23,207,04.04.2024,4,Networks & utilities,93,90,2,2
+R00675,BIP-113,Karaganda,Comfort,13,78,14.12.2024,4,Networks & utilities,83,107,1,11
+R00787,BIP-132,Karaganda,Economy,18,180,2023-12-13,2,Frame,216,283,44,1
+R01183,BIP-198,Shymkent,Business,17,170,2024-02-02,2,Frame,204,224,10,2
+R00541,BIP-091,Astana,Business,17,170,2024-04-13,2,Frame,204,229,19,1
+R01216,BIP-203,Astana,комфорт,16,128,2024-08-07,5,Facade & finishing,148,194,2,1
+R00065,BIP-011,Karaganda,Business,19,133,2025-09-18,6,Acceptance,30,35,3,2
+R00303,BIP-051,Astana,Comfort,9,90,2023-12-18,4,networks,79,81,3,1
+R01157,BIP-193,Astana,Comfort,15,120,31/05/2025,6,Acceptance,30,27,0,2
+R01003,BIP-168,Astana,Comfort,15,120,2023-08-23,2,Монолит,180,184,2,1
+R00687,BIP-115,Almaty,Economy,19,114,2024-10-13,4,networks,89,96,3,4
+R00913,BIP-153,Shymkent,эконом,20,120,2023-02-14,2,Frame,240,247,3,1
+R01188,BIP-199,Karaganda,бизнес,15,90,2022-09-21,1,Foundation,90,86,2,2
+R01273,BIP-213,Shymkent,Comfort,14,-999,2024-01-10,2,Монолит,168,158,2,0
+R00589,BIP-099,ALMATY,Business,20,160,2022-10-31,2,Frame,240,252,8,2
+R00591,BIP-099,ALMATY,Business,20,160,2023-12-25,4,Networks & utilities,90,101,0,6
+R00613,BIP-103,Shymkent,Economy,10,60,23.11.2023,2,Frame,120,131,8,0
+R01348,BIP-225,Shymkent,Comfort,15,150,17.07.2024,5,Facade & finishing,145,145,2,N/A
+R00958,BIP-160,Нур-Султан,Business,10,90,2024-11-29,5,Facade & finishing,130,164,0,1
+R00741,BIP-124,Shymkent,Economy,17,153,2025-04-24,4,Networks & utilities,87,118,3,9
+R00636,BIP-107,Astana,Comfort,18,162,2024-01-15,1,Foundation,96,113,0,0
+R01408,BIP-235,Atyrau,Comfort,19,171,25.08.2024,5,Facade & finishing,157,152,1,1
+R00332,BIP-056,Astana,Economy,15,120,2024-05-17,3,Кладка стен,140,145,3,0
+R01001,BIP-167,Shymkent,Comfort,10,100,20.02.2024,6,Acceptance,30,41,2,7
+R00509,BIP-085,Aktobe,Economy,16,160,18/12/2024,6,Acceptance,30,39,3,6
+R00745,BIP-125,Astana,Economy,14,84,2023-04-02,2,Frame,168,182,10,1
+R00797,BIP-133,Atyrau,Economy,23,-999,07.06.2025,6,acceptance,30,33,1,2
+R00949,BIP-159,Astana,Economy,14,98,2024-01-02,2,Frame,168,175,5,2
+R00504,BIP-085,Aktobe,Economy,16,160,21.02.2023,1,Foundation,92,132,1,2
+R00924,BIP-155,Almaty,Comfort,15,90,22/09/2022,1,Фундамент,90,91,2,0
+R00969,BIP-162,Нур-Султан,комфорт,18,126,19.03.2025,4,Networks & utilities,88,122,0,13
+R00068,BIP-012,Atyrau,Comfort,17,136,2023-10-09,3,Walls & masonry,156,158,1,1
+R00478,BIP-080,Атырау,Comfort,16,112,03.02.2025,5,Фасад и отделка,148,150,0,0
+R01201,BIP-201,Almaty,Economy,17,119,20.10.2022,2,Frame,204,239,14,1
+R00561,BIP-094,Astana,Economy,15,120,2023-10-27,4,networks,85,115,3,20
+R00628,BIP-105,Atyrau,Comfort,19,152,17.05.2024,5,finishing,157,156,1,2
+R00878,BIP-147,Karaganda,Economy,19,133,08.06.2024,3,Walls & masonry,172,221,38,2
+R00723,BIP-121,Almaty,Comfort,11,88,2024-10-14,4,Networks & utilities,81,84,0,2
+R01319,BIP-220,Shymkent,Business,10,60,2024-05-03,6,Acceptance,30,31,N/A,1
+R00350,BIP-059,Karaganda,Economy,21,168,2024-01-29,3,Кладка стен,188,195,3,1
+R00845,BIP-141,Aktobe,Comfort,14,112,2024-11-16,6,Приёмка,30,23,3,1
+R00343,BIP-058,Шымкент,Comfort,16,96,2024-04-13,2,Frame,192,196,2,1
+R01144,BIP-191,Almaty,Comfort,12,120,07.11.2023,5,Facade & finishing,136,143,1,0
+R00811,BIP-136,Aktobe,Comfort,12,84,30.09.2022,2,Монолит,144,154,7,1
+R00701,BIP-117,Karaganda,Comfort,15,105,2024-05-22,6,Acceptance,30,34,2,2
+R00450,BIP-076,Aktobe,Comfort,17,102,2023-12-27,1,Foundation,94,114,3,2
+R00720,BIP-121,Almaty,комфорт,11,88,2023-11-27,1,Foundation,82,91,0,2
+R00150,BIP-026,Almaty,Comfort,15,135,2023-07-14,1,Foundation,90,89,0,2
+R00753,BIP-126,Актау,Comfort,9,63,12/05/2024,4,Networks & utilities,79,93,2,8
+R01222,BIP-204,Astana,эконом,11,99,14.07.2024,5,Фасад и отделка,133,132,0,2
+R01290,BIP-216,Almaty,Comfort,15,150,2022-08-16,1,Foundation,90,94,1,2
+R01429,BIP-239,Astana,Economy,16,160,2023-08-01,2,Frame,192,187,1,1
+R00280,BIP-047,Karaganda,Comfort,14,126,2025-01-15,5,Facade & finishing,142,142,1,1
+R00329,BIP-055,Astana,Business,15,150,2025-03-29,6,Acceptance,30,36,3,2
+R00120,BIP-021,Astana,Comfort,11,66,2022-10-05,1,Foundation,82,81,1,1
+R00734,BIP-123,Karaganda,комфорт,13,117,18/04/2024,3,walls,124,126,1,2
+R00511,BIP-086,Aktobe,Comfort,19,152,2023-12-28,2,Frame,228,237,4,1
+R00289,BIP-049,Нур-Султан,Economy,20,160,2023-11-12,2,Монолит,240,242,1,2
+R00574,BIP-096,Karaganda,Business,19,190,17/02/2024,5,finishing,157,156,3,1
+R00013,BIP-003,Astana,бизнес,14,112,29.03.2024,2,Frame,168,175,4,2
+R01293,BIP-216,Almaty,Comfort,15,150,2023-09-30,4,networks,85,119,2,22
+R01433,BIP-239,Astana,Economy,16,160,2025-02-25,6,Acceptance,30,27,0,0
+R00974,BIP-163,Almaty,Comfort,19,152,2024-06-15,3,Walls & masonry,172,191,8,0
+R00881,BIP-147,Karaganda,Economy,19,133,31.07.2025,6,Приёмка,30,52,1,
+R00592,BIP-099,Almaty,бизнес,20,160,2024-03-24,5,finishing,160,175,0,1
+R00697,BIP-117,Karaganda,Comfort,15,105,19/11/2022,2,Монолит,180,178 дн,2,1
+R00810,BIP-136,Aktobe,комфорт,12,84,2022-07-08,1,Фундамент,84,91,2,0
+R00091,BIP-016,ASTANA ,Comfort,17,102,19.02.2023,2,Frame,204,6.9 мес,2,0
+R01206,BIP-202,Shymkent,Comfort,14,126,2022-07-29,1,Foundation,88,112,0,1
+R00493,BIP-083,Karaganda,Comfort,18,126,29.01.2023,2,Frame,216,224,6,2
+R00758,BIP-127,Astana,эконом,15,135,29.07.2023,3,Walls & masonry,140,160,9,1
+R00909,BIP-152,Шымкент,эконом,14,126,2024-03-16,4,Networks & utilities,84,105,0,14
+R01210,BIP-202,Shymkent,Comfort,14,126,2023-11-13,5,Фасад и отделка,142,154,1,0
+R00793,BIP-133,Atyrau,Economy,23,184,27/05/2023,2,Монолит,276,287,8,0
+R00346,BIP-058,Shymkent,Comfort,16,96,2025-06-13,5,Facade & finishing,148,158,3,2
+R00721,BIP-121,Almaty,Comfort,11,88,2024-02-17,2,Frame,132,132,0,2
+R00256,BIP-043,Astana,Business,12,84,2023-11-19,5,Facade & finishing,136,417,3,1
+R00226,BIP-038,Astana,эконом,15,150,2024-02-06,5,Facade & finishing,145,155,1,1
+R01143,BIP-191,Алматы,Comfort,12,120,2023-08-17,4,Networks & utilities,82,90,1,-999
+R00190,BIP-032,Shymkent,Business,14,98,2023-12-20,5,finishing,142,158,2,2
+R00746,BIP-125,Nur-Sultan,Economy,14,84,2023-09-17,3,Walls & masonry,132,144,9,1
+R00972,BIP-163,Almaty,Comfort,19,152,25/07/2023,1,Фундамент,98,105,0,2
+R00334,BIP-056,Astana,Economy,15,120,2024-12-28,5,Facade & finishing,145,163,1,2
+R01378,BIP-230,Нур-Султан,бизнес,13,78,05/03/2025,5,Facade & finishing,139,129,3,1
+R00029,BIP-005,Karaganda,эконом,16,112,12.09.2024,6,Acceptance,30,35,3,2
+R00669,BIP-112,Astana,Economy,13,91,2023-12-03,4,Networks & utilities,83,149,2,36
+R01078,BIP-180,Atyrau,Economy,15,120,2024-11-04,5,Фасад и отделка,145,168,0,1
+R00031,BIP-006,Almaty,комфорт,20,180,19.04.2024,2,Frame,240,249,6,0
+R00761,BIP-127,Astana,Economy,15,135,2024-08-02,6,Acceptance,30,34,3,1
+R00462,BIP-078,Almaty,Economy,15,90,2022-12-27,1,Foundation,90,98,3,0
+R00093,BIP-016,Astana,Comfort,17,102,2024-02-14,4,Инженерные сети,87,90,3,N/A
+R00792,BIP-133,Atyrau,Economy,23,184,2023-02-10,1,Foundation,106,107,3,2
+R00040,BIP-007,Astana,Comfort,16,144,2024-03-12,5,finishing,148,158,0,0
+R00016,BIP-003,Astana,Business,14,112,17.04.2025,5,Facade & finishing,142,146,2,1
+R01204,BIP-201,Almaty,Economy,17,119,10.01.2024,5,Facade & finishing,151,182,1,0
+R00943,BIP-158,Astana,Comfort,16,112,2023-01-31,2,Каркас,192,329,84,1
+R00536,BIP-090,Almaty,Economy,16,160,10.01.2024,3,Walls & masonry,148,151,2,1
+R00629,BIP-105,Atyrau,Comfort,19,152,21.10.2024,6,Приёмка,30,32,0,1
+R01152,BIP-193,Astana,Comfort,15,120,30.08.2023,1,Foundation,90,94,0,2
+R01226,BIP-205,Astana,Comfort,12,96,01/12/2023,3,Walls & masonry,116,157,24,2
+R00249,BIP-042,Astana,Business,18,108,23.05.2024,4,Networks & utilities,88,230,3,73
+R01286,BIP-215,Almaty,Business,14,84,2023-05-17,3,Walls & masonry,132,137,2,0
+R01381,BIP-231,Astana,Comfort,10,90,2023-01-22,2,Frame,120,116 дн,3,0
+R01064,BIP-178,Almaty,Comfort,11,88,15.04.2024,3,Walls & masonry,108,3.7 мес,2,2
+R00671,BIP-112,Astana,Economy,13,91,12/07/2024,6,Acceptance,30,1.87 мес,2,14
+R01146,BIP-192,Astana,Comfort,18,180,01.02.2023,1,Foundation,96,95,0,2
+R00327,BIP-055,Astana,Business,15,150,2024-08-11,4,Networks & utilities,85,82,0,2
+R01300,BIP-217,Atyrau,Comfort,14,126,2024-03-05,5,Facade & finishing,142,5.2 мес,0,0
+R00168,BIP-029,Astana,Comfort,13,130,22.01.2023,1,Foundation,86,97,2,2
+R00496,BIP-083,Karaganda,комфорт,18,126,11/05/2024,5,Фасад и отделка,154,194,3,0
+R00953,BIP-159,Astana,Economy,14,98,11/06/2025,6,Acceptance,30,25,0,0
+R00464,BIP-078,Almaty,Economy,15,90,23.09.2023,3,walls,140,143,1,0
+R00193,BIP-033,Shymkent,Comfort,11,77,2023-12-25,2,Frame,132,155,17,1
+R00371,BIP-062,Shymkent,Comfort,24,N/A,14.05.2025,6,Acceptance,30,27,2,2
+R00818,BIP-137,Shymkent,Economy,21,210,2024-09-30,3,walls,188,246,44,2
+R01347,BIP-225,Шымкент,Comfort,15,150,2024-04-23,4,Networks & utilities,85,88,0,2
+R01426,BIP-238,Astana,Comfort,19,114,2025-02-03,5,Facade & finishing,157,167,0,0
+R01051,BIP-176,Astana,комфорт,14,112,2023-06-19,2,Frame,168,188,13,2
+R00879,BIP-147,Karaganda,Economy,19,133,27.11.2024,4,Networks & utilities,89,111,0,12
+R00143,BIP-024,Karaganda,Comfort,17,153,24.08.2024,6,Acceptance,30,38,3,5
+R00408,BIP-069,Astana,Business,13,91,2023-01-20,1,Фундамент,86,88,2,2
+R00821,BIP-137,Шымкент,Economy,21,210,16.12.2025,6,Приёмка,30,43,3,7
+R00034,BIP-006,алматы ,комфорт,20,180,2025-09-11,5,finishing,160,182 дн,N/A,2
+R01118,BIP-187,Almaty,Economy,11,66,10/07/2024,3,Walls & masonry,108,122,9,1
+R01282,BIP-214,Караганда,бизнес,14,126,01/11/2023,5,Фасад и отделка,142,159,1,1
+R00398,BIP-067,Aktobe,комфорт,17,136,11.12.2023,3,Walls & masonry,156,184,17,2
+R00691,BIP-116,Astana,Business,14,84,2023-11-20,2,Frame,168,158,1,0
+R00783,BIP-131,ALMATY,Business,17,102,28.02.2025,4,Networks & utilities,87,124,0,18
+R00165,BIP-028,ALMATY,Comfort,13,130,08.08.2023,4,networks,83,95,0,5
+R00105,BIP-018,Astana,Business,20,200,2024-06-01,4,Networks & utilities,90,107,2,10
+R01346,BIP-225,Shymkent,Comfort,15,150,2023-12-05,3,walls,140,148,4,0
+R01432,BIP-239,ASTANA ,Economy,16,160,2024-09-30,5,Facade & finishing,148,143,0,0
+R00777,BIP-130,Актобе,Business,12,108,2024-11-02,4,Networks & utilities,82,90,1,3
+R00292,BIP-049,Astana,Economy,20,160,05.04.2025,5,Facade & finishing,160,166,3,1
+R01301,BIP-217,Atyrau,Comfort,14,126,25/07/2024,6,Acceptance,30,75,2,17
+R01316,BIP-220,Shymkent,Business,10,60,28/06/2023,3,walls,100,103,1,2
+R00189,BIP-032,Shymkent,Business,14,98,2023-09-27,4,Networks & utilities,84,207,0,56
+R00930,BIP-156,Astana,Comfort,12,120,2023-05-09,1,Foundation,84,89,3,1
+R00947,BIP-158,Nur-Sultan,Comfort,16,112,2024-08-27,6,Acceptance,30,69,3,14
+R00935,BIP-156,Astana,Comfort,12,120,2024-11-21,6,acceptance,30,25,3,1
+R00579,BIP-097,алматы ,Business,12,96,16.03.2024,4,networks,82,96,0,5
+R00543,BIP-091,Astana,бизнес,17,170,2025-04-08,4,Networks & utilities,87,132,0,26
+R01060,BIP-177,Shymkent,эконом,14,126,09/06/2024,5,Facade & finishing,142,141,3,1
+R00448,BIP-075,Almaty,эконом,14,112,12.04.2025,5,Facade & finishing,142,158,2,0
+R01269,BIP-212,Astana,Comfort,20,160,2025-06-19,4,Networks & utilities,90,142,2,24
+R00075,BIP-013,Astana,Business,18,126,20/11/2023,4,Networks & utilities,88,89,1,0
+R00562,BIP-094,астана,эконом,15,120,20.01.2024,5,Facade & finishing,145,155,0,0
+R00566,BIP-095,Astana,Economy,9,81,2023-01-04,3,Walls & masonry,92,93,1,0
+R01113,BIP-186,Almaty,Comfort,13,104,2025-01-24,4,Networks & utilities,83,97,3,5
+R01235,BIP-206,Aktobe,эконом,9,63,2024-05-11,6,Acceptance,30,51,2,13
+R00201,BIP-034,Караганда,Business,17,102,25/10/2023,4,Networks & utilities,87,98,2,-999
+R01205,BIP-201,Almaty,Economy,17,119,2024-06-09,6,Приёмка,30,44,0,5
+R00968,BIP-162,Astana,Comfort,18,126,2024-10-06,3,Walls & masonry,164,186,12,0
+R00224,BIP-038,Astana,Economy,15,150,26.06.2023,3,Walls & masonry,140,142,1,2
+R00128,BIP-022,Almaty,Economy,23,230,2024-03-21,3,Кладка стен,204,222,11,1
+R00116,BIP-020,Aktobe,Economy,15,90,2024-07-16,3,Walls & masonry,140,139,0,1
+R00381,BIP-064,Almaty,Economy,18,180,2024-05-22,4,Инженерные сети,88,83,1,1
+R00455,BIP-076,Aktobe,Comfort,17,102,2025-11-18,6,Acceptance,30,47,3,10
+R00218,BIP-037,Atyrau,Comfort,19,152,18.02.2024,3,Walls & masonry,172,171,2,1
+R00106,BIP-018,Astana,бизнес,20,200,2024-08-30,5,Facade & finishing,160,178,0,2
+R01193,BIP-199,Karaganda,Business,15,90,2024-06-22,6,Acceptance,30,29,3,0
+R00649,BIP-109,Astana,Business,15,120,2023-10-13,2,Frame,180,180,3,0
+R00833,BIP-139,Aktobe,Comfort,17,153,15.08.2024,6,Acceptance,30,33,1,1
+R01399,BIP-234,Astana,Business,19,114,2023-03-20,2,Frame,228,220,2,0
+R00052,BIP-009,Atyrau,Business,13,91,15.02.2025,5,Facade & finishing,139,132,3,2
+R01265,BIP-211,Aktau,Economy,19,114,08/01/2025,6,acceptance,30,92,3,22
+R01258,BIP-210,Astana,Economy,18,180,28.03.2024,5,Facade & finishing,154,151,0,0
+R00920,BIP-154,Almaty,Economy,9,54,14.04.2023,3,Walls & masonry,92,92,3,0
+R00299,BIP-050,ALMATY,Comfort,9,72,06.11.2023,6,acceptance,30,27,3,0
+R00441,BIP-074,Shymkent,Comfort,13,78,21.10.2024,4,Networks & utilities,83,144,2,26
+R00024,BIP-005,Karaganda,эконом,16,112,2022-11-16,1,Фундамент,92,3.2 мес,1,0
+R01236,BIP-207,Astana,Comfort,10,80,2023-05-26,1,Foundation,80,79,2,0
+R01069,BIP-179,Astana,Comfort,11,88,07/05/2023,2,Каркас,132,155,15,0
+R00775,BIP-130,Aktobe,бизнес,12,108,2024-02-16,2,Монолит,144,139,3,2
+R00994,BIP-166,Atyrau,Comfort,10,100,28/05/2024,5,Facade & finishing,130,174,1,0
+R00561,BIP-094,Astana,Economy,15,120,2023-10-27,4,networks,85,115,3,20
+R01158,BIP-194,Astana,Comfort,19,114,04.07.2023,1,Foundation,98,109,3,1
+R00602,BIP-101,Almaty,Comfort,14,140,2023-07-13,3,Walls & masonry,132,200,29,0
+R01264,BIP-211,Актау,Economy,19,114,2024-08-04,5,Facade & finishing,157,191,2,0
+R00459,BIP-077,Almaty,Comfort,18,162,2024-11-25,4,Networks & utilities,88,87,2,2
+R00564,BIP-095,Astana,Economy,9,81,2022-07-02,1,Foundation,78,69,-999,1
+R00742,BIP-124,Shymkent,Economy,17,153,2025-07-20,5,Facade & finishing,151,166,3,2
+R00846,BIP-142,Astana,Business,14,126,2022-10-12,1,Foundation,88,87,2,2
+R00300,BIP-051,Astana,Comfort,9,90,2023-03-15,1,Foundation,78,80,1,0
+R01268,BIP-212,Astana,Comfort,20,160,2024-12-21,3,Кладка стен,180,210,18,-999
+R00914,BIP-153,Shymkent,Economy,20,120,12.10.2023,3,walls,180,187,4,1
+R00204,BIP-035,Atyrau,комфорт,17,153,2024-01-07,1,Foundation,94,120,0,0
+R00684,BIP-115,Almaty,Economy,19,114,2023-06-03,1,Foundation,98,104,1,1
+R00215,BIP-036,Karaganda,Economy,10,60,07.11.2024,6,Приёмка,30,23,2,1
+R00757,BIP-127,Astana,Economy,15,135,2023-01-30,2,Frame,180,189,4,0
+R00822,BIP-138,алматы ,Comfort,19,133,2023-01-31,1,Foundation,98,95,1,2
+R00556,BIP-093,Atyrau,Comfort,16,144,09/12/2023,5,Facade & finishing,148,155,3,0
+R01263,BIP-211,Aktau,Economy,19,114,2024-05-07,4,Networks & utilities,89,155,0,32
+R01104,BIP-185,Shymkent,Comfort,13,91,16/11/2023,1,Фундамент,86,91,1,1
+R01119,BIP-187,Almaty,Economy,11,66,26/10/2024,4,Networks & utilities,81,95,2,5
+R01309,BIP-219,Astana,Economy,17,102,28.08.2023,2,Frame,204,210,4,0
+R00799,BIP-134,Shymkent,Comfort,11,88,08/04/2023,2,Frame,132,142,8,2
+R00957,BIP-160,Astana,Business,10,90,10/09/2024,4,Networks & utilities,80,122,2,20
+R00605,BIP-101,Almaty,Comfort,14,140,05.07.2024,6,Acceptance,30,54,1,15
+R00124,BIP-021,астана,комфорт,11,66,12/11/2023,5,Facade & finishing,133,131,1,2
+R01190,BIP-199,Karaganda,Business,15,90,18/06/2023,3,Walls & masonry,140,159,8,2
+R00567,BIP-095,Astana,Economy,9,81,06.04.2023,4,Networks & utilities,79,79,0,0
+R01305,BIP-218,Atyrau,эконом,10,90,09.12.2023,4,Networks & utilities,80,110,3,13
+R00503,BIP-084,ALMATY,Economy,15,135,2025-02-25,6,acceptance,30,37,3,2
+R01197,BIP-200,Aktau,Comfort,12,72,2024-08-22,4,Инженерные сети,82,160,2,25
+R00322,BIP-054,Shymkent,Economy,21,189,14.04.2024,5,Facade & finishing,163,182,0,1
+R00750,BIP-126,Aktau,Comfort,9,63,08.08.2023,1,Фундамент,78,99,1,1
+R00103,BIP-018,Astana,Business,20,200,08.04.2023,2,Frame,240,263,15,0
+R00855,BIP-143,Almaty,Comfort,14,112,2024-11-05,4,Networks & utilities,84,94,2,3
+R00446,BIP-075,Almaty,Economy,14,112,08/09/2024,3,Walls & masonry,132,143,5,2
+R00392,BIP-066,Almaty,Business,20,180,25/09/2023,3,Walls & masonry,180,208,14,1
+R00296,BIP-050,Almaty,Comfort,9,72,12/01/2023,3,Кладка стен,92,99,3,0
+R01065,BIP-178,Алматы,Comfort,11,88,2024-08-01,4,Networks & utilities,81,84,2,1
+R00311,BIP-052,алматы ,Comfort,21,168,2026-04-04,6,Приёмка,30,35,1,3
+R01416,BIP-237,Astana,Business,9,72,13.06.2023,1,Foundation,78,76,,1
+R00488,BIP-082,Karaganda,Comfort,20,160,31.03.2024,3,Walls & masonry,180,199,8,2
+R00325,BIP-055,Astana,Business,15,150,2023-09-26,2,Frame,180,185,2,0
+R00047,BIP-008,Нур-Султан,Economy,15,135,2025-10-17,6,Acceptance,30,45,0,8
+R00163,BIP-028,Алматы,Comfort,13,130,01.11.2022,2,Frame,156,167,7,2
+R00527,BIP-088,Astana,Comfort,22,176,15/04/2026,6,acceptance,30,32,2,-999
+R00297,BIP-050,Almaty,Comfort,9,72,2023-04-14,4,Инженерные сети,79,90,2,5
+R01049,BIP-175,Astana,бизнес,15,120,2025-02-03,6,acceptance,30,35,1,2
+R01164,BIP-195,Atyrau,Economy,18,108,2022-09-03,1,Фундамент,96,95,1,2
+R00615,BIP-103,Shymkent,Economy,10,60,30.06.2024,4,Инженерные сети,80,92,3,7
+R00018,BIP-004,алматы ,Business,12,96,08/09/2023,1,Foundation,84,101,0,2
+R00980,BIP-164,Актау,Comfort,15,105,2024-08-26,3,Walls & masonry,140,190,26,2
+R01373,BIP-229,Astana,Business,15,120,24.05.2024,6,Приёмка,30,29 дн,1,2
+R01276,BIP-213,Shymkent,Comfort,14,84,2025-01-28,5,Facade & finishing,142,4.63 мес,2,2
+R01283,BIP-214,Karaganda,Business,14,126,2024-03-22,6,Acceptance,30,31,0,1
+R01165,BIP-195,Atyrau,Economy,18,-999,08.12.2022,2,Frame,216,206,3,1
+R00349,BIP-059,Karaganda,Economy,0,168,22.05.2023,2,Frame,252,245,0,1
+R00126,BIP-022,Almaty,Economy,23,230,05.03.2023,1,Foundation,106,104,0,2
+R00887,BIP-148,астана,Economy,13,117,2024-11-23,6,Acceptance,30,24,0,1
+R00417,BIP-070,Karaganda,бизнес,11,77,2024-05-13,4,Networks & utilities,81,107,2,9
+R00785,BIP-131,Almaty,Business,17,102,2025-10-24,6,acceptance,30,65,2,20
+R00017,BIP-003,Нур-Султан,Business,14,112,06.09.2025,6,Acceptance,30,34,2,2
+R00044,BIP-008,ASTANA ,Economy,15,135,2024-10-12,3,Walls & masonry,140,154,,-999
+R01332,BIP-223,ASTANA ,эконом,13,130,22/12/2022,1,Foundation,86,106,3,0
+R00588,BIP-099,Almaty,Business,20,160,2022-07-23,1,Foundation,100,99,3,1
+R00679,BIP-114,Almaty,Comfort,17,102,2024-04-24,2,Frame,204,205,1,2
+R00479,BIP-080,Atyrau,Comfort,16,112,01/07/2025,6,Acceptance,30,38,3,5
+R00316,BIP-053,Almaty,эконом,14,112,2024-09-27,5,Facade & finishing,142,132,3,1
+R01363,BIP-228,Shymkent,Business,14,140,2022-10-06,2,Монолит,168,180,8,0
+R01208,BIP-202,Shymkent,Comfort,14,126,2023-04-11,3,Walls & masonry,132,143,5,1
+R00798,BIP-134,Shymkent,Comfort,11,88,2023-01-16,1,Фундамент,82,83,3,1
+R00529,BIP-089,Nur-Sultan,Comfort,17,153,2023-08-02,2,Каркас,204,218,8,2
+R00808,BIP-135,Almaty,Economy,17,119,2024-03-24,5,Facade & finishing,151,174,2,0
+R00763,BIP-128,Aktau,эконом,18,144,27.01.2024,2,Каркас,216,226,6,2
+R00054,BIP-010,Atyrau,Comfort,17,102,14.12.2023,1,Foundation,94,97,0,2
+R00867,BIP-145,Karaganda,Business,15,135,15.05.2024,4,Networks & utilities,85,98,1,5
+R00423,BIP-071,Karaganda,Comfort,16,96,15.10.2024,4,Networks & utilities,86,89,1,1
+R01105,BIP-185,Шымкент,комфорт,13,91,10.02.2024,2,Frame,156,161,4,1
+R00581,BIP-097,Almaty,Business,12,96,20.10.2024,6,Acceptance,30,35,3,2
+R01331,BIP-222,Astana,комфорт,19,152,2024-08-04,6,Acceptance,30,43,0,6
+R00251,BIP-042,Astana,бизнес,18,108,20.01.2025,6,Acceptance,30,43,,5
+R00580,BIP-097,Almaty,бизнес,12,96,06.06.2024,5,Facade & finishing,136,145,2,0
+R01331,BIP-222,Astana,комфорт,19,152,2024-08-04,6,Acceptance,30,43,0,6
+R00658,BIP-110,Shymkent,комфорт,14,140,17.08.2024,5,Facade & finishing,142,146,1,1
+R01419,BIP-237,Astana,Business,9,72,17.03.2024,4,Networks & utilities,79,84,1,3
+R00791,BIP-132,Karaganda,Economy,18,N/A,26/08/2025,6,Acceptance,30,67,2,17
+R00838,BIP-140,Astana,эконом,12,108,2023-10-19,5,Facade & finishing,136,158,2,2
+R00661,BIP-111,Shymkent,Business,10,100,02/03/2023,2,Frame,120,170,36,2
+R00405,BIP-068,Almaty,Business,10,100,2024-06-19,4,Инженерные сети,80,118,1,14
+R01274,BIP-213,Shymkent,Comfort,14,84,2024-06-26,3,Walls & masonry,132,145,5,0
+R00773,BIP-129,Astana,Business,23,138,14.04.2026,6,acceptance,30,44,0,10
+R01354,BIP-226,Atyrau,Business,13,117,2024-05-06,5,Facade & finishing,139,140,2,2
+R01138,BIP-190,Актобе,Comfort,14,98,2025-03-08,5,finishing,142,132,1,0
+R00032,BIP-006,Almaty,Comfort,20,180,2024-12-15,3,Кладка стен,180,187,3,2
+R00686,BIP-115,Almaty,Economy,19,114,24.04.2024,3,Walls & masonry,172,177,3,0
+R00559,BIP-094,Astana,эконом,15,120,2022-12-11,2,Frame,180,209,19,1
+R01066,BIP-178,алматы ,комфорт,11,88,21.10.2024,5,Facade & finishing,133,138,3,0
+R00606,BIP-102,Almaty,Comfort,9,81,2023-10-21,1,Foundation,78,79,,2
+R01014,BIP-170,Astana,бизнес,15,150,21.07.2023,1,Фундамент,90,84,0,2
+R01252,BIP-209,Astana,Comfort,17,136,2024-10-19,5,Фасад и отделка,151,155,1,1
+R00604,BIP-101,ALMATY,Comfort,14,140,14.02.2024,5,Facade & finishing,142,165,3,1
+R00308,BIP-052,Almaty,Comfort,21,168,2025-01-17,3,Walls & masonry,188,187,1,2
+R01307,BIP-218,Atyrau,Economy,10,90,2024-07-06,6,Acceptance,30,33,0,2
+R00499,BIP-084,Almaty,Economy,15,135,25/08/2023,2,Frame,180,185,3,0
+R00771,BIP-129,Astana,Business,23,138,26/07/2025,4,Networks & utilities,93,130,2,26
+R01219,BIP-204,Astana,Economy,11,99,2023-08-28,2,Монолит,132,138,,1
+R01424,BIP-238,Astana,Comfort,19,114,2024-05-18,3,Кладка стен,172,204,13,1
+R00406,BIP-068,Almaty,бизнес,10,100,2024-09-07,5,Фасад и отделка,130,135,0,1
+R00025,BIP-005,Karaganda,Economy,16,112,2023-02-16,2,Frame,192,221,21,1
+R00207,BIP-035,Atyrau,Comfort,17,153,05.04.2025,4,Networks & utilities,87,114,2,10
+R01170,BIP-196,Almaty,Comfort,18,108,2023-12-30,1,Foundation,96,123,2,2
+R00502,BIP-084,Almaty,эконом,15,135,03.10.2024,5,Facade & finishing,145,147,0,2
+R00607,BIP-102,Almaty,Comfort,9,81,07.01.2024,2,Frame,108,108,3,0
+R01015,BIP-170,Astana,Business,15,150,2023-10-19,2,Frame,180,172,0,1
+R00609,BIP-102,ALMATY,комфорт,9,81,2024-07-25,4,Networks & utilities,79,69,0,1
+R00665,BIP-111,Shymkent,Business,10,100,2024-05-05,6,Acceptance,30,52,2,15
+R00550,BIP-092,Aktobe,бизнес,11,110,24/11/2024,5,Фасад и отделка,133,152,2,2
+R00393,BIP-066,Almaty,бизнес,20,180,2024-03-23,4,Networks & utilities,90,114 дн,1,16
+R01278,BIP-214,Караганда,Business,14,126,2022-07-17,1,Foundation,88,113,3,1
+R00363,BIP-061,алматы ,Comfort,20,120,2025-04-23,4,Networks & utilities,90,173,1,54
+R00494,BIP-083,Караганда,Comfort,18,126,2023-09-02,3,Кладка стен,164,177,10,0
+R01052,BIP-176,Nur-Sultan,комфорт,14,112,04.12.2023,3,Walls & masonry,132,173,23,0
+R00368,BIP-062,Shymkent,Comfort,24,144,2024-01-22,3,Walls & masonry,212,219,3,2
+R00415,BIP-070,Караганда,Business,11,77,16.09.2023,2,Frame,132,145,8,0
+R00925,BIP-155,Almaty,Comfort,15,90,21.12.2022,2,Frame,180,193,10,1
+R00553,BIP-093,Атырау,Comfort,16,144,09.10.2022,2,Frame,192,194,1,1
+R01285,BIP-215,Almaty,Business,14,84,2022-11-30,2,Каркас,168,170,1,0
+R01185,BIP-198,Shymkent,бизнес,17,170,27.01.2025,4,networks,87,121,1,11
+R00829,BIP-139,Aktobe,Comfort,17,153,2022-12-26,2,Frame,204,228,14,0
+R01428,BIP-239,Astana,Economy,16,160,01.05.2023,1,Foundation,92,100,2,2
+R00427,BIP-072,Shymkent,Comfort,19,114,2024-02-16,2,Frame,228,226,2,-999
+R01038,BIP-174,Aktobe,Business,21,210,03.07.2023,1,Foundation,102,101,3,0
+R00979,BIP-164,Aktau,Comfort,15,105,2024-02-28,2,Frame,180,208,12,0
+R00369,BIP-062,Шымкент,Comfort,0,144,2024-08-21,4,Networks & utilities,94,93,2,0
+R00283,BIP-048,Aktobe,Economy,12,108,2023-06-12,2,Frame,144,139,3,0
+R01073,BIP-179,Astana,Comfort,11,88,03/08/2024,6,Acceptance,30,36,0,2
+R00645,BIP-108,Astana,Economy,18,162,09.02.2024,4,Networks & utilities,88,109 дн,0,13
+R01270,BIP-212,Astana,Comfort,20,160,17.09.2025,5,Facade & finishing,160,177,0,0
+R00583,BIP-098,Karaganda,Business,25,250,2024-02-20,2,Frame,300,353,23,0
+R01038,BIP-174,Aktobe,Business,21,210,03.07.2023,1,Foundation,102,101,3,0
+R00927,BIP-155,Алматы,Comfort,15,90,06/11/2023,4,Networks & utilities,85,108,2,11
+R00851,BIP-142,Нур-Султан,Business,14,126,2024-06-17,6,Acceptance,30,0.9 мес,3,0
+R00294,BIP-050,Almaty,Comfort,9,72,2022-07-10,1,Foundation,78,73,3,1
+R01131,BIP-189,Astana,Economy,19,190,14.10.2024,4,Networks & utilities,89,104,1,5
+R00210,BIP-036,Karaganda,эконом,10,60,16.06.2023,1,Foundation,80,88,3,2
+R00960,BIP-161,Shymkent,Comfort,19,133,2023-08-27,1,Foundation,98,98,2,1
+R00852,BIP-143,Almaty,комфорт,14,112,2023-10-14,1,Foundation,88,93,0,0
+R01176,BIP-197,Almaty,Economy,10,100,2023-08-01,1,Foundation,80,86,1,1
+R00342,BIP-058,Shymkent,Comfort,16,96,12.01.2024,1,Foundation,92,91,1,2
+R00264,BIP-045,Almaty,Comfort,14,112,2022-12-01,1,Foundation,88,95,0,1
+R00653,BIP-109,Nur-Sultan,Business,15,120,2025-04-15,6,Acceptance,30,26,2,2
+R00037,BIP-007,Astana,комфорт,16,144,11/01/2023,2,Frame,192,205,6,2
+R00330,BIP-056,Нур-Султан,Economy,15,120,21.08.2023,1,Foundation,90,106,3,2
+R00911,BIP-152,Shymkent,Economy,14,126,2024-10-28,6,acceptance,30,36,2,4
+R01155,BIP-193,Astana,Comfort,15,120,2024-10-13,4,Networks & utilities,85,83,1,1
+R00487,BIP-082,Karaganda,комфорт,20,160,2023-08-04,2,Frame,240,246,4,1
+R00776,BIP-130,Aktobe,Business,12,108,09.07.2024,3,Walls & masonry,116,117,1,0
+R00155,BIP-026,Almaty,Comfort,15,135,2025-04-14,6,Acceptance,30,32,3,
+R00269,BIP-045,Алматы,комфорт,14,112,2024-08-06,6,Приёмка,30,37,0,3
+R01388,BIP-232,Karaganda,Comfort,19,152,25.11.2024,3,Walls & masonry,172,170,1,0
+R01351,BIP-226,Atyrau,бизнес,13,117,09/05/2023,2,Frame,156,150,1,2
+R01174,BIP-196,Almaty,Comfort,18,108,2025-07-16,5,finishing,154,179,1,1
+R01342,BIP-224,Almaty,Comfort,19,114,2024-02-15,5,Фасад и отделка,157,161,3,1
+R00014,BIP-003,Astana,Business,14,112,2024-09-13,3,Walls & masonry,132,156,13,2
+R00743,BIP-124,Шымкент,Economy,17,153,18/12/2025,6,acceptance,30,35 дн,1,2
+R01194,BIP-200,Aktau,Comfort,12,72,13.09.2023,1,Фундамент,84,81,1,1
+R01326,BIP-222,Нур-Султан,Comfort,19,152,22.07.2022,1,Foundation,98,130,0,0
+R01403,BIP-234,Astana,Business,19,114,2024-12-25,6,Acceptance,30,46,2,6
+R01229,BIP-205,Astana,Comfort,12,96,30.10.2024,6,acceptance,30,54,0,10
+R00868,BIP-145,Karaganda,бизнес,15,135,2024-08-08,5,Facade & finishing,145,155,3,2
+R01409,BIP-235,Atyrau,Comfort,19,171,29/01/2025,6,Acceptance,30,34,1,3
+R00451,BIP-076,Aktobe,Comfort,17,102,2024-03-30,2,Frame,204,237,26,2
+R00642,BIP-108,Astana,Economy,18,162,2022-10-21,1,Foundation,96,103,3,2
+R00519,BIP-087,Almaty,Economy,16,112,29.12.2023,4,Инженерные сети,86,126,3,16
+R01115,BIP-186,Almaty,Comfort,13,104,03.09.2025,6,Acceptance,30,35,0,2
+R00597,BIP-100,алматы ,Comfort,16,128,16/08/2024,4,Инженерные сети,86,90,2,3
+R00995,BIP-166,Atyrau,Comfort,10,100,2024-10-05,6,Приёмка,30,31 дн,N/A,0
+R01186,BIP-198,Shymkent,Business,17,170,2025-04-24,5,finishing,151,161,1,2
+R00537,BIP-090,алматы ,Economy,16,160,06.06.2024,4,networks,86,87,2,1
+R00099,BIP-017,Nur-Sultan,Comfort,21,168,26.02.2024,4,Networks & utilities,91,-45,1,1
+R00112,BIP-019,ALMATY,Economy,9,81,27.05.2024,5,Facade & finishing,127,145,0,1
+R00004,BIP-001,Almaty,Economy,18,162,2024-03-01,5,Facade & finishing,154,197,N/A,2
+R01359,BIP-227,Almaty,Comfort,9,81,2024-03-03,4,Networks & utilities,79,77 дн,1,0
+R00041,BIP-007,ASTANA ,Comfort,16,144,07/08/2024,6,acceptance,30,34,1,2
+R00051,BIP-009,Atyrau,Business,13,91,24.11.2024,4,Networks & utilities,83,81,3,1
+R00362,BIP-061,Алматы,Comfort,20,120,25.10.2024,3,Walls & masonry,180,224,24,2
+R01207,BIP-202,Shymkent,Comfort,14,126,2022-10-25,2,Монолит,168,182,11,2
+R00003,BIP-001,ALMATY,Economy,18,162,04.12.2023,4,Networks & utilities,88,152,1,28
+R00108,BIP-019,Almaty,эконом,9,81,2023-06-05,1,Foundation,78,83,1,1
+R00152,BIP-026,Almaty,Comfort,15,135,2024-04-09,3,walls,140,177,22,1
+R01062,BIP-178,Almaty,Comfort,11,88,14/09/2023,1,Фундамент,82,2.9 мес,0,0
+R01338,BIP-224,Almaty,Comfort,19,114,08.07.2022,1,Foundation,98,98,1,1
+R00146,BIP-025,Astana,Economy,18,144,02/04/2024,3,Кладка стен,164,182,8,0
+R00751,BIP-126,Aktau,Comfort,9,63,2023-10-25,2,Frame,108,137,17,2
+R00090,BIP-016,Astana,Comfort,17,102,2022-11-17,1,Фундамент,94,96,0,2
+R00807,BIP-135,Almaty,Economy,17,119,2023-12-28,4,Networks & utilities,87,123,2,24
+R00194,BIP-033,Shymkent,Comfort,11,77,2024-05-05,3,Walls & masonry,108,171,29,0
+R01349,BIP-225,Shymkent,Comfort,15,150,09.12.2024,6,Acceptance,30,33,1,2
+R01253,BIP-209,Astana,Comfort,17,136,19.03.2025,6,Acceptance,30,26,2,1
+R01011,BIP-169,Atyrau,Business,16,160,29.09.2023,4,Networks & utilities,86,203,1,52
+R00535,BIP-090,Almaty,эконом,16,160,2023-07-02,2,Монолит,192,193,0,0
+R00104,BIP-018,Astana,Business,20,200,04.12.2023,3,Walls & masonry,180,209,21,0
+R00549,BIP-092,Aktobe,Business,11,110,04.09.2024,4,Networks & utilities,81,121,0,27
+R00599,BIP-100,Almaty,Comfort,16,128,07.04.2025,6,Acceptance,30,33,1,1
+R00565,BIP-095,Astana,Economy,9,81,18.09.2022,2,Frame,108,112,2,2
+R01102,BIP-184,ASTANA ,Economy,20,180,18/08/2025,5,Фасад и отделка,160,198,3,2
+R01308,BIP-219,Astana,эконом,17,102,26.05.2023,1,Foundation,94,92,1,0
+R00782,BIP-131,Almaty,Business,17,102,25/09/2024,3,Кладка стен,156,190,22,2
+R00643,BIP-108,Astana,Economy,18,162,2023-01-25,2,Frame,216,273,42,2
+R00648,BIP-109,Astana,Business,15,120,15/07/2023,1,Фундамент,90,91,0,2
+R00254,BIP-043,астана,бизнес,12,84,2023-05-05,3,Walls & masonry,116,311,143,1
+R01048,BIP-175,Astana,Business,15,120,11/09/2024,5,Facade & finishing,145,185 дн,3,0
+R00872,BIP-146,алматы ,Business,15,150,24/04/2023,3,walls,140,161,9,2
+R00310,BIP-052,Almaty,Comfort,21,168,23/10/2025,5,Facade & finishing,163,165,3,2
+R00724,BIP-121,Almaty,Comfort,11,88,2025-01-03,5,Facade & finishing,133,130,3,
+R01254,BIP-210,Astana,эконом,18,180,11.09.2022,1,Foundation,96,96,2,1
+R01372,BIP-229,Astana,Business,15,120,2023-12-31,5,Facade & finishing,145,143,3,2
+R01375,BIP-230,Nur-Sultan,Business,13,78,2024-03-07,2,Монолит,156,148,0,1
+R00726,BIP-122,Shymkent,Comfort,17,136,2022-10-19,1,Фундамент,94,98,2,2
+R00444,BIP-075,Almaty,Economy,14,112,2023-12-27,1,Foundation,88,93,1,1
+R00708,BIP-119,Atyrau,Economy,15,120,2022-08-13,1,Foundation,90,95,3,1
+R00396,BIP-067,Актобе,Comfort,17,136,16/02/2023,1,Foundation,94,3.43 мес,0,2
+R01089,BIP-182,Almaty,Comfort,12,120,2024-12-18,4,networks,82,114,1,12
+R01084,BIP-181,Алматы,Business,15,135,2025-04-22,5,Facade & finishing,145,158,3,2
+R00191,BIP-032,Shymkent,Business,14,98,10.05.2024,6,Acceptance,30,34,2,2
+R00498,BIP-084,Almaty,Economy,15,135,27/05/2023,1,Foundation,90,97,0,1
+R01024,BIP-171,Astana,Comfort,10,80,19.03.2024,5,Facade & finishing,130,147,1,2
+R01191,BIP-199,Karaganda,Business,15,90,2023-11-05,4,Инженерные сети,85,110,3,17
+R00533,BIP-089,ASTANA ,комфорт,17,153,2025-03-22,6,Приёмка,30,42,3,6
+R00312,BIP-053,Almaty,Economy,14,112,2023-06-13,1,Foundation,88,99,2,0
+R01154,BIP-193,Astana,Comfort,15,120,26.05.2024,3,Walls & masonry,140,139,3,2
+R00976,BIP-163,Almaty,Comfort,19,152,2025-03-03,5,finishing,157,175,3,0
+R00046,BIP-008,Astana,Economy,15,135,2025-05-25,5,Facade & finishing,145,148,3,2
+R00990,BIP-166,Atyrau,Comfort,10,100,2023-05-14,1,Foundation,80,86,2,1
+R00008,BIP-002,Almaty,Business,9,63,03.09.2023,3,walls,92,121,13,2
+R00922,BIP-154,Алматы,эконом,9,54,02.10.2023,5,finishing,127,140,3,0
+R00984,BIP-165,Shymkent,Comfort,17,153,2023-07-04,1,Фундамент,94,100,1,2
+R00089,BIP-015,Атырау,Business,23,207,2024-12-22,6,Acceptance,30,34,1,2
+R00127,BIP-022,Almaty,эконом,23,230,19/06/2023,2,Каркас,276,294,9,1
+R00857,BIP-143,Almaty,Comfort,14,112,19/06/2025,6,acceptance,30,32,3,1
+R00275,BIP-046,Aktobe,Economy,21,210,2024-12-20,6,Acceptance,30,55,0,8
+R00476,BIP-080,Atyrau,Comfort,16,112,2024-06-14,3,Walls & masonry,148,169,17,0
+R00287,BIP-048,Aktobe,эконом,12,108,2024-10-02,6,Acceptance,30,27,0,0
+R00518,BIP-087,Almaty,Economy,16,112,03/08/2023,3,walls,148,200,38,2
+R00612,BIP-103,Шымкент,Economy,10,60,2023-09-04,1,Foundation,80,84,0,0
+R00500,BIP-084,Almaty,Economy,15,135,2024-02-21,3,Walls & masonry,140,153,8,0
+R00594,BIP-100,алматы ,Comfort,16,128,11.06.2023,1,Foundation,92,100,1,2
+R00693,BIP-116,Нур-Султан,Business,14,84,2024-09-15,4,Инженерные сети,84,89,0,2
+R00795,BIP-133,Atyrau,Economy,23,184,18/09/2024,4,Инженерные сети,93,109,0,8
+R00315,BIP-053,Almaty,Economy,14,112,2024-07-05,4,Инженерные сети,84,80 дн,,0
+R01057,BIP-177,Shymkent,Economy,14,126,22.05.2023,2,Frame,168,171,2,1
+R00383,BIP-064,ALMATY,Economy,18,180,19.01.2025,6,Acceptance,30,40,0,3
+R00359,BIP-060,Almaty,Economy,16,160,2024-05-24,6,Acceptance,30,35,1,3
+R00117,BIP-020,Актобе,Economy,15,90,03.12.2024,4,Инженерные сети,85,86,2,0
+R01350,BIP-226,Atyrau,Business,13,117,2023-02-12,1,Foundation,86,87,1,2
+R00699,BIP-117,Karaganda,Comfort,15,105,2023-10-05,4,networks,85,106,1,14
+R01341,BIP-224,Almaty,комфорт,19,114,18/11/2023,4,Networks & utilities,89,89,2,0
+R00893,BIP-149,Almaty,Comfort,22,198,22.08.2025,6,Приёмка,30,34,3,2
+R00011,BIP-002,Almaty,Business,9,N/A,27.06.2024,6,Acceptance,30,38,1,4
+R00074,BIP-013,ASTANA ,Business,18,126,09.06.2023,3,Walls & masonry,164,158,2,0
+R00192,BIP-033,Шымкент,Comfort,11,77,04.10.2023,1,Foundation,82,87,2,2
+R00176,BIP-030,Astana,Comfort,13,104,2023-09-12,3,Walls & masonry,124,168,22,2
+R00874,BIP-146,алматы ,Business,15,150,05.12.2023,5,finishing,145,162,2,1
+R00788,BIP-132,Karaganda,Economy,18,180,2024-07-16,3,Walls & masonry,164,434,147,0
+R01148,BIP-192,Astana,Comfort,18,180,10.12.2023,3,Walls & masonry,164,179,7,1
+R00070,BIP-012,Атырау,Comfort,17,136,08.06.2024,5,Фасад и отделка,151,156,1,2
+R01068,BIP-179,Astana,Comfort,11,88,2023-02-14,1,Foundation,82,83,2,1
+R00174,BIP-030,Astana,Comfort,13,104,2023-01-13,1,Foundation,86,87,2,0
+R00678,BIP-114,Almaty,Comfort,17,102,21.01.2024,1,Foundation,94,102,2,0
+R01434,BIP-240,Караганда,Business,18,180,07.02.2023,1,Foundation,96,102,3,0
+R01106,BIP-185,Shymkent,комфорт,13,91,2024-07-15,3,Walls & masonry,124,141,11,2
+R00439,BIP-074,Shymkent,Comfort,13,78,2024-01-15,2,Frame,156,173,8,1
+R01310,BIP-219,Astana,Economy,17,102,19.03.2024,3,Walls & masonry,156,166,6,1
+R00804,BIP-135,Алматы,Economy,17,119,2022-09-30,1,Foundation,94,96 дн,1,1
+R01334,BIP-223,Astana,эконом,13,130,21.08.2023,3,Walls & masonry,124,157,19,2
+R00812,BIP-136,Aktobe,Comfort,12,84,21/02/2023,3,walls,116,145,13,N/A
+R00007,BIP-002,Алматы,Business,9,63,18.05.2023,2,Frame,108,119,9,1
+R00184,BIP-031,Aktobe,Business,19,190,21/07/2025,5,finishing,157,167,3,1
+R00386,BIP-065,Astana,Comfort,17,136,2024-05-22,3,Walls & masonry,156,340,132,0
+R00803,BIP-134,Shymkent,Comfort,11,88,05.07.2024,6,Acceptance,30,37,0,3
+R00992,BIP-166,Atyrau,комфорт,10,100,30.11.2023,3,Кладка стен,100,124,16,2
+R00020,BIP-004,Almaty,Business,12,96,2024-04-23,3,Walls & masonry,116,130,6,2
+R01417,BIP-237,Astana,Business,9,72,2023-08-30,2,Frame,108,111,2,0
+R01129,BIP-189,астана,Economy,19,190,10.09.2023,2,Frame,228,231,2,1
+R01242,BIP-208,Шымкент,Comfort,14,98,26.11.2023,1,Foundation,88,91,3,1
+R01340,BIP-224,Алматы,Comfort,19,114,30.05.2023,3,Walls & masonry,172,169,2,0
+R00555,BIP-093,Атырау,Comfort,16,144,2023-09-14,4,networks,86,93,3,3
+R00178,BIP-030,Astana,Comfort,13,104,06.04.2024,5,Facade & finishing,139,167,1,1
+R00175,BIP-030,ASTANA ,Comfort,13,104,2023-04-09,2,Монолит,156,209,28,1
+R01028,BIP-172,Almaty,Business,13,104,2024-09-03,3,Кладка стен,124,138,8,1
+R00137,BIP-023,Nur-Sultan,Economy,22,198,01.08.2025,6,Acceptance,30,33,3,1
+R00558,BIP-094,Astana,Economy,15,120,2022-09-12,1,Foundation,90,99,0,2
+R00769,BIP-129,Astana,Business,23,138,2024-04-02,2,Frame,276,299,10,0
+R01203,BIP-201,ALMATY,Economy,17,119,2023-10-15,4,Networks & utilities,87,159,0,-999
+R00856,BIP-143,Almaty,Comfort,14,112,2025-01-28,5,Фасад и отделка,142,147,1,1
+R00151,BIP-026,алматы ,Comfort,15,135,12.10.2023,2,Frame,180,184,3,1
+R00380,BIP-064,Almaty,Economy,18,180,10.12.2023,3,Walls & masonry,164,163,1,2
+R00525,BIP-088,Astana,Comfort,22,176,2025-07-31,4,Инженерные сети,92,84,3,0
+R00023,BIP-004,Almaty,Business,12,96,2025-03-23,6,acceptance,30,31,3,0
+R00877,BIP-147,Karaganda,Economy,19,133,24/10/2023,2,Frame,228,243,-999,1
+R00939,BIP-157,Shymkent,Economy,24,168,2025-06-07,4,Networks & utilities,94,111 дн,0,8
+R00950,BIP-159,Astana,Economy,14,98,2024-06-18,3,Walls & masonry,132,134,1,1
+R00221,BIP-037,Атырау,комфорт,19,152,2025-04-11,6,Acceptance,30,22,3,1
+R00410,BIP-069,Нур-Султан,Business,13,91,2023-09-19,3,Walls & masonry,124,135,7,0
+R00831,BIP-139,Aktobe,Comfort,17,153,2023-12-21,4,Networks & utilities,87,112,N/A,15
+R00071,BIP-012,Atyrau,Comfort,17,,06.11.2024,6,Acceptance,30,24,3,0
+R00019,BIP-004,Almaty,Business,12,96,01.12.2023,2,Каркас,144,150,3,0
+R00277,BIP-047,Караганда,Comfort,14,126,28.12.2023,2,Frame,168,176,5,0
+R00288,BIP-049,Astana,Economy,20,160,2023-08-04,1,Foundation,100,103,0,2
+R00466,BIP-078,Almaty,Economy,15,90,05.05.2024,5,Facade & finishing,145,144,-999,1
+R00839,BIP-140,астана,Economy,12,108,03.03.2024,6,Acceptance,30,38,1,5
+R01212,BIP-203,Astana,Comfort,16,128,08/03/2023,1,Foundation,92,104,3,1
+R01294,BIP-216,Almaty,Comfort,15,150,24.12.2023,5,finishing,145,193,2,0
+R00416,BIP-070,Karaganda,бизнес,11,77,2024-01-26,3,Walls & masonry,108,148,30,0
+R00036,BIP-007,Astana,Comfort,16,144,2022-10-11,1,Foundation,92,95,1,2
+R00118,BIP-020,Aktobe,Economy,15,90,2025-02-26,5,Facade & finishing,145,149,3,2
+R00366,BIP-062,Shymkent,Comfort,24,144,2022-12-22,1,Foundation,108,107,3,2
+R00094,BIP-016,Astana,комфорт,17,102,2024-05-11,5,Facade & finishing,151,150,3,2
+R01398,BIP-234,астана,Business,19,114,2022-12-12,1,Foundation,98,98,1,0
+R00583,BIP-098,Karaganda,Business,25,250,2024-02-20,2,Frame,300,353,23,0
+R01411,BIP-236,Almaty,Business,12,84,2023-02-03,2,Frame,144,142,2,2
+R01421,BIP-237,Astana,бизнес,9,72,09.10.2024,6,Приёмка,30,39,0,6
+R00770,BIP-129,астана,Business,23,138,2025-01-03,3,Walls & masonry,204,227,15,0
+R00690,BIP-116,Astana,Business,14,84,2023-08-24,1,Foundation,88,88,1,2
+R01111,BIP-186,Almaty,Comfort,13,104,2024-04-19,2,Frame,156,172,7,1
+R01034,BIP-173,Shymkent,Comfort,16,160,09.07.2024,3,Walls & masonry,148,7.73 мес,43,1
+R01364,BIP-228,Shymkent,Business,14,140,2023-03-23,3,Walls & masonry,132,165,18,2
+R01393,BIP-233,Shymkent,комфорт,16,144,2024-04-24,2,Монолит,192,207,9,2
+R00066,BIP-012,Atyrau,комфорт,17,136,2022-12-15,1,Foundation,94,86,3,1
+R01167,BIP-195,Atyrau,эконом,18,108,23.12.2023,4,Networks & utilities,88,86,0,1
+R00654,BIP-110,Shymkent,Comfort,14,140,03.05.2023,1,Foundation,88,86,1,1
+R00421,BIP-071,Karaganda,Comfort,16,96,10.11.2023,2,Каркас,192,205,8,0
+R01439,BIP-240,Караганда,бизнес,18,180,2025-01-25,6,Приёмка,30,36,1,2
+R01401,BIP-234,Astana,Business,19,114,2024-04-23,4,networks,89,88,2,-999
+R00819,BIP-137,Shymkent,Economy,21,210,2025-04-06,4,Networks & utilities,91,118 дн,2,18
+R00840,BIP-141,Актобе,Comfort,14,112,13.03.2023,1,Foundation,88,93,3,0
+R00624,BIP-105,Atyrau,комфорт,19,152,2022-10-08,1,Foundation,98,106,0,
+R00320,BIP-054,Shymkent,Economy,21,189,10.07.2023,3,Walls & masonry,188,237,26,1
+R00063,BIP-011,Karaganda,Business,19,133,15.01.2025,4,Инженерные сети,89,97,0,3
+R01312,BIP-219,Nur-Sultan,эконом,17,102,2024-11-17,5,Facade & finishing,151,154,0,2
+R00707,BIP-118,ASTANA ,Comfort,17,136,2025-10-23,6,Acceptance,30,21,3,1
+R01042,BIP-174,Aktobe,Business,21,210,27.03.2025,5,Facade & finishing,163,165 дн,0,1
+R00895,BIP-150,Astana,Comfort,21,210,2023-12-15,2,Каркас,252,265,9,0
+R01279,BIP-214,Karaganda,Business,14,126,2022-10-13,2,Frame,168,182,11,2
+R00931,BIP-156,Astana,Comfort,12,120,01/08/2023,2,Frame,144,161,11,2
+R01247,BIP-208,Shymkent,Comfort,14,98,01.08.2025,6,Acceptance,30,38,2,3
+R01323,BIP-221,Karaganda,Comfort,18,108,06/03/2025,4,Networks & utilities,88,121,0,22
+R00197,BIP-033,Shymkent,Comfort,11,77,2025-03-23,6,Acceptance,30,40,0,5
+R01330,BIP-222,Astana,Comfort,19,152,29/02/2024,5,Facade & finishing,157,231,3,1
+R00534,BIP-090,Almaty,Economy,16,160,01.04.2023,1,Фундамент,92,96,0,1
+R01050,BIP-176,Astana,Comfort,14,112,23.03.2023,1,Foundation,88,97,2,2
+R00138,BIP-024,Karaganda,Comfort,17,153,2022-10-02,1,Foundation,94,97,1,1
+R01189,BIP-199,Караганда,Business,15,90,20.12.2022,2,Монолит,180,196,8,1
+R00123,BIP-021,Astana,Comfort,11,66,23.08.2023,4,Networks & utilities,81,85,2,2
+R01018,BIP-170,Astana,Business,15,150,2024-11-27,5,Facade & finishing,145,147,3,0
+R00265,BIP-045,Almaty,Comfort,14,112,2023-02-27,2,Frame,168,178,7,1
+R00730,BIP-122,Шымкент,Comfort,17,136,2024-04-12,5,Facade & finishing,151,156,2,0
+R00652,BIP-109,Astana,Business,15,120,2024-11-21,5,Facade & finishing,145,157,0,2
+R00373,BIP-063,Almaty,Business,11,88,2023-02-12,2,Монолит,132,136,N/A,1
+R00677,BIP-113,Karaganda,Comfort,13,78,2025-07-24,6,Acceptance,30,30,3,2
+R01440,BIP-241,Atyrau,комфорт,11,99,2024-01-06,1,Foundation,82,91 дн,1,2
+R00554,BIP-093,Atyrau,Comfort,16,144,19.04.2023,3,Walls & masonry,148,156,4,1
+R01267,BIP-212,Nur-Sultan,Comfort,20,160,2024-04-25,2,Frame,240,249,6,2
+R00657,BIP-110,Шымкент,Comfort,14,140,2024-05-25,4,networks,84,93,-999,6
+R00801,BIP-134,Shymkent,Comfort,11,88,04.12.2023,4,networks,81,83,1,1
+R01365,BIP-228,Shymkent,Business,14,140,2023-08-02,4,networks,84,98,0,8
+R00454,BIP-076,Aktobe,Comfort,17,102,2025-06-20,5,Facade & finishing,151,201,0,0
+R01124,BIP-188,Актау,Comfort,14,112,29.09.2024,3,Walls & masonry,132,139,5,2
+R00827,BIP-138,Almaty,Comfort,19,133,2025-02-13,6,Acceptance,30,28,1,0
+R00923,BIP-154,Алматы,Economy,9,54,06/02/2024,6,Приёмка,30,33,2,2
+R01101,BIP-184,Astana,Economy,20,180,2025-05-20,4,networks,90,118,2,19
+R00600,BIP-101,Almaty,Comfort,14,140,2022-10-30,1,Foundation,88,107,1,1
+R00789,BIP-132,Karaganda,Economy,18,180,2024-12-27,4,Networks & utilities,88,216,3,52
+R00576,BIP-097,Almaty,бизнес,12,96,07/04/2023,1,Фундамент,84,95,2,1
+R00140,BIP-024,Karaganda,Comfort,17,153,27/07/2023,3,Кладка стен,156,5.33 мес,3,2
+R00970,BIP-162,Astana,Comfort,18,126,2025-06-15,5,Facade & finishing,154,179,3,1
+R01037,BIP-173,Shymkent,комфорт,16,160,2025-07-26,6,Acceptance,30,45,2,10
+R00560,BIP-094,ASTANA ,Economy,15,120,2023-06-09,3,Walls & masonry,140,209,53,0
+R00042,BIP-008,астана,Economy,15,135,2024-01-16,1,Foundation,90,94,0,0
+R00173,BIP-029,Astana,Comfort,13,130,2024-09-01,6,Acceptance,30,58,2,10
+R00107,BIP-018,Astana,Business,20,200,2025-02-06,6,Acceptance,30,36,2,2
+R00252,BIP-043,Astana,Business,12,84,19.09.2022,1,Foundation,84,166,0,2
+R01239,BIP-207,Astana,Comfort,10,80,2024-03-21,4,Networks & utilities,80,72,3,0
+R00871,BIP-146,Almaty,бизнес,15,150,2022-10-26,2,Frame,180,203,-999,2
+R00929,BIP-155,Almaty,Comfort,15,90,23/06/2024,6,Acceptance,-1,36,1,4
+R00951,BIP-159,Astana,Economy,14,98,2024-10-28,4,Networks & utilities,84,76,3,1
+R00050,BIP-009,Atyrau,Business,13,91,2024-07-23,3,Кладка стен,124,121,2,2
+R00233,BIP-039,Almaty,Comfort,14,84,15/01/2025,6,Acceptance,30,26,3,0
+R00268,BIP-045,Almaty,Comfort,14,112,17/03/2024,5,Facade & finishing,142,146,3,0
+R00402,BIP-068,Almaty,Business,10,100,24.08.2023,1,Foundation,80,83,3,2
+R01153,BIP-193,Astana,Comfort,15,120,28/11/2023,2,Frame,180,181,1,1
+R00548,BIP-092,Aktobe,Business,11,110,19.05.2024,3,Кладка стен,108,143,20,-999
+R00397,BIP-067,Актобе,Comfort,17,136,2023-05-21,2,Каркас,204,234,17,1
+R00273,BIP-046,Aktobe,Economy,21,210,2024-04-10,4,Networks & utilities,91,175,3,43
+R01295,BIP-216,Алматы,комфорт,15,150,2024-05-17,6,Acceptance,30,55,0,8
+R00866,BIP-145,Караганда,Business,15,135,2023-12-27,3,walls,140,148,5,0
+R00497,BIP-083,Karaganda,Comfort,18,126,12.10.2024,6,Acceptance,30,36,1,2
+R00086,BIP-015,Atyrau,Business,23,207,2023-09-13,3,Кладка стен,204,194,1,1
+R00993,BIP-166,Atyrau,Comfort,10,100,2024-03-09,4,Networks & utilities,80,108,1,10
+R01322,BIP-221,Karaganda,Comfort,18,108,2024-09-23,3,Walls & masonry,164,218,28,2
+R01371,BIP-229,Astana,Business,15,120,2023-10-07,4,Networks & utilities,85,83,3,2
+R01444,BIP-241,Atyrau,Comfort,11,99,2025-02-12,5,Facade & finishing,133,125,1,N/A
+R01136,BIP-190,Aktobe,комфорт,14,98,2024-08-04,3,Walls & masonry,132,134,1,0
+R01266,BIP-212,Astana,Comfort,20,160,16.01.2024,1,Фундамент,100,3.9 мес,0,2
+R00414,BIP-070,Karaganda,бизнес,11,77,26.06.2023,1,Foundation,82,84,0,0
+R00482,BIP-081,Almaty,Economy,14,84,08.08.2023,3,Walls & masonry,132,173,25,1
+R00941,BIP-157,Shymkent,Economy,24,168,2026-02-28,6,Acceptance,30,66,1,18
+R00563,BIP-094,Нур-Султан,Economy,15,120,13.06.2024,6,Acceptance,30,39,1,5
+R01390,BIP-232,Karaganda,Comfort,19,152,13.08.2025,5,Facade & finishing,157,147,3,1
+R00692,BIP-116,Нур-Султан,бизнес,14,84,2024-05-06,3,Walls & masonry,132,133,0,2
+R00365,BIP-061,Almaty,Comfort,20,120,2025-12-29,6,Приёмка,30,-45,2,2
+R00524,BIP-088,Astana,Comfort,22,176,16/01/2025,3,Walls & masonry,196,197,0,0
+R00302,BIP-051,Astana,Comfort,9,90,17.09.2023,3,Walls & masonry,92,99,3,1
+R01427,BIP-238,Astana,Comfort,19,114,10/07/2025,6,Приёмка,30,1.37 мес,1,5
+R00735,BIP-123,Караганда,Comfort,13,117,2024-08-20,4,Networks & utilities,83,88,2,3
+R00889,BIP-149,Almaty,комфорт,22,198,2023-09-04,2,Frame,264,264,1,0
+R00339,BIP-057,Shymkent,Comfort,12,72,2023-09-14,4,Networks & utilities,82,80,3,2
+R00578,BIP-097,Almaty,Business,12,96,21/11/2023,3,Walls & masonry,116,145,15,1
+R00038,BIP-007,Astana,комфорт,16,144,22.07.2023,3,Walls & masonry,148,169,10,1
+R01121,BIP-187,Almaty,Economy,11,66,28.05.2025,6,Acceptance,30,30 дн,1,0
+R00608,BIP-102,ALMATY,Comfort,9,81,2024-04-24,3,Кладка стен,92,93,1,N/A
+R00379,BIP-064,Almaty,Economy,18,180,2023-05-08,2,Frame,216,213,0,0
+R00490,BIP-082,Караганда,Comfort,20,160,26/12/2024,5,finishing,160,167,2,2
+R00635,BIP-106,Актау,Economy,14,140,14.08.2025,6,Acceptance,30,69,0,19
+R00768,BIP-129,Astana,Business,23,138,2023-12-18,1,Foundation,106,123,1,2
+R01195,BIP-200,Aktau,комфорт,12,72,2023-12-06,2,Frame,144,165,11,1
+R00048,BIP-009,Atyrau,бизнес,13,91,24/11/2023,1,Foundation,86,83,3,0
+R01059,BIP-177,Shymkent,Economy,14,126,2024-03-17,4,networks,84,90,1,3
+R00719,BIP-120,Almaty,бизнес,20,200,15.08.2025,6,Приёмка,30,39,3,5
+R00873,BIP-146,Almaty,Business,15,150,2023-09-11,4,Networks & utilities,85,101,2,10
+R00647,BIP-108,Astana,Economy,18,162,08/10/2024,6,acceptance,30,48,2,7
+R00250,BIP-042,Astana,бизнес,18,108,19.08.2024,5,Facade & finishing,154,191,0,2
+R00627,BIP-105,Atyrau,Comfort,19,152,18.02.2024,4,Networks & utilities,89,82,0,N/A
+R00262,BIP-044,Almaty,Economy,14,112,2025-01-09,5,Facade & finishing,142,139,1,0
+R01397,BIP-233,Shymkent,Comfort,16,144,2025-11-19,6,acceptance,30,35,,2
+R00802,BIP-134,Shymkent,Comfort,11,88,2024-02-23,5,Facade & finishing,133,131,3,0
+R01291,BIP-216,Almaty,Comfort,15,150,14.11.2022,2,Каркас,180,240,30,0
+R00907,BIP-152,Шымкент,Economy,14,126,2023-05-21,2,Frame,168,181,6,1
+R00336,BIP-057,Shymkent,комфорт,12,72,2022-10-05,1,Foundation,84,93,3,2
+R00095,BIP-016,Astana,Comfort,17,102,2024-10-09,6,Acceptance,30,37,2,4
+R01094,BIP-183,Almaty,Comfort,14,98,12/04/2023,3,Walls & masonry,132,128,0,2
+R01241,BIP-207,Astana,Comfort,10,80,17.10.2024,6,Acceptance,30,30,2,2
+R00650,BIP-109,ASTANA ,бизнес,15,,10.04.2024,3,Кладка стен,140,148,5,0
+R01362,BIP-228,Shymkent,Business,14,140,10.07.2022,1,Фундамент,88,88,1,2
+R01150,BIP-192,Astana,комфорт,18,180,18.08.2024,5,Facade & finishing,154,161,3,2
+R00084,BIP-015,Атырау,Business,23,207,2022-08-27,1,Foundation,106,104,1,2
+R00147,BIP-025,Astana,Economy,18,144,2024-09-13,4,Networks & utilities,88,96,0,4
+R00754,BIP-126,Aktau,Comfort,9,63,2024-07-30,5,Facade & finishing,127,145,2,2
+R01100,BIP-184,Astana,Economy,20,180,2024-11-21,3,Walls & masonry,180,223,18,1
+R00743,BIP-124,Шымкент,Economy,17,153,18/12/2025,6,acceptance,30,35 дн,1,2
+R00999,BIP-167,Shymkent,Comfort,10,100,25.07.2023,4,Networks & utilities,80,89,0,5
+R00361,BIP-061,Алматы,Comfort,20,,28.02.2024,2,Монолит,240,274,26,0
+R01054,BIP-176,Astana,Comfort,14,112,07/07/2024,5,Facade & finishing,142,157,1,2
+R01238,BIP-207,Astana,Comfort,10,80,2023-12-12,3,Walls & masonry,100,98,1,2
+R00964,BIP-161,Shymkent,Comfort,19,133,2025-04-05,5,finishing,157,148,1,0
+R01016,BIP-170,Astana,Business,15,150,16.04.2024,3,Walls & masonry,140,150,6,2
+R00651,BIP-109,Astana,бизнес,15,120,28/08/2024,4,networks,85,95,1,5
+R00586,BIP-098,Karaganda,Business,25,250,2025-10-27,5,Facade & finishing,175,198,0,
+R01179,BIP-197,алматы ,Economy,10,100,27.05.2024,4,Networks & utilities,80,97,1,7
+R00631,BIP-106,Aktau,Economy,14,140,06.03.2024,2,Frame,168,283,,0
+R01437,BIP-240,Karaganda,Business,18,180,2024-05-28,4,Networks & utilities,88,96,3,4
+R01333,BIP-223,Нур-Султан,Economy,13,130,2023-03-18,2,Монолит,156,174,9,1
+R01039,BIP-174,Aktobe,Business,21,210,13/10/2023,2,Каркас,252,264,7,2
+R00232,BIP-039,Almaty,Comfort,14,84,2024-08-26,5,Facade & finishing,142,144,0,0
+R00378,BIP-064,алматы ,эконом,18,180,01.02.2023,1,Фундамент,96,90,2,2
+R00569,BIP-095,Astana,Economy,9,81,2023-10-29,6,Acceptance,30,32,0,1
+R00276,BIP-047,Karaganda,комфорт,14,126,2023-10-01,1,Foundation,88,78,N/A,1
+R00067,BIP-012,Atyrau,Comfort,17,136,19/03/2023,2,Frame,204,202,3,0
+R00978,BIP-164,Aktau,Comfort,15,105,2023-11-30,1,Foundation,90,96,2,1
+R00026,BIP-005,Karaganda,эконом,16,112,2023-08-27,3,Кладка стен,148,174,,1
+R00662,BIP-111,Shymkent,бизнес,10,100,30.06.2023,3,Кладка стен,100,231,84,1
+R01313,BIP-219,Astana,Economy,17,102,17/04/2025,6,Acceptance,30,0.97 мес,2,2
+R00203,BIP-034,Караганда,Business,17,102,2024-06-19,6,Приёмка,30,37,0,3
+R01280,BIP-214,Karaganda,Business,14,126,2023-03-30,3,Кладка стен,132,175,33,0
+R00545,BIP-091,Astana,Business,17,170,2025-12-02,6,Acceptance,30,52,2,14
+R01098,BIP-184,Astana,эконом,20,180,17.12.2023,1,Foundation,100,3.63 мес,0,1
+R00843,BIP-141,Актобе,комфорт,14,112,04.04.2024,4,Networks & utilities,84,74,1,0
+R00908,BIP-152,Shymkent,Economy,14,126,2023-11-05,3,Кладка стен,132,170,16,2
+R00593,BIP-099,Almaty,Business,20,160,2024-08-31,6,Приёмка,30,1.2 мес,2,N/A
+R00942,BIP-158,Astana,Comfort,16,112,2022-10-31,1,Foundation,92,143,0,1
+R00513,BIP-086,Актобе,Comfort,19,152,31/01/2025,4,networks,89,97,3,3
+R00028,BIP-005,Karaganda,Economy,16,112,2024-04-17,5,Facade & finishing,148,162,0,1
+R00387,BIP-065,Astana,Comfort,17,136,25.10.2024,4,Инженерные сети,87,181,3,56
+R00242,BIP-041,Astana,Business,13,104,19.04.2023,3,walls,124,122,3,1
+R01019,BIP-170,Astana,Business,15,150,2025-04-21,6,Acceptance,30,26,2,0
+R00530,BIP-089,Astana,Comfort,17,153,22.02.2024,3,Walls & masonry,156,193,22,1
+R00083,BIP-014,астана,Comfort,18,144,2024-10-15,6,Acceptance,30,38,1,4
+R00474,BIP-080,Atyrau,Comfort,16,112,04.09.2023,1,Foundation,92,96,3,0
+R00985,BIP-165,Shymkent,Comfort,17,153,2023-10-06,2,Frame,204,213,5,2
+R00546,BIP-092,Aktobe,Business,11,110,2023-10-18,1,Фундамент,82,85,0,0
+R00460,BIP-077,Almaty,комфорт,18,162,2025-02-21,5,Facade & finishing,154,159,2,0
+R00212,BIP-036,Karaganda,эконом,10,60,2024-01-02,3,Walls & masonry,100,95,0,0
+R00428,BIP-072,Шымкент,Comfort,19,114,01.10.2024,3,Walls & masonry,172,174,2,2
+R01127,BIP-188,Aktau,Comfort,14,112,2025-09-22,6,Acceptance,30,37,0,3
+R00015,BIP-003,ASTANA ,Business,14,112,23/01/2025,4,Networks & utilities,84,99,1,6
+R01368,BIP-229,Нур-Султан,Business,15,120,23/08/2022,1,Foundation,90,3.1 мес,2,0
+R01405,BIP-235,Atyrau,Comfort,19,171,2023-04-24,2,Frame,228,229,0,2
+R00171,BIP-029,Astana,Comfort,13,130,2024-01-23,4,Networks & utilities,83,109,0,16
+R00888,BIP-149,Almaty,Comfort,22,198,2023-05-23,1,Foundation,104,95,2,1
+R01047,BIP-175,Astana,Business,15,120,18.06.2024,4,Networks & utilities,85,108,3,14
+R01224,BIP-205,Astana,Comfort,12,96,17.04.2023,1,Фундамент,84,95,0,0
+R00424,BIP-071,Karaganda,Comfort,16,96,09/01/2025,5,Facade & finishing,148,152,0,0
+R00465,BIP-078,Almaty,Economy,15,90,10.02.2024,4,Networks & utilities,85,98,0,8
+R00156,BIP-027,Nur-Sultan,Comfort,9,72,2022-11-10,1,Foundation,78,83,1,2
+R00167,BIP-028,Almaty,комфорт,13,130,2024-03-17,6,Приёмка,30,29,-999,2
+R01430,BIP-239,ASTANA ,Economy,16,160,09/02/2024,3,Кладка стен,148,144,3,1
+R00420,BIP-071,Karaganda,Comfort,16,96,2023-08-10,1,Foundation,92,102,2,1
+R00729,BIP-122,Shymkent,Comfort,17,136,2024-01-16,4,networks,87,91,0,2
+R00825,BIP-138,Almaty,комфорт,19,133,2024-06-12,4,Networks & utilities,89,104,1,9
+R00270,BIP-046,Aktobe,эконом,21,210,16.10.2022,1,Foundation,102,154,0,1
+R01317,BIP-220,Shymkent,бизнес,10,60,2023-10-06,4,networks,80,70,1,2
+R01389,BIP-232,Karaganda,комфорт,19,152,2025-05-16,4,Networks & utilities,89,82,0,2
+R00467,BIP-078,Almaty,Economy,15,90,27.09.2024,6,Acceptance,30,29,2,1
+R00915,BIP-153,Shymkent,Economy,20,120,2024-04-09,4,Networks & utilities,90,107,0,7
+R00076,BIP-013,Astana,Business,18,126,2024-02-16,5,finishing,154,160,1,2
+R01392,BIP-233,Шымкент,Comfort,16,144,2024-01-23,1,Foundation,92,106,3,1
+R00139,BIP-024,Karaganda,Comfort,17,153,2023-01-04,2,Frame,204,206,2,2
+R01139,BIP-190,Aktobe,Comfort,14,98,2025-07-28,6,acceptance,30,20,3,0
+R00848,BIP-142,Нур-Султан,Business,14,126,2023-06-25,3,Walls & masonry,132,122,1,1
+R01099,BIP-184,Нур-Султан,Economy,20,180,2024-03-26,2,Frame,240,261,9,2
+R01145,BIP-191,Almaty,Comfort,12,120,2024-03-22,6,Приёмка,30,36,2,2
+R01013,BIP-169,Atyrau,Business,16,160,20.05.2024,6,Acceptance,30,38,2,5
+R00092,BIP-016,Astana,Comfort,17,102,11/09/2023,3,walls,156,166,6,2
+R00110,BIP-019,Almaty,Economy,9,81,2023-12-08,3,Walls & masonry,92,207,48,0
+R00235,BIP-040,Astana,Business,16,128,2023-05-05,2,Frame,192,202,7,0
+R00307,BIP-052,Almaty,комфорт,21,168,2024-05-10,2,Frame,252,259,4,0
+R00869,BIP-145,Karaganda,Business,15,135,31/12/2024,6,Acceptance,30,50,3,7
+R00961,BIP-161,Shymkent,Comfort,19,133,2023-12-03,2,Frame,228,233,3,2
+R00973,BIP-163,алматы ,Comfort,19,152,2023-10-31,2,Монолит,228,235,4,0
+R01021,BIP-171,Astana,Comfort,10,80,2023-05-24,2,Frame,120,128,3,2
+R01033,BIP-173,Shymkent,Comfort,16,160,2023-12-30,2,Frame,192,215,16,2
+R00717,BIP-120,алматы ,Business,20,200,08/12/2024,4,Networks & utilities,90,123,0,11
+R01306,BIP-218,Atyrau,Economy,10,90,2024-02-27,5,Facade & finishing,130,139,1,1
+R00547,BIP-092,Aktobe,Business,11,110,08/01/2024,2,Frame,132,145,10,1
+R01262,BIP-211,Aktau,Economy,19,114,17/11/2023,3,Walls & masonry,172,206,26,2
+R01055,BIP-176,Нур-Султан,Comfort,14,112,2024-11-26,6,Приёмка,30,53,1,11
+R00883,BIP-148,астана,Economy,13,117,2023-07-10,2,Frame,156,152,0,0
+R00364,BIP-061,алматы ,Comfort,20,120,22/07/2025,5,Facade & finishing,160,244,2,2
+R00377,BIP-063,Almaty,Business,11,88,11/05/2024,6,Acceptance,30,37,3,4
+R01223,BIP-204,Astana,эконом,11,99,2024-11-24,6,Acceptance,30,34,3,2
+R00812,BIP-136,Aktobe,Comfort,12,84,21/02/2023,3,walls,116,145,13,N/A
+R01008,BIP-169,Atyrau,Business,16,160,2022-07-24,1,Foundation,92,108,2,2
+R00703,BIP-118,Astana,комфорт,17,136,2024-03-04,2,Монолит,204,197,2,0
+R00101,BIP-017,Astana,Comfort,21,168,2024-11-06,6,Приёмка,30,30,2,2
+R01162,BIP-194,Astana,Comfort,19,114,10.02.2025,5,Facade & finishing,157,166,1,1
+R00781,BIP-131,Almaty,Business,17,102,2024-03-05,2,Frame,204,267,49,2
+R00220,BIP-037,Атырау,Comfort,19,152,2024-11-05,5,finishing,157,158,3,-999
+R00668,BIP-112,Astana,Economy,13,91,01.08.2023,3,Walls & masonry,124,200,35,0
+R00625,BIP-105,Atyrau,Comfort,19,152,2023-01-14,2,Frame,228,225,2,0
+R00932,BIP-156,астана,Comfort,12,120,23.12.2023,3,Walls & masonry,116,129,9,0
+R01231,BIP-206,Aktobe,Economy,9,63,01.04.2023,2,Frame,108,132,11,2
+R01249,BIP-209,Astana,Comfort,17,136,2023-07-30,2,Каркас,204,197,1,0
+R00069,BIP-012,Атырау,Comfort,17,136,13.03.2024,4,Networks & utilities,87,81,1,0
+R00172,BIP-029,Astana,Comfort,13,,2024-04-15,5,Facade & finishing,139,159,2,2
+R00432,BIP-073,Almaty,Comfort,16,128,2023-04-02,1,Фундамент,92,89,0,2
+R00149,BIP-025,Astana,Economy,18,144,13/05/2025,6,Acceptance,30,31,3,0
+R00481,BIP-081,Almaty,Economy,14,84,21.02.2023,2,Frame,168,184,8,
+R00282,BIP-048,Aktobe,Economy,12,108,20.03.2023,1,Foundation,84,76,1,1
+R00385,BIP-065,Astana,Comfort,17,136,31/10/2023,2,Frame,204,383,115,0
+R01431,BIP-239,Astana,Economy,16,160,2024-07-06,4,Networks & utilities,86,86,0,0
+R00209,BIP-035,Atyrau,Comfort,17,153,2025-11-29,6,Acceptance,30,41,0,6
+R00340,BIP-057,Shymkent,Comfort,12,72,2023-12-05,5,Facade & finishing,136,134,1,0
+R00598,BIP-100,Almaty,Comfort,16,128,2024-11-10,5,Facade & finishing,148,158,3,0
+R01151,BIP-192,Astana,Comfort,18,180,19.01.2025,6,Acceptance,30,32,0,1
+R01288,BIP-215,Алматы,Business,14,84,19.12.2023,5,Facade & finishing,142,157,0,2
+R00338,BIP-057,Shymkent,Comfort,12,72,2023-05-21,3,Walls & masonry,116,112,1,1
+R01358,BIP-227,Almaty,Comfort,9,81,2023-12-02,3,Walls & masonry,92,93,0,2
+R00521,BIP-087,Almaty,Economy,16,112,19.08.2024,6,Acceptance,30,41,1,5
+R00389,BIP-065,Nur-Sultan,Comfort,17,136,20/06/2025,6,Приёмка,30,83,1,29
+R01077,BIP-180,Atyrau,Economy,15,120,2024-08-11,4,Networks & utilities,85,114,2,17
+R00035,BIP-006,Almaty,Comfort,20,180,2026-02-18,6,Acceptance,30,43,0,7
+R00286,BIP-048,Aktobe,Economy,12,108,2024-05-19,5,Facade & finishing,136,136,3,1
+R00622,BIP-104,Astana,Comfort,20,140,03/06/2025,5,Facade & finishing,160,160,2,0
+R00314,BIP-053,Almaty,Economy,14,112,24.02.2024,3,Walls & masonry,132,127,3,2
+R01031,BIP-172,Almaty,Business,13,104,2025-08-15,6,Acceptance,30,29,3,0
+R01137,BIP-190,Aktobe,Comfort,14,98,2024-12-14,4,networks,84,85,0,1
+R00318,BIP-054,Shymkent,Economy,21,189,2022-07-21,1,Foundation,102,99,0,2
+R00774,BIP-130,Aktobe,Business,12,108,2023-11-24,1,Foundation,84,88,1,0
+R01213,BIP-203,Astana,Comfort,16,128,2023-06-08,2,Монолит,192,212,11,1
+R01218,BIP-204,Astana,Economy,11,99,2023-06-07,1,Foundation,82,94,3,2
+R00715,BIP-120,Almaty,Business,20,200,2023-10-15,2,Frame,240,243,1,1
+R01110,BIP-186,Almaty,Comfort,13,104,2024-01-24,1,Foundation,86,89,2,2
+R01425,BIP-238,Astana,Comfort,19,114,2024-11-06,4,Networks & utilities,89,101,1,8
+R00061,BIP-011,Karaganda,Business,19,133,12/12/2023,2,Монолит,228,229,0,1
+R00452,BIP-076,Актобе,Comfort,17,102,2024-10-20,3,Walls & masonry,156,215,34,1
+R00630,BIP-106,Aktau,эконом,14,140,2023-12-09,1,Foundation,88,94,2,1
+R00162,BIP-028,Almaty,Comfort,13,130,2022-08-07,1,Фундамент,86,95,0,2
+R01009,BIP-169,Atyrau,Business,16,160,2022-10-24,2,Монолит,192,257,,0
+R01168,BIP-195,Atyrau,Economy,18,108,2024-03-20,5,Facade & finishing,154,157,-999,2
+R00728,BIP-122,Shymkent,комфорт,17,136,2023-08-13,3,Walls & masonry,156,167,7,0
+R00875,BIP-146,Almaty,Business,15,150,2024-04-28,6,Acceptance,30,43,2,7
+R00357,BIP-060,ALMATY,Economy,16,160,03.10.2023,4,Инженерные сети,86,130,2,16
+R00253,BIP-043,Astana,Business,12,84,12.12.2022,2,Frame,144,389,132,2
+R00096,BIP-017,ASTANA ,Comfort,21,168,02.09.2022,1,Foundation,102,112,1,0
+R00244,BIP-041,Astana,Business,13,104,2023-11-12,5,Фасад и отделка,139,137,3,0
+R00113,BIP-019,ALMATY,Economy,9,81,01.10.2024,6,Acceptance,30,66,,16
+R01380,BIP-231,Astana,Comfort,10,90,2022-11-03,1,Foundation,80,82,1,1
+R00744,BIP-125,Astana,Economy,14,84,2023-01-04,1,Foundation,88,92,1,1
+R01109,BIP-185,Шымкент,Comfort,13,91,2025-06-26,6,acceptance,30,29,1,1
+R00136,BIP-023,ASTANA ,Economy,22,198,16/02/2025,5,Facade & finishing,166,179,3,0
+R00012,BIP-003,Astana,Business,14,112,01.01.2024,1,Foundation,88,87,0,2
+R00391,BIP-066,Almaty,Business,20,180,2023-01-28,2,Frame,240,262,15,2
+R01187,BIP-198,Shymkent,Business,17,170,2025-09-22,6,Acceptance,30,32,2,1
+R01302,BIP-218,Atyrau,Economy,10,90,12/02/2023,1,Foundation,80,99,0,2
+R00505,BIP-085,Aktobe,Economy,16,160,24.05.2023,2,Монолит,192,318,74,2
+R00492,BIP-083,Karaganda,Comfort,18,126,25.10.2022,1,Foundation,96,101,1,2
+R00293,BIP-049,Nur-Sultan,Economy,20,160,12/09/2025,6,Acceptance,30,31,3,1
+R00206,BIP-035,Atyrau,Comfort,17,153,31/10/2024,3,Walls & masonry,156,256,49,0
+R00806,BIP-135,алматы ,эконом,17,119,2023-07-25,3,Walls & masonry,156,204,36,1
+R01396,BIP-233,Shymkent,Comfort,16,144,2025-06-24,5,Facade & finishing,148,165,2,0
+R00713,BIP-119,Atyrau,Economy,15,120,2024-05-14,6,Acceptance,30,40,2,6
+R00816,BIP-137,Shymkent,Economy,21,210,12.10.2023,1,Foundation,102,101,1,2
+R00079,BIP-014,Astana,Comfort,18,144,2023-02-01,2,Frame,216,321,83,0
+R00882,BIP-148,Astana,Economy,13,117,15.04.2023,1,Foundation,86,86,2,0
+R01025,BIP-171,Astana,Comfort,10,80,27.07.2024,6,Acceptance,30,61,1,19
+R00400,BIP-067,Aktobe,Comfort,17,136,10/08/2024,5,Facade & finishing,151,158,3,2
+R00157,BIP-027,Astana,Comfort,9,72,27.01.2023,2,Frame,108,108,1,1
+R00491,BIP-082,Karaganda,комфорт,20,160,2025-06-04,6,Acceptance,30,39,-999,3
+R01337,BIP-223,Astana,Economy,13,130,2024-08-01,6,Acceptance,30,42,0,8
+R00725,BIP-121,Almaty,Comfort,11,88,16.05.2025,6,Acceptance,30,30,3,1
+R00680,BIP-114,Almaty,Comfort,17,102,14/11/2024,3,Кладка стен,156,166,8,2
+R00401,BIP-067,Aktobe,комфорт,17,136,2025-01-08,6,Acceptance,30,27,1,0
+R01180,BIP-197,ALMATY,Economy,10,100,15/08/2024,5,Facade & finishing,130,137,2,2
+R00179,BIP-030,Astana,Comfort,13,104,23.08.2024,6,acceptance,30,36,1,3
+R00921,BIP-154,алматы ,эконом,9,54,15/07/2023,4,Networks & utilities,79,87,0,5
+R00078,BIP-014,Нур-Султан,Comfort,18,144,28.10.2022,1,Foundation,96,136,1,2
+R00986,BIP-165,Shymkent,Comfort,17,153,2024-04-27,3,Кладка стен,156,147,1,1
+R01382,BIP-231,Astana,Comfort,10,90,2023-05-22,3,Кладка стен,100,111,6,0
+R01116,BIP-187,Алматы,Economy,11,66,09/12/2023,1,Foundation,82,86,3,0
+R00736,BIP-123,Karaganda,Comfort,13,117,2024-11-11,5,Facade & finishing,139,149,2,1
+R00694,BIP-116,Astana,Business,14,84,08.12.2024,5,Facade & finishing,142,145,1,0
+R00319,BIP-054,Shymkent,Economy,21,189,2022-10-31,2,Frame,252,278,16,2
+R00484,BIP-081,Алматы,Economy,14,84,11.03.2024,5,Facade & finishing,142,161,0,2
+R00198,BIP-034,Караганда,Business,17,102,2022-07-28,1,Foundation,94,94,3,2
+R01128,BIP-189,Astana,Economy,19,190,2023-06-04,1,Foundation,98,106,0,0
+R00817,BIP-137,Shymkent,Economy,21,210,22/01/2024,2,Монолит,252,274,12,2
+R00711,BIP-119,Atyrau,Economy,15,120,27/09/2023,4,Networks & utilities,85,115,0,20
+R00620,BIP-104,астана,Comfort,20,140,2024-09-06,3,Walls & masonry,180,191,,0
+R01046,BIP-175,Astana,бизнес,15,120,30.01.2024,3,Walls & masonry,140,190,33,1
+R00438,BIP-074,Шымкент,Comfort,13,78,2023-10-21,1,Foundation,86,94,1,1
+R01420,BIP-237,Nur-Sultan,Business,9,72,04.06.2024,5,Фасад и отделка,127,135,N/A,0
+R00133,BIP-023,Astana,Economy,22,198,2023-08-14,2,Frame,264,9.37 мес,8,2
+R01142,BIP-191,Almaty,Comfort,12,120,23.04.2023,3,Walls & masonry,116,149,26,1
+R00814,BIP-136,Aktobe,Comfort,12,84,2023-09-07,5,Facade & finishing,136,146,-999,1
+R00646,BIP-108,Нур-Султан,Economy,18,162,2024-05-07,5,finishing,154,199,3,2
+R00862,BIP-144,Atyrau,Comfort,17,136,2024-07-08,5,Facade & finishing,151,163,-999,2
+R00899,BIP-150,Astana,Comfort,21,210,2025-11-08,6,Acceptance,30,41,,4
+R00407,BIP-068,алматы ,Business,10,100,2025-01-15,6,Acceptance,30,35,0,3
+R00154,BIP-026,Almaty,комфорт,15,135,2024-11-20,5,Facade & finishing,145,162,1,0
+R01029,BIP-172,Almaty,Business,13,104,05/01/2025,4,Инженерные сети,83,78,2,2
+R00278,BIP-047,Karaganda,комфорт,14,126,13.06.2024,3,Walls & masonry,132,138,4,1
+R00794,BIP-133,Atyrau,эконом,23,184,27.02.2024,3,Walls & masonry,204,222 дн,10,1
+R00115,BIP-020,Aktobe,Economy,15,90,2024-01-18,2,Каркас,180,173 дн,2,2
+R01232,BIP-206,Aktobe,Economy,9,63,18.07.2023,3,Walls & masonry,92,176,62,0
+R00596,BIP-100,ALMATY,Comfort,16,128,21/03/2024,3,Walls & masonry,148,183,23,2
+R01303,BIP-218,Atyrau,Economy,10,90,03/05/2023,2,Frame,120,129,5,
+R00208,BIP-035,Atyrau,Comfort,17,153,01/07/2025,5,Facade & finishing,151,192,1,2
+R00718,BIP-120,Almaty,Business,20,200,2025-03-08,5,Facade & finishing,160,187,2,1
+R00585,BIP-098,Karaganda,Business,25,250,2025-07-24,4,Networks & utilities,95,132,2,17
+R01032,BIP-173,Shymkent,Comfort,16,160,2023-09-29,1,Foundation,92,121 дн,3,1
+R01246,BIP-208,Shymkent,Comfort,14,98,2025-03-12,5,finishing,142,146,1,1
+R00468,BIP-079,Almaty,эконом,18,144,2023-12-25,1,Foundation,96,101,1,0
+R00539,BIP-090,Almaty,Economy,16,160,2025-01-26,6,Acceptance,30,36,1,4
+R00835,BIP-140,Astana,эконом,12,108,11/11/2022,2,Frame,144,171,13,1
+R00528,BIP-089,Astana,Comfort,17,153,2023-04-30,1,Foundation,94,116,2,0
+R00239,BIP-040,Astana,Business,16,128,29.11.2024,6,acceptance,30,37,2,4
+R01386,BIP-232,Karaganda,Comfort,19,152,2024-01-04,1,Foundation,98,90,2,2
+R00619,BIP-104,Nur-Sultan,Comfort,20,140,10.01.2024,2,Каркас,240,237,1,1
+R00457,BIP-077,Almaty,Comfort,18,162,11.11.2023,2,Каркас,216,222,2,0
+R00419,BIP-070,Караганда,Business,11,77,2024-12-13,6,Acceptance,30,34,1,1
+R00263,BIP-044,Almaty,Economy,14,112,2025-05-31,6,Acceptance,30,28,3,0
+R01103,BIP-184,Astana,Economy,20,180,25.01.2026,6,Приёмка,30,36,3,3
+R00919,BIP-154,Almaty,Economy,9,54,2022-12-27,2,Каркас,108,106,,2
+R01083,BIP-181,Almaty,Business,15,135,27.01.2025,4,Инженерные сети,85,103,1,9
+R00946,BIP-158,Astana,Comfort,16,112,2024-04-01,5,finishing,148,263,3,0
+R00905,BIP-151,Караганда,Comfort,21,210,2026-01-14,6,Acceptance,30,31,3,0
+R00430,BIP-072,Shymkent,Comfort,19,114,19.06.2025,5,Facade & finishing,157,166,3,1
+R00202,BIP-034,Karaganda,Business,17,102,2024-01-20,5,Facade & finishing,151,161,2,1
+R00183,BIP-031,Aktobe,Business,19,190,2025-04-23,4,Networks & utilities,89,115,0,14
+R00177,BIP-030,Нур-Султан,Comfort,13,104,2024-01-14,4,Networks & utilities,83,144,3,33
+R00936,BIP-157,Shymkent,Economy,24,168,08/10/2023,1,Foundation,108,109,3,0
+R01387,BIP-232,Караганда,Comfort,19,152,11/04/2024,2,Frame,228,231,1,0
+R01192,BIP-199,Karaganda,Business,15,90,29/01/2024,5,Facade & finishing,145,157,2,0
+R01410,BIP-236,Алматы,Business,12,84,11.11.2022,1,Foundation,84,83,3,
+R01225,BIP-205,Astana,Comfort,12,96,2023-07-10,2,Frame,144,5.03 мес,3,-999
+R00082,BIP-014,Astana,Comfort,18,144,14.05.2024,5,Facade & finishing,154,239,1,-999
+R00479,BIP-080,Atyrau,Comfort,16,112,01/07/2025,6,Acceptance,30,38,3,5
+R00158,BIP-027,ASTANA ,Comfort,9,72,15.05.2023,3,Walls & masonry,92,95,1,0
+R00085,BIP-015,Atyrau,Business,23,207,11/12/2022,2,Frame,276,270,3,0
+R00153,BIP-026,Almaty,Comfort,15,135,27/08/2024,4,Networks & utilities,85,109,3,7
+R01178,BIP-197,Almaty,Economy,10,100,2024-02-17,3,Кладка стен,100,114,11,1
+R00884,BIP-148,Astana,Economy,13,117,2023-12-13,3,Walls & masonry,124,120,2,0
+R00633,BIP-106,Aktau,Economy,14,140,31.12.2024,4,Networks & utilities,84,249,2,91
+R00125,BIP-021,Astana,Comfort,11,66,2024-03-24,6,Приёмка,30,30,2,0
+R00522,BIP-088,Astana,Comfort,22,176,14.01.2024,1,Foundation,104,3.37 мес,2,1
+R00823,BIP-138,Almaty,Comfort,19,133,2023-05-09,2,Frame,228,248,10,0
+R01141,BIP-191,Almaty,комфорт,12,120,2022-11-30,2,Frame,144,153,5,2
+R00619,BIP-104,Nur-Sultan,Comfort,20,140,10.01.2024,2,Каркас,240,237,1,1
+R00975,BIP-163,алматы ,Comfort,19,152,2024-12-04,4,networks,89,102,-999,7
+R01007,BIP-168,Astana,Comfort,15,120,23.02.2025,6,Acceptance,30,26,2,2
+R00710,BIP-119,Atyrau,Economy,15,120,10.05.2023,3,Walls & masonry,140,160,13,0
+R00948,BIP-159,астана,Economy,14,98,2023-10-06,1,Foundation,88,97,2,2
+R00738,BIP-124,Shymkent,Economy,17,153,26.01.2024,1,Foundation,94,139,0,1
+R00353,BIP-059,Karaganda,Economy,21,168,2025-04-15,6,Приёмка,30,34,3,2
+R01053,BIP-176,Astana,Comfort,14,112,2024-04-14,4,Networks & utilities,84,93,0,5
+R00847,BIP-142,Astana,Business,14,126,2023-01-08,2,Монолит,168,158,0,0
+R00966,BIP-162,Astana,Comfort,18,126,2023-11-29,1,Фундамент,96,108,0,1
+R00523,BIP-088,Astana,Comfort,22,176,2024-04-27,2,Frame,264,263,3,0
+R01166,BIP-195,Atyrau,Economy,18,108,12.07.2023,3,Walls & masonry,164,161,3,2
+R00906,BIP-152,Shymkent,Economy,14,126,22.02.2023,1,Foundation,88,96,2,1
+R01383,BIP-231,Astana,Comfort,10,90,2023-08-30,4,Networks & utilities,80,92,3,8
+R00285,BIP-048,Aktobe,Economy,12,108,2024-02-27,4,Networks & utilities,82,88,0,4
+R00737,BIP-123,Karaganda,Comfort,13,117,2025-03-30,6,Acceptance,30,20,3,2
+R01091,BIP-182,Almaty,Comfort,12,120,2025-07-24,6,Acceptance,30,48,1,7
+R00778,BIP-130,Aktobe,бизнес,12,108,23.01.2025,5,Facade & finishing,136,139,2,0
+R00483,BIP-081,алматы ,Economy,14,84,2023-12-18,4,networks,84,112,2,14
+R00836,BIP-140,Nur-Sultan,Economy,12,108,04.04.2023,3,Walls & masonry,116,163,25,2
+R00963,BIP-161,Shymkent,Comfort,19,133,06/01/2025,4,Networks & utilities,89,93,3,3
+R00375,BIP-063,Almaty,Business,11,88,2023-10-10,4,Networks & utilities,81,89,0,3
+R00841,BIP-141,Aktobe,Comfort,14,112,09/06/2023,2,Frame,168,164,1,0
+R00298,BIP-050,Almaty,Comfort,9,72,2023-07-02,5,Фасад и отделка,127,119,-999,1
+R00826,BIP-138,Almaty,Comfort,19,133,2024-09-09,5,Facade & finishing,157,173,0,2
+R01272,BIP-213,Shymkent,Comfort,14,84,2023-10-14,1,Foundation,88,86,0,2
+R01287,BIP-215,Almaty,Business,14,84,26/09/2023,4,Networks & utilities,84,93,1,6
+R00945,BIP-158,Astana,Comfort,16,112,2024-01-06,4,Networks & utilities,86,253,2,86
+R00898,BIP-150,ASTANA ,Comfort,21,210,2025-05-29,5,Facade & finishing,163,170,3,0
+R00305,BIP-051,Astana,комфорт,9,90,2024-07-11,6,Acceptance,30,34,3,2
+R01366,BIP-228,Shymkent,Business,14,140,2023-10-25,5,Facade & finishing,142,142,0,2
+R01043,BIP-174,Aktobe,Business,21,210,06.09.2025,6,Приёмка,30,29,1,0
+R00043,BIP-008,Нур-Султан,эконом,15,135,15.04.2024,2,Монолит,180,186,4,0
+R00121,BIP-021,Astana,Comfort,11,66,26/12/2022,2,Frame,132,4.6 мес,3,0
+R01160,BIP-194,Нур-Султан,Comfort,19,114,25/05/2024,3,Walls & masonry,172,183,7,2
+R01067,BIP-178,Almaty,Comfort,11,88,2025-03-03,6,Acceptance,30,31,0,1
+R00714,BIP-120,Almaty,Business,20,200,07.07.2023,1,Foundation,100,104,2,0
+R01298,BIP-217,Atyrau,Comfort,14,126,02.08.2023,3,Walls & masonry,132,269,78,1
+R00696,BIP-117,Караганда,Comfort,15,105,2022-08-21,1,Foundation,90,93,3,1
+R01422,BIP-238,Astana,Comfort,19,114,2023-06-27,1,Foundation,98,105,2,N/A
+R01335,BIP-223,Astana,Economy,13,130,2023-12-23,4,Инженерные сети,83,139,1,39
+R00573,BIP-096,Karaganda,Business,19,190,20/11/2023,4,Инженерные сети,89,90,2,1
+R01367,BIP-228,Shymkent,Business,14,140,2024-03-15,6,Acceptance,30,52,3,10
+R01250,BIP-209,Astana,Comfort,17,136,19.02.2024,3,Кладка стен,156,164,4,1
+R00470,BIP-079,Алматы,Economy,18,144,01/11/2024,3,Walls & masonry,164,166,1,2
+R00291,BIP-049,Astana,Economy,20,160,2025-01-05,4,Networks & utilities,90,107,0,
+R00698,BIP-117,Karaganda,Comfort,15,105,18/05/2023,3,Кладка стен,140,160,-999,1
+R00623,BIP-104,Astana,Comfort,20,140,2025-11-10,6,Acceptance,30,29,2,0
+R00033,BIP-006,Almaty,Comfort,20,180,2025-06-13,4,Networks & utilities,90,113,3,7
+R00685,BIP-115,Almaty,эконом,19,114,09/09/2023,2,Монолит,228,232,3,2
+R00000,BIP-001,Almaty,Economy,18,162,15.08.2022,1,Foundation,96,109,3,0
+R00938,BIP-157,Shymkent,Economy,24,168,07/11/2024,3,Кладка стен,212,252,32,2
+R01159,BIP-194,ASTANA ,Comfort,19,114,10.10.2023,2,Frame,228,232,-999,0
+R01100,BIP-184,Astana,Economy,20,180,2024-11-21,3,Walls & masonry,180,223,18,1
+R00225,BIP-038,Nur-Sultan,Economy,15,150,13/11/2023,4,Networks & utilities,85,86,1,1
+R01214,BIP-203,Нур-Султан,Comfort,16,128,2023-12-17,3,Walls & masonry,148,205,45,0
+R01360,BIP-227,Almaty,Comfort,9,81,21/05/2024,5,Facade & finishing,127,130,1,2
+R00243,BIP-041,Astana,Business,13,104,21.08.2023,4,Networks & utilities,83,79,3,2
+R00266,BIP-045,Almaty,Comfort,14,112,14/08/2023,3,Кладка стен,132,141,5,1
+R00885,BIP-148,Astana,Economy,13,117,15.04.2024,4,Networks & utilities,83,95,0,7
+R00786,BIP-132,Karaganda,Economy,18,180,2023-09-08,1,Foundation,96,142,2,2
+R01369,BIP-229,астана,Business,15,120,2022-11-21,2,Frame,180,180,1,0
+R00944,BIP-158,ASTANA ,Comfort,16,112,11/08/2023,3,Walls & masonry,148,417,140,2
+R01072,BIP-179,Astana,Comfort,11,88,2024-03-23,5,finishing,133,141,3,1
+R01228,BIP-205,Astana,Comfort,12,96,16.06.2024,5,Facade & finishing,136,163,0,1
+R01126,BIP-188,Aktau,Comfort,14,112,2025-05-03,5,finishing,142,138,3,1
+R01090,BIP-182,Almaty,комфорт,12,120,10.03.2025,5,Фасад и отделка,136,168,2,0
+R00809,BIP-135,Almaty,эконом,17,119,22.08.2024,6,Acceptance,30,34,3,2
+R00022,BIP-004,ALMATY,Business,12,96,2024-11-07,5,Фасад и отделка,136,144,0,0
+R00463,BIP-078,Almaty,Economy,15,90,27.03.2023,2,Frame,180,176,0,2
+R01356,BIP-227,Almaty,Comfort,9,81,2023-05-30,1,Foundation,78,81,2,2
+R00752,BIP-126,Aktau,Comfort,9,63,10/02/2024,3,Walls & masonry,92,163,36,0
+R01277,BIP-213,Shymkent,Comfort,14,84,19.06.2025,6,Acceptance,30,24,3,1
+R00727,BIP-122,Shymkent,Comfort,17,136,21.01.2023,2,Frame,204,210,3,2
+R00853,BIP-143,ALMATY,Comfort,14,112,2024-01-10,2,Frame,168,170,-999,2
+R00656,BIP-110,Shymkent,Comfort,14,140,14/01/2024,3,Walls & masonry,132,167,19,0
+R00864,BIP-145,Karaganda,Business,15,135,2023-04-01,1,Foundation,90,110,0,1
+R00469,BIP-079,Almaty,Economy,18,144,2024-03-30,2,Frame,216,215,1,2
+R00982,BIP-164,Aktau,Comfort,15,105,2025-04-08,5,Facade & finishing,145,216,2,2
+R00161,BIP-027,Astana,Comfort,9,72,08.03.2024,6,Приёмка,30,31,2,1
+R00876,BIP-147,Karaganda,Economy,19,133,2023-07-18,1,Foundation,98,108,3,1
+R00897,BIP-150,Astana,комфорт,21,210,27.02.2025,4,Networks & utilities,91,113,1,7
+R01088,BIP-182,Almaty,Comfort,12,120,24.08.2024,3,Walls & masonry,116,166,25,1
+R00987,BIP-165,Shymkent,Comfort,17,153,30.09.2024,4,Networks & utilities,87,80,3,0
+R00928,BIP-155,Almaty,комфорт,15,90,30/01/2024,5,Facade & finishing,145,152,-999,0
+R00859,BIP-144,Atyrau,Comfort,17,136,2023-04-18,2,Frame,204,207,2,1
+R00967,BIP-162,Astana,комфорт,18,126,04/03/2024,2,Frame,216,235,12,2
+R01227,BIP-205,Astana,Comfort,12,96,26/03/2024,4,Networks & utilities,82,104,0,7
+R00526,BIP-088,Astana,Comfort,22,176,31.10.2025,5,Facade & finishing,166,176,3,2
+R00996,BIP-167,Shymkent,Comfort,10,100,2022-09-28,1,Foundation,80,81,1,0
+R01413,BIP-236,Almaty,Business,12,84,2023-10-21,4,Networks & utilities,82,73,0,0
+R01404,BIP-235,Atyrau,Comfort,19,171,2023-01-16,1,Foundation,98,105,3,0
+R01248,BIP-209,Astana,Comfort,17,136,2023-04-27,1,Фундамент,94,94,0,0
+R01233,BIP-206,Aktobe,Economy,9,63,2023-10-18,4,networks,79,164,3,46
+R00688,BIP-115,Almaty,Economy,19,114,10.01.2025,5,Facade & finishing,157,155,3,1
+R00306,BIP-052,Almaty,Comfort,21,168,2024-01-29,1,Foundation,102,108,3,2
+R00682,BIP-114,Almaty,Comfort,17,102,15.07.2025,5,Facade & finishing,151,155,2,2
+R00169,BIP-029,Нур-Султан,Comfort,13,130,2023-04-18,2,Монолит,156,179,17,-999
+R00354,BIP-060,Almaty,Economy,16,160,2022-07-28,1,Foundation,92,108,3,2
+R01423,BIP-238,Нур-Султан,Comfort,19,114,2023-10-03,2,Frame,228,269,30,0
+R00413,BIP-069,Astana,Business,13,91,2024-08-30,6,Acceptance,30,36,N/A,2
+R00962,BIP-161,Shymkent,Comfort,19,133,2024-07-18,3,Walls & masonry,172,172,0,0
+R00230,BIP-039,Almaty,Comfort,14,84,2024-01-23,3,Кладка стен,132,127,0,2
+R01070,BIP-179,астана,Comfort,11,88,2023-09-16,3,Кладка стен,108,133,18,1
+R00240,BIP-041,Astana,Business,13,104,20.08.2022,1,Foundation,86,85,2,0
+R00399,BIP-067,Aktobe,Comfort,17,136,2024-05-15,4,Networks & utilities,87,93,1,4
+R01271,BIP-212,Astana,Comfort,20,160,24.02.2026,6,Acceptance,30,34,1,2
+R00205,BIP-035,Atyrau,Comfort,17,153,2024-04-10,2,Frame,204,212,6,1
+R01395,BIP-233,Shymkent,Comfort,16,144,30/03/2025,4,Networks & utilities,86,106,2,8
+R01132,BIP-189,Astana,Economy,19,190,11/01/2025,5,Facade & finishing,157,166,0,0
+R01243,BIP-208,Shymkent,Comfort,14,98,2024-02-22,2,Frame,168,170,1,2
+R01005,BIP-168,Нур-Султан,Comfort,15,120,08.07.2024,4,Networks & utilities,85,93,3,3
+R00290,BIP-049,Нур-Султан,эконом,20,160,09.07.2024,3,Walls & masonry,180,197,8,2
+R00001,BIP-001,ALMATY,эконом,18,162,19.11.2022,2,Frame,216,246,12,2
+R00328,BIP-055,Astana,Business,15,150,2024-11-04,5,finishing,145,141,1,1
+R01412,BIP-236,Almaty,Business,12,84,2023-06-27,3,Walls & masonry,116,128,9,1
+R00926,BIP-155,Almaty,Comfort,15,90,2023-06-19,3,Walls & masonry,140,158,14,
+R00403,BIP-068,Almaty,бизнес,10,100,2023-11-12,2,Frame,120,133,8,0
+R01012,BIP-169,Atyrau,Business,16,160,2023-12-24,5,Facade & finishing,148,211,2,0
+R00261,BIP-044,Алматы,Economy,14,112,2024-10-17,4,Networks & utilities,84,81,3,0
+R00388,BIP-065,ASTANA ,Comfort,17,136,20/01/2025,5,Facade & finishing,151,232 дн,2,2
+R00144,BIP-025,Astana,эконом,18,144,2023-05-26,1,Foundation,96,100,1,1
+R00440,BIP-074,Shymkent,Comfort,13,78,19.06.2024,3,Walls & masonry,124,153,15,0
+R00842,BIP-141,Aktobe,Comfort,14,112,24/11/2023,3,Кладка стен,132,129,0,1
+R00640,BIP-107,Astana,Comfort,18,162,2025-08-01,5,Facade & finishing,154,183,3,0
+R00186,BIP-032,Shymkent,Business,14,98,2022-09-04,1,Foundation,88,169,0,2
+R01076,BIP-180,Atyrau,Economy,15,120,2024-03-24,3,Walls & masonry,140,175,20,0
+R00355,BIP-060,Almaty,Economy,16,160,28.10.2022,2,Frame,192,219,15,2
+R00245,BIP-041,ASTANA ,Business,13,104,2024-03-30,6,Acceptance,30,33,0,2
+R00772,BIP-129,Astana,Business,23,138,27.10.2025,5,finishing,169,193,1,2
+R00419,BIP-070,Караганда,Business,11,77,2024-12-13,6,Acceptance,30,34,1,1
+R00434,BIP-073,ALMATY,Comfort,16,128,11/01/2024,3,Walls & masonry,148,165,9,0
+R00790,BIP-132,Karaganda,Economy,18,180,25.03.2025,5,Facade & finishing,154,233,N/A,1
+R00182,BIP-031,Aktobe,бизнес,19,190,02/11/2024,3,Walls & masonry,172,192,13,2
+R00795,BIP-133,Atyrau,Economy,23,184,18/09/2024,4,Инженерные сети,93,109,0,8
+R00058,BIP-010,Atyrau,Comfort,17,102,2025-06-07,5,finishing,151,174,2,1
+R00443,BIP-074,Shymkent,Comfort,13,78,31.05.2025,6,Приёмка,30,33,3,1
+R00360,BIP-061,ALMATY,Comfort,20,120,2023-11-20,1,Foundation,100,122,N/A,1
+R00959,BIP-160,Astana,Business,10,90,2025-04-08,6,Acceptance,30,46,1,9
+R00049,BIP-009,Atyrau,бизнес,13,91,2024-02-18,2,Frame,156,147,1,1
+R01336,BIP-223,Astana,Economy,13,130,15/03/2024,5,Фасад и отделка,139,186,2,1
+R01161,BIP-194,Astana,Comfort,19,114,13/11/2024,4,Networks & utilities,89,100,3,7
+R01299,BIP-217,Atyrau,Comfort,14,126,12.12.2023,4,Networks & utilities,84,124,0,27
+R00933,BIP-156,астана,Comfort,12,120,2024-04-17,4,Networks & utilities,82,86,3,2
+R00395,BIP-066,алматы ,Business,20,180,28.11.2024,6,Acceptance,30,22,1,2
+R00739,BIP-124,Шымкент,эконом,17,153,2024-04-29,2,Frame,204,225,14,2
+R00129,BIP-022,Almaty,Economy,23,230,2024-10-11,4,Networks & utilities,93,102,0,4
+R00214,BIP-036,Караганда,Economy,10,60,2024-06-30,5,Facade & finishing,130,-45,2,0
+R00274,BIP-046,Aktobe,эконом,21,210,2024-07-10,5,Facade & finishing,163,264,-999,2
+R01036,BIP-173,Шымкент,Comfort,16,160,28.02.2025,5,finishing,148,187,2,0
+R00632,BIP-106,Aktau,Economy,14,140,2024-08-21,3,Walls & masonry,132,218,42,0
+R00892,BIP-149,Almaty,комфорт,22,198,09/03/2025,5,Facade & finishing,166,163,1,1
+R00234,BIP-040,Astana,Business,16,128,2023-02-02,1,Foundation,92,97,0,1
+R00830,BIP-139,Aktobe,Comfort,17,153,18.07.2023,3,Walls & masonry,156,197,29,2
+R00952,BIP-159,Nur-Sultan,эконом,14,98,20.01.2025,5,Facade & finishing,142,148,2,0
+R00472,BIP-079,Almaty,Economy,18,144,2025-07-11,5,Facade & finishing,154,160,3,2
+R01211,BIP-202,Шымкент,Comfort,14,126,03/04/2024,6,Приёмка,30,37,0,3
+R00238,BIP-040,Astana,Business,16,128,04.07.2024,5,Facade & finishing,148,158,0,1
+R00956,BIP-160,Astana,Business,10,90,2024-06-02,3,Walls & masonry,100,200,76,2
+R00988,BIP-165,Shymkent,комфорт,17,153,2024-12-26,5,Facade & finishing,151,150,2,0
+R00733,BIP-123,Караганда,Comfort,13,117,14/11/2023,2,Frame,156,156,2,1
+R01441,BIP-241,Atyrau,Comfort,11,99,28.03.2024,2,Frame,132,131,1,0
+R00347,BIP-058,Shymkent,Comfort,16,96,2025-11-08,6,Acceptance,30,31,0,0
+R00241,BIP-041,Нур-Султан,бизнес,13,104,14.11.2022,2,Frame,156,161,4,
+R01320,BIP-221,Karaganda,комфорт,18,108,16.11.2023,1,Foundation,96,95,1,0
+R00571,BIP-096,Karaganda,Business,19,190,2022-10-16,2,Frame,228,239,7,2
+R00436,BIP-073,ALMATY,Comfort,16,128,2024-09-01,5,Facade & finishing,148,155,1,1
+R00577,BIP-097,Almaty,Business,12,96,2023-06-30,2,Frame,144,152,5,2
+R01149,BIP-192,Astana,комфорт,18,180,22.05.2024,4,Networks & utilities,88,97,0,3
+R00918,BIP-154,Almaty,Economy,9,54,10.10.2022,1,Foundation,78,86,1,2
+R00056,BIP-010,Atyrau,Comfort,17,102,2024-10-07,3,Walls & masonry,156,177,12,2
+R00501,BIP-084,Almaty,Economy,15,135,2024-07-10,4,Networks & utilities,85,90,2,-999
+R00638,BIP-107,Astana,комфорт,18,162,22.11.2024,3,walls,164,209,34,1
+R00348,BIP-059,Караганда,Economy,21,168,2023-02-09,1,Foundation,102,107,3,0
+R00382,BIP-064,Алматы,Economy,18,180,18.08.2024,5,Facade & finishing,154,160,2,0

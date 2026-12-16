@@ -1,0 +1,1447 @@
+record_id,project_id,city,region_group,segment,floors,apartments,planned_start,stage_no,stage_name,planned_days,actual_days,overrun_days,material_delay_days,permit_wait_days,project_slip_days,slip_gt_150
+R00000,BIP-001,Almaty,Other,Economy,18.0,162.0,2022-08-15,1,Foundation,96.0,109.0,13.0,3.0,0.0,349.0,1.0
+R00001,BIP-001,Almaty,Other,Economy,18.0,162.0,2022-11-19,2,Frame,216.0,246.0,30.0,12.0,2.0,349.0,1.0
+R00002,BIP-001,Almaty,Other,Economy,18.0,162.0,2023-06-23,3,Walls & masonry,164.0,356.0,192.0,127.0,2.0,349.0,1.0
+R00003,BIP-001,Almaty,Other,Economy,18.0,162.0,2023-12-04,4,Networks & utilities,88.0,152.0,64.0,1.0,28.0,349.0,1.0
+R00004,BIP-001,Almaty,Other,Economy,18.0,162.0,2024-03-01,5,Facade & finishing,154.0,197.0,43.0,,2.0,349.0,1.0
+R00005,BIP-001,Almaty,Other,Economy,18.0,162.0,2024-08-02,6,Acceptance,30.0,37.0,7.0,0.0,4.0,349.0,1.0
+R00006,BIP-002,Almaty,Other,Business,9.0,63.0,2023-03-01,1,Foundation,78.0,79.0,1.0,2.0,1.0,89.0,0.0
+R00007,BIP-002,Almaty,Other,Business,9.0,63.0,2023-05-18,2,Frame,108.0,119.0,11.0,9.0,1.0,89.0,0.0
+R00008,BIP-002,Almaty,Other,Business,9.0,63.0,2023-09-03,3,Walls & masonry,92.0,121.0,29.0,13.0,2.0,89.0,0.0
+R00009,BIP-002,Almaty,Other,Business,9.0,63.0,2023-12-04,4,Networks & utilities,79.0,98.0,19.0,3.0,6.0,89.0,0.0
+R00010,BIP-002,Almaty,Other,Business,9.0,63.0,2024-02-21,5,Facade & finishing,127.0,148.0,21.0,2.0,1.0,89.0,0.0
+R00011,BIP-002,Almaty,Other,Business,9.0,63.0,2024-06-27,6,Acceptance,30.0,38.0,8.0,1.0,4.0,89.0,0.0
+R00012,BIP-003,Astana,Other,Business,14.0,112.0,2024-01-01,1,Foundation,88.0,87.0,-1.0,0.0,2.0,53.0,0.0
+R00013,BIP-003,Astana,Other,Business,14.0,112.0,2024-03-29,2,Frame,168.0,175.0,7.0,4.0,2.0,53.0,0.0
+R00014,BIP-003,Astana,Other,Business,14.0,112.0,2024-09-13,3,Walls & masonry,132.0,156.0,24.0,13.0,2.0,53.0,0.0
+R00015,BIP-003,Astana,Other,Business,14.0,112.0,2025-01-23,4,Networks & utilities,84.0,99.0,15.0,1.0,6.0,53.0,0.0
+R00016,BIP-003,Astana,Other,Business,14.0,112.0,2025-04-17,5,Facade & finishing,142.0,146.0,4.0,2.0,1.0,53.0,0.0
+R00017,BIP-003,Astana,Other,Business,14.0,112.0,2025-09-06,6,Acceptance,30.0,34.0,4.0,2.0,2.0,53.0,0.0
+R00018,BIP-004,Almaty,Other,Business,12.0,96.0,2023-09-08,1,Foundation,84.0,101.0,17.0,0.0,2.0,60.0,0.0
+R00019,BIP-004,Almaty,Other,Business,12.0,96.0,2023-12-01,2,Frame,144.0,150.0,6.0,3.0,0.0,60.0,0.0
+R00020,BIP-004,Almaty,Other,Business,12.0,96.0,2024-04-23,3,Walls & masonry,116.0,130.0,14.0,6.0,2.0,60.0,0.0
+R00021,BIP-004,Almaty,Other,Business,12.0,96.0,2024-08-17,4,Networks & utilities,82.0,96.0,14.0,3.0,5.0,60.0,0.0
+R00022,BIP-004,Almaty,Other,Business,12.0,96.0,2024-11-07,5,Facade & finishing,136.0,144.0,8.0,0.0,0.0,60.0,0.0
+R00023,BIP-004,Almaty,Other,Business,12.0,96.0,2025-03-23,6,Acceptance,30.0,31.0,1.0,3.0,0.0,60.0,0.0
+R00024,BIP-005,Karaganda,Other,Economy,16.0,112.0,2022-11-16,1,Foundation,92.0,96.0,4.0,1.0,0.0,113.0,0.0
+R00025,BIP-005,Karaganda,Other,Economy,16.0,112.0,2023-02-16,2,Frame,192.0,221.0,29.0,21.0,1.0,113.0,0.0
+R00026,BIP-005,Karaganda,Other,Economy,16.0,112.0,2023-08-27,3,Walls & masonry,148.0,174.0,26.0,,1.0,113.0,0.0
+R00027,BIP-005,Karaganda,Other,Economy,16.0,112.0,2024-01-22,4,Networks & utilities,86.0,121.0,35.0,3.0,17.0,113.0,0.0
+R00028,BIP-005,Karaganda,Other,Economy,16.0,112.0,2024-04-17,5,Facade & finishing,148.0,162.0,14.0,0.0,1.0,113.0,0.0
+R00029,BIP-005,Karaganda,Other,Economy,16.0,112.0,2024-09-12,6,Acceptance,30.0,35.0,5.0,3.0,2.0,113.0,0.0
+R00030,BIP-006,Almaty,Other,Comfort,20.0,180.0,2024-01-10,1,Foundation,100.0,103.0,3.0,2.0,1.0,77.0,0.0
+R00031,BIP-006,Almaty,Other,Comfort,20.0,180.0,2024-04-19,2,Frame,240.0,249.0,9.0,6.0,0.0,77.0,0.0
+R00032,BIP-006,Almaty,Other,Comfort,20.0,180.0,2024-12-15,3,Walls & masonry,180.0,187.0,7.0,3.0,2.0,77.0,0.0
+R00033,BIP-006,Almaty,Other,Comfort,20.0,180.0,2025-06-13,4,Networks & utilities,90.0,113.0,23.0,3.0,7.0,77.0,0.0
+R00034,BIP-006,Almaty,Other,Comfort,20.0,180.0,2025-09-11,5,Facade & finishing,160.0,182.0,22.0,,2.0,77.0,0.0
+R00035,BIP-006,Almaty,Other,Comfort,20.0,180.0,2026-02-18,6,Acceptance,30.0,43.0,13.0,0.0,7.0,77.0,0.0
+R00036,BIP-007,Astana,Other,Comfort,16.0,144.0,2022-10-11,1,Foundation,92.0,95.0,3.0,1.0,2.0,112.0,0.0
+R00037,BIP-007,Astana,Other,Comfort,16.0,144.0,2023-01-11,2,Frame,192.0,205.0,13.0,6.0,2.0,112.0,0.0
+R00038,BIP-007,Astana,Other,Comfort,16.0,144.0,2023-07-22,3,Walls & masonry,148.0,169.0,21.0,10.0,1.0,112.0,0.0
+R00039,BIP-007,Astana,Other,Comfort,16.0,144.0,2023-12-17,4,Networks & utilities,86.0,147.0,61.0,0.0,21.0,112.0,0.0
+R00040,BIP-007,Astana,Other,Comfort,16.0,144.0,2024-03-12,5,Facade & finishing,148.0,158.0,10.0,0.0,0.0,112.0,0.0
+R00041,BIP-007,Astana,Other,Comfort,16.0,144.0,2024-08-07,6,Acceptance,30.0,34.0,4.0,1.0,2.0,112.0,0.0
+R00042,BIP-008,Astana,Other,Economy,15.0,135.0,2024-01-16,1,Foundation,90.0,94.0,4.0,0.0,0.0,52.0,0.0
+R00043,BIP-008,Astana,Other,Economy,15.0,135.0,2024-04-15,2,Frame,180.0,186.0,6.0,4.0,0.0,52.0,0.0
+R00044,BIP-008,Astana,Other,Economy,15.0,135.0,2024-10-12,3,Walls & masonry,140.0,154.0,14.0,,,52.0,0.0
+R00045,BIP-008,Astana,Other,Economy,15.0,135.0,2025-03-01,4,Networks & utilities,85.0,95.0,10.0,1.0,6.0,52.0,0.0
+R00046,BIP-008,Astana,Other,Economy,15.0,135.0,2025-05-25,5,Facade & finishing,145.0,148.0,3.0,3.0,2.0,52.0,0.0
+R00047,BIP-008,Astana,Other,Economy,15.0,135.0,2025-10-17,6,Acceptance,30.0,45.0,15.0,0.0,8.0,52.0,0.0
+R00048,BIP-009,Atyrau,West,Business,13.0,91.0,2023-11-24,1,Foundation,86.0,83.0,-3.0,3.0,0.0,-16.0,0.0
+R00049,BIP-009,Atyrau,West,Business,13.0,91.0,2024-02-18,2,Frame,156.0,147.0,-9.0,1.0,1.0,-16.0,0.0
+R00050,BIP-009,Atyrau,West,Business,13.0,91.0,2024-07-23,3,Walls & masonry,124.0,121.0,-3.0,2.0,2.0,-16.0,0.0
+R00051,BIP-009,Atyrau,West,Business,13.0,91.0,2024-11-24,4,Networks & utilities,83.0,81.0,-2.0,3.0,1.0,-16.0,0.0
+R00052,BIP-009,Atyrau,West,Business,13.0,91.0,2025-02-15,5,Facade & finishing,139.0,132.0,-7.0,3.0,2.0,-16.0,0.0
+R00053,BIP-009,Atyrau,West,Business,13.0,91.0,2025-07-04,6,Acceptance,30.0,38.0,8.0,1.0,4.0,-16.0,0.0
+R00054,BIP-010,Atyrau,West,Comfort,17.0,102.0,2023-12-14,1,Foundation,94.0,97.0,3.0,0.0,2.0,69.0,0.0
+R00055,BIP-010,Atyrau,West,Comfort,17.0,102.0,2024-03-17,2,Frame,204.0,215.0,11.0,6.0,1.0,69.0,0.0
+R00056,BIP-010,Atyrau,West,Comfort,17.0,102.0,2024-10-07,3,Walls & masonry,156.0,177.0,21.0,12.0,2.0,69.0,0.0
+R00057,BIP-010,Atyrau,West,Comfort,17.0,102.0,2025-03-12,4,Networks & utilities,87.0,96.0,9.0,2.0,4.0,69.0,0.0
+R00058,BIP-010,Atyrau,West,Comfort,17.0,102.0,2025-06-07,5,Facade & finishing,151.0,174.0,23.0,2.0,1.0,69.0,0.0
+R00059,BIP-010,Atyrau,West,Comfort,17.0,102.0,2025-11-05,6,Acceptance,30.0,32.0,2.0,0.0,1.0,69.0,0.0
+R00060,BIP-011,Karaganda,Other,Business,19.0,133.0,2023-09-05,1,Foundation,98.0,93.0,-5.0,3.0,1.0,0.0,0.0
+R00061,BIP-011,Karaganda,Other,Business,19.0,133.0,2023-12-12,2,Frame,228.0,229.0,1.0,0.0,1.0,0.0,0.0
+R00062,BIP-011,Karaganda,Other,Business,19.0,133.0,2024-07-27,3,Walls & masonry,172.0,162.0,-10.0,1.0,1.0,0.0,0.0
+R00063,BIP-011,Karaganda,Other,Business,19.0,133.0,2025-01-15,4,Networks & utilities,89.0,97.0,8.0,0.0,3.0,0.0,0.0
+R00064,BIP-011,Karaganda,Other,Business,19.0,133.0,2025-04-14,5,Facade & finishing,157.0,158.0,1.0,0.0,1.0,0.0,0.0
+R00065,BIP-011,Karaganda,Other,Business,19.0,133.0,2025-09-18,6,Acceptance,30.0,35.0,5.0,3.0,2.0,0.0,0.0
+R00066,BIP-012,Atyrau,West,Comfort,17.0,136.0,2022-12-15,1,Foundation,94.0,86.0,-8.0,3.0,1.0,-15.0,0.0
+R00067,BIP-012,Atyrau,West,Comfort,17.0,136.0,2023-03-19,2,Frame,204.0,202.0,-2.0,3.0,0.0,-15.0,0.0
+R00068,BIP-012,Atyrau,West,Comfort,17.0,136.0,2023-10-09,3,Walls & masonry,156.0,158.0,2.0,1.0,1.0,-15.0,0.0
+R00069,BIP-012,Atyrau,West,Comfort,17.0,136.0,2024-03-13,4,Networks & utilities,87.0,81.0,-6.0,1.0,0.0,-15.0,0.0
+R00070,BIP-012,Atyrau,West,Comfort,17.0,136.0,2024-06-08,5,Facade & finishing,151.0,156.0,5.0,1.0,2.0,-15.0,0.0
+R00071,BIP-012,Atyrau,West,Comfort,17.0,136.0,2024-11-06,6,Acceptance,30.0,24.0,-6.0,3.0,0.0,-15.0,0.0
+R00072,BIP-013,Astana,Other,Business,18.0,126.0,2022-08-01,1,Foundation,96.0,97.0,1.0,2.0,2.0,16.0,0.0
+R00073,BIP-013,Astana,Other,Business,18.0,126.0,2022-11-05,2,Frame,216.0,227.0,11.0,,2.0,16.0,0.0
+R00074,BIP-013,Astana,Other,Business,18.0,126.0,2023-06-09,3,Walls & masonry,164.0,158.0,-6.0,2.0,0.0,16.0,0.0
+R00075,BIP-013,Astana,Other,Business,18.0,126.0,2023-11-20,4,Networks & utilities,88.0,89.0,1.0,1.0,0.0,16.0,0.0
+R00076,BIP-013,Astana,Other,Business,18.0,126.0,2024-02-16,5,Facade & finishing,154.0,160.0,6.0,1.0,2.0,16.0,0.0
+R00077,BIP-013,Astana,Other,Business,18.0,126.0,2024-07-19,6,Acceptance,30.0,33.0,3.0,2.0,2.0,16.0,0.0
+R00078,BIP-014,Astana,Other,Comfort,18.0,144.0,2022-10-28,1,Foundation,96.0,136.0,40.0,1.0,2.0,464.0,1.0
+R00079,BIP-014,Astana,Other,Comfort,18.0,144.0,2023-02-01,2,Frame,216.0,321.0,105.0,83.0,0.0,464.0,1.0
+R00080,BIP-014,Astana,Other,Comfort,18.0,144.0,2023-09-05,3,Walls & masonry,164.0,265.0,101.0,79.0,0.0,464.0,1.0
+R00081,BIP-014,Astana,Other,Comfort,18.0,144.0,2024-02-16,4,Networks & utilities,88.0,213.0,125.0,2.0,40.0,464.0,1.0
+R00082,BIP-014,Astana,Other,Comfort,18.0,144.0,2024-05-14,5,Facade & finishing,154.0,239.0,85.0,1.0,,464.0,1.0
+R00083,BIP-014,Astana,Other,Comfort,18.0,144.0,2024-10-15,6,Acceptance,30.0,38.0,8.0,1.0,4.0,464.0,1.0
+R00084,BIP-015,Atyrau,West,Business,23.0,207.0,2022-08-27,1,Foundation,106.0,104.0,-2.0,1.0,2.0,-16.0,0.0
+R00085,BIP-015,Atyrau,West,Business,23.0,207.0,2022-12-11,2,Frame,276.0,270.0,-6.0,3.0,0.0,-16.0,0.0
+R00086,BIP-015,Atyrau,West,Business,23.0,207.0,2023-09-13,3,Walls & masonry,204.0,194.0,-10.0,1.0,1.0,-16.0,0.0
+R00087,BIP-015,Atyrau,West,Business,23.0,207.0,2024-04-04,4,Networks & utilities,93.0,90.0,-3.0,2.0,2.0,-16.0,0.0
+R00088,BIP-015,Atyrau,West,Business,23.0,207.0,2024-07-06,5,Facade & finishing,169.0,170.0,1.0,3.0,0.0,-16.0,0.0
+R00089,BIP-015,Atyrau,West,Business,23.0,207.0,2024-12-22,6,Acceptance,30.0,34.0,4.0,1.0,2.0,-16.0,0.0
+R00090,BIP-016,Astana,Other,Comfort,17.0,102.0,2022-11-17,1,Foundation,94.0,96.0,2.0,0.0,2.0,24.0,0.0
+R00091,BIP-016,Astana,Other,Comfort,17.0,102.0,2023-02-19,2,Frame,204.0,207.0,3.0,2.0,0.0,24.0,0.0
+R00092,BIP-016,Astana,Other,Comfort,17.0,102.0,2023-09-11,3,Walls & masonry,156.0,166.0,10.0,6.0,2.0,24.0,0.0
+R00093,BIP-016,Astana,Other,Comfort,17.0,102.0,2024-02-14,4,Networks & utilities,87.0,90.0,3.0,3.0,,24.0,0.0
+R00094,BIP-016,Astana,Other,Comfort,17.0,102.0,2024-05-11,5,Facade & finishing,151.0,150.0,-1.0,3.0,2.0,24.0,0.0
+R00095,BIP-016,Astana,Other,Comfort,17.0,102.0,2024-10-09,6,Acceptance,30.0,37.0,7.0,2.0,4.0,24.0,0.0
+R00096,BIP-017,Astana,Other,Comfort,21.0,168.0,2022-09-02,1,Foundation,102.0,112.0,10.0,1.0,0.0,,
+R00097,BIP-017,Astana,Other,Comfort,21.0,168.0,2022-12-13,2,Frame,252.0,250.0,-2.0,0.0,2.0,,
+R00098,BIP-017,Astana,Other,Comfort,21.0,168.0,2023-08-22,3,Walls & masonry,188.0,179.0,-9.0,0.0,2.0,,
+R00099,BIP-017,Astana,Other,Comfort,21.0,168.0,2024-02-26,4,Networks & utilities,91.0,,,1.0,1.0,,
+R00100,BIP-017,Astana,Other,Comfort,21.0,168.0,2024-05-27,5,Facade & finishing,163.0,159.0,-4.0,0.0,0.0,,
+R00101,BIP-017,Astana,Other,Comfort,21.0,168.0,2024-11-06,6,Acceptance,30.0,30.0,0.0,2.0,2.0,,
+R00102,BIP-018,Astana,Other,Business,20.0,200.0,2022-12-29,1,Foundation,100.0,108.0,8.0,3.0,0.0,101.0,0.0
+R00103,BIP-018,Astana,Other,Business,20.0,200.0,2023-04-08,2,Frame,240.0,263.0,23.0,15.0,0.0,101.0,0.0
+R00104,BIP-018,Astana,Other,Business,20.0,200.0,2023-12-04,3,Walls & masonry,180.0,209.0,29.0,21.0,0.0,101.0,0.0
+R00105,BIP-018,Astana,Other,Business,20.0,200.0,2024-06-01,4,Networks & utilities,90.0,107.0,17.0,2.0,10.0,101.0,0.0
+R00106,BIP-018,Astana,Other,Business,20.0,200.0,2024-08-30,5,Facade & finishing,160.0,178.0,18.0,0.0,2.0,101.0,0.0
+R00107,BIP-018,Astana,Other,Business,20.0,200.0,2025-02-06,6,Acceptance,30.0,36.0,6.0,2.0,2.0,101.0,0.0
+R00108,BIP-019,Almaty,Other,Economy,9.0,81.0,2023-06-05,1,Foundation,78.0,83.0,5.0,1.0,1.0,219.0,1.0
+R00109,BIP-019,Almaty,Other,Economy,9.0,81.0,2023-08-22,2,Frame,108.0,125.0,17.0,10.0,2.0,219.0,1.0
+R00110,BIP-019,Almaty,Other,Economy,9.0,81.0,2023-12-08,3,Walls & masonry,92.0,207.0,115.0,48.0,0.0,219.0,1.0
+R00111,BIP-019,Almaty,Other,Economy,9.0,81.0,2024-03-09,4,Networks & utilities,79.0,107.0,28.0,1.0,18.0,219.0,1.0
+R00112,BIP-019,Almaty,Other,Economy,9.0,81.0,2024-05-27,5,Facade & finishing,127.0,145.0,18.0,0.0,1.0,219.0,1.0
+R00113,BIP-019,Almaty,Other,Economy,9.0,81.0,2024-10-01,6,Acceptance,30.0,66.0,36.0,,16.0,219.0,1.0
+R00114,BIP-020,Aktobe,West,Economy,15.0,90.0,2023-10-20,1,Foundation,90.0,90.0,0.0,3.0,1.0,-10.0,0.0
+R00115,BIP-020,Aktobe,West,Economy,15.0,90.0,2024-01-18,2,Frame,180.0,173.0,-7.0,2.0,2.0,-10.0,0.0
+R00116,BIP-020,Aktobe,West,Economy,15.0,90.0,2024-07-16,3,Walls & masonry,140.0,139.0,-1.0,0.0,1.0,-10.0,0.0
+R00117,BIP-020,Aktobe,West,Economy,15.0,90.0,2024-12-03,4,Networks & utilities,85.0,86.0,1.0,2.0,0.0,-10.0,0.0
+R00118,BIP-020,Aktobe,West,Economy,15.0,90.0,2025-02-26,5,Facade & finishing,145.0,149.0,4.0,3.0,2.0,-10.0,0.0
+R00119,BIP-020,Aktobe,West,Economy,15.0,90.0,2025-07-21,6,Acceptance,30.0,23.0,-7.0,3.0,2.0,-10.0,0.0
+R00120,BIP-021,Astana,Other,Comfort,11.0,66.0,2022-10-05,1,Foundation,82.0,81.0,-1.0,1.0,1.0,19.0,0.0
+R00121,BIP-021,Astana,Other,Comfort,11.0,66.0,2022-12-26,2,Frame,132.0,138.0,6.0,3.0,0.0,19.0,0.0
+R00122,BIP-021,Astana,Other,Comfort,11.0,66.0,2023-05-07,3,Walls & masonry,108.0,120.0,12.0,8.0,1.0,19.0,0.0
+R00123,BIP-021,Astana,Other,Comfort,11.0,66.0,2023-08-23,4,Networks & utilities,81.0,85.0,4.0,2.0,2.0,19.0,0.0
+R00124,BIP-021,Astana,Other,Comfort,11.0,66.0,2023-11-12,5,Facade & finishing,133.0,131.0,-2.0,1.0,2.0,19.0,0.0
+R00125,BIP-021,Astana,Other,Comfort,11.0,66.0,2024-03-24,6,Acceptance,30.0,30.0,0.0,2.0,0.0,19.0,0.0
+R00126,BIP-022,Almaty,Other,Economy,23.0,230.0,2023-03-05,1,Foundation,106.0,104.0,-2.0,0.0,2.0,52.0,0.0
+R00127,BIP-022,Almaty,Other,Economy,23.0,230.0,2023-06-19,2,Frame,276.0,294.0,18.0,9.0,1.0,52.0,0.0
+R00128,BIP-022,Almaty,Other,Economy,23.0,230.0,2024-03-21,3,Walls & masonry,204.0,222.0,18.0,11.0,1.0,52.0,0.0
+R00129,BIP-022,Almaty,Other,Economy,23.0,230.0,2024-10-11,4,Networks & utilities,93.0,102.0,9.0,0.0,4.0,52.0,0.0
+R00130,BIP-022,Almaty,Other,Economy,23.0,230.0,2025-01-12,5,Facade & finishing,169.0,176.0,7.0,0.0,2.0,52.0,0.0
+R00131,BIP-022,Almaty,Other,Economy,23.0,230.0,2025-06-30,6,Acceptance,30.0,32.0,2.0,0.0,1.0,52.0,0.0
+R00132,BIP-023,Astana,Other,Economy,22.0,198.0,2023-05-02,1,Foundation,104.0,109.0,5.0,0.0,2.0,82.0,0.0
+R00133,BIP-023,Astana,Other,Economy,22.0,198.0,2023-08-14,2,Frame,264.0,281.0,17.0,8.0,2.0,82.0,0.0
+R00134,BIP-023,Astana,Other,Economy,22.0,198.0,2024-05-04,3,Walls & masonry,196.0,213.0,17.0,,2.0,82.0,0.0
+R00135,BIP-023,Astana,Other,Economy,22.0,198.0,2024-11-16,4,Networks & utilities,92.0,119.0,27.0,0.0,18.0,82.0,0.0
+R00136,BIP-023,Astana,Other,Economy,22.0,198.0,2025-02-16,5,Facade & finishing,166.0,179.0,13.0,3.0,0.0,82.0,0.0
+R00137,BIP-023,Astana,Other,Economy,22.0,198.0,2025-08-01,6,Acceptance,30.0,33.0,3.0,3.0,1.0,82.0,0.0
+R00138,BIP-024,Karaganda,Other,Comfort,17.0,153.0,2022-10-02,1,Foundation,94.0,97.0,3.0,1.0,1.0,14.0,0.0
+R00139,BIP-024,Karaganda,Other,Comfort,17.0,153.0,2023-01-04,2,Frame,204.0,206.0,2.0,2.0,2.0,14.0,0.0
+R00140,BIP-024,Karaganda,Other,Comfort,17.0,153.0,2023-07-27,3,Walls & masonry,156.0,160.0,4.0,3.0,2.0,14.0,0.0
+R00141,BIP-024,Karaganda,Other,Comfort,17.0,153.0,2023-12-30,4,Networks & utilities,87.0,89.0,2.0,1.0,,14.0,0.0
+R00142,BIP-024,Karaganda,Other,Comfort,17.0,153.0,2024-03-26,5,Facade & finishing,151.0,146.0,-5.0,3.0,0.0,14.0,0.0
+R00143,BIP-024,Karaganda,Other,Comfort,17.0,153.0,2024-08-24,6,Acceptance,30.0,38.0,8.0,3.0,5.0,14.0,0.0
+R00144,BIP-025,Astana,Other,Economy,18.0,144.0,2023-05-26,1,Foundation,96.0,100.0,4.0,1.0,1.0,37.0,0.0
+R00145,BIP-025,Astana,Other,Economy,18.0,144.0,2023-08-30,2,Frame,216.0,218.0,2.0,1.0,0.0,37.0,0.0
+R00146,BIP-025,Astana,Other,Economy,18.0,144.0,2024-04-02,3,Walls & masonry,164.0,182.0,18.0,8.0,0.0,37.0,0.0
+R00147,BIP-025,Astana,Other,Economy,18.0,144.0,2024-09-13,4,Networks & utilities,88.0,96.0,8.0,0.0,4.0,37.0,0.0
+R00148,BIP-025,Astana,Other,Economy,18.0,144.0,2024-12-10,5,Facade & finishing,154.0,158.0,4.0,3.0,2.0,37.0,0.0
+R00149,BIP-025,Astana,Other,Economy,18.0,144.0,2025-05-13,6,Acceptance,30.0,31.0,1.0,3.0,0.0,37.0,0.0
+R00150,BIP-026,Almaty,Other,Comfort,15.0,135.0,2023-07-14,1,Foundation,90.0,89.0,-1.0,0.0,2.0,83.0,0.0
+R00151,BIP-026,Almaty,Other,Comfort,15.0,135.0,2023-10-12,2,Frame,180.0,184.0,4.0,3.0,1.0,83.0,0.0
+R00152,BIP-026,Almaty,Other,Comfort,15.0,135.0,2024-04-09,3,Walls & masonry,140.0,177.0,37.0,22.0,1.0,83.0,0.0
+R00153,BIP-026,Almaty,Other,Comfort,15.0,135.0,2024-08-27,4,Networks & utilities,85.0,109.0,24.0,3.0,7.0,83.0,0.0
+R00154,BIP-026,Almaty,Other,Comfort,15.0,135.0,2024-11-20,5,Facade & finishing,145.0,162.0,17.0,1.0,0.0,83.0,0.0
+R00155,BIP-026,Almaty,Other,Comfort,15.0,135.0,2025-04-14,6,Acceptance,30.0,32.0,2.0,3.0,,83.0,0.0
+R00156,BIP-027,Astana,Other,Comfort,9.0,72.0,2022-11-10,1,Foundation,78.0,83.0,5.0,1.0,2.0,8.0,0.0
+R00157,BIP-027,Astana,Other,Comfort,9.0,72.0,2023-01-27,2,Frame,108.0,108.0,0.0,1.0,1.0,8.0,0.0
+R00158,BIP-027,Astana,Other,Comfort,9.0,72.0,2023-05-15,3,Walls & masonry,92.0,95.0,3.0,1.0,0.0,8.0,0.0
+R00159,BIP-027,Astana,Other,Comfort,9.0,72.0,2023-08-15,4,Networks & utilities,79.0,82.0,3.0,2.0,1.0,8.0,0.0
+R00160,BIP-027,Astana,Other,Comfort,9.0,72.0,2023-11-02,5,Facade & finishing,127.0,123.0,-4.0,3.0,0.0,8.0,0.0
+R00161,BIP-027,Astana,Other,Comfort,9.0,72.0,2024-03-08,6,Acceptance,30.0,31.0,1.0,2.0,1.0,8.0,0.0
+R00162,BIP-028,Almaty,Other,Comfort,13.0,130.0,2022-08-07,1,Foundation,86.0,95.0,9.0,0.0,2.0,53.0,0.0
+R00163,BIP-028,Almaty,Other,Comfort,13.0,130.0,2022-11-01,2,Frame,156.0,167.0,11.0,7.0,2.0,53.0,0.0
+R00164,BIP-028,Almaty,Other,Comfort,13.0,130.0,2023-04-06,3,Walls & masonry,124.0,144.0,20.0,12.0,2.0,53.0,0.0
+R00165,BIP-028,Almaty,Other,Comfort,13.0,130.0,2023-08-08,4,Networks & utilities,83.0,95.0,12.0,0.0,5.0,53.0,0.0
+R00166,BIP-028,Almaty,Other,Comfort,13.0,130.0,2023-10-30,5,Facade & finishing,139.0,141.0,2.0,3.0,0.0,53.0,0.0
+R00167,BIP-028,Almaty,Other,Comfort,13.0,130.0,2024-03-17,6,Acceptance,30.0,29.0,-1.0,,2.0,53.0,0.0
+R00168,BIP-029,Astana,Other,Comfort,13.0,130.0,2023-01-22,1,Foundation,86.0,97.0,11.0,2.0,2.0,161.0,1.0
+R00169,BIP-029,Astana,Other,Comfort,13.0,130.0,2023-04-18,2,Frame,156.0,179.0,23.0,17.0,,161.0,1.0
+R00170,BIP-029,Astana,Other,Comfort,13.0,130.0,2023-09-21,3,Walls & masonry,124.0,177.0,53.0,42.0,2.0,161.0,1.0
+R00171,BIP-029,Astana,Other,Comfort,13.0,130.0,2024-01-23,4,Networks & utilities,83.0,109.0,26.0,0.0,16.0,161.0,1.0
+R00172,BIP-029,Astana,Other,Comfort,13.0,130.0,2024-04-15,5,Facade & finishing,139.0,159.0,20.0,2.0,2.0,161.0,1.0
+R00173,BIP-029,Astana,Other,Comfort,13.0,130.0,2024-09-01,6,Acceptance,30.0,58.0,28.0,2.0,10.0,161.0,1.0
+R00174,BIP-030,Astana,Other,Comfort,13.0,104.0,2023-01-13,1,Foundation,86.0,87.0,1.0,2.0,0.0,193.0,1.0
+R00175,BIP-030,Astana,Other,Comfort,13.0,104.0,2023-04-09,2,Frame,156.0,209.0,53.0,28.0,1.0,193.0,1.0
+R00176,BIP-030,Astana,Other,Comfort,13.0,104.0,2023-09-12,3,Walls & masonry,124.0,168.0,44.0,22.0,2.0,193.0,1.0
+R00177,BIP-030,Astana,Other,Comfort,13.0,104.0,2024-01-14,4,Networks & utilities,83.0,144.0,61.0,3.0,33.0,193.0,1.0
+R00178,BIP-030,Astana,Other,Comfort,13.0,104.0,2024-04-06,5,Facade & finishing,139.0,167.0,28.0,1.0,1.0,193.0,1.0
+R00179,BIP-030,Astana,Other,Comfort,13.0,104.0,2024-08-23,6,Acceptance,30.0,36.0,6.0,1.0,3.0,193.0,1.0
+R00180,BIP-031,Aktobe,West,Business,19.0,190.0,2023-12-12,1,Foundation,98.0,94.0,-4.0,3.0,0.0,79.0,0.0
+R00181,BIP-031,Aktobe,West,Business,19.0,190.0,2024-03-19,2,Frame,228.0,258.0,30.0,14.0,0.0,79.0,0.0
+R00182,BIP-031,Aktobe,West,Business,19.0,190.0,2024-11-02,3,Walls & masonry,172.0,192.0,20.0,13.0,2.0,79.0,0.0
+R00183,BIP-031,Aktobe,West,Business,19.0,190.0,2025-04-23,4,Networks & utilities,89.0,115.0,26.0,0.0,14.0,79.0,0.0
+R00184,BIP-031,Aktobe,West,Business,19.0,190.0,2025-07-21,5,Facade & finishing,157.0,167.0,10.0,3.0,1.0,79.0,0.0
+R00185,BIP-031,Aktobe,West,Business,19.0,190.0,2025-12-25,6,Acceptance,30.0,27.0,-3.0,,1.0,79.0,0.0
+R00186,BIP-032,Shymkent,Other,Business,14.0,98.0,2022-09-04,1,Foundation,88.0,169.0,81.0,0.0,2.0,390.0,1.0
+R00187,BIP-032,Shymkent,Other,Business,14.0,98.0,2022-12-01,2,Frame,168.0,254.0,86.0,59.0,1.0,390.0,1.0
+R00188,BIP-032,Shymkent,Other,Business,14.0,98.0,2023-05-18,3,Walls & masonry,132.0,212.0,80.0,55.0,0.0,390.0,1.0
+R00189,BIP-032,Shymkent,Other,Business,14.0,98.0,2023-09-27,4,Networks & utilities,84.0,207.0,123.0,0.0,56.0,390.0,1.0
+R00190,BIP-032,Shymkent,Other,Business,14.0,98.0,2023-12-20,5,Facade & finishing,142.0,158.0,16.0,2.0,2.0,390.0,1.0
+R00191,BIP-032,Shymkent,Other,Business,14.0,98.0,2024-05-10,6,Acceptance,30.0,34.0,4.0,2.0,2.0,390.0,1.0
+R00192,BIP-033,Shymkent,Other,Comfort,11.0,77.0,2023-10-04,1,Foundation,82.0,87.0,5.0,2.0,2.0,126.0,0.0
+R00193,BIP-033,Shymkent,Other,Comfort,11.0,77.0,2023-12-25,2,Frame,132.0,155.0,23.0,17.0,1.0,126.0,0.0
+R00194,BIP-033,Shymkent,Other,Comfort,11.0,77.0,2024-05-05,3,Walls & masonry,108.0,171.0,63.0,29.0,0.0,126.0,0.0
+R00195,BIP-033,Shymkent,Other,Comfort,11.0,77.0,2024-08-21,4,Networks & utilities,81.0,101.0,20.0,3.0,11.0,126.0,0.0
+R00196,BIP-033,Shymkent,Other,Comfort,11.0,77.0,2024-11-10,5,Facade & finishing,133.0,138.0,5.0,1.0,2.0,126.0,0.0
+R00197,BIP-033,Shymkent,Other,Comfort,11.0,77.0,2025-03-23,6,Acceptance,30.0,40.0,10.0,0.0,5.0,126.0,0.0
+R00198,BIP-034,Karaganda,Other,Business,17.0,102.0,2022-07-28,1,Foundation,94.0,94.0,0.0,3.0,2.0,70.0,0.0
+R00199,BIP-034,Karaganda,Other,Business,17.0,102.0,2022-10-30,2,Frame,204.0,221.0,17.0,8.0,1.0,70.0,0.0
+R00200,BIP-034,Karaganda,Other,Business,17.0,102.0,2023-05-22,3,Walls & masonry,156.0,181.0,25.0,14.0,0.0,70.0,0.0
+R00201,BIP-034,Karaganda,Other,Business,17.0,102.0,2023-10-25,4,Networks & utilities,87.0,98.0,11.0,2.0,,70.0,0.0
+R00202,BIP-034,Karaganda,Other,Business,17.0,102.0,2024-01-20,5,Facade & finishing,151.0,161.0,10.0,2.0,1.0,70.0,0.0
+R00203,BIP-034,Karaganda,Other,Business,17.0,102.0,2024-06-19,6,Acceptance,30.0,37.0,7.0,0.0,3.0,70.0,0.0
+R00204,BIP-035,Atyrau,West,Comfort,17.0,153.0,2024-01-07,1,Foundation,94.0,120.0,26.0,0.0,0.0,213.0,1.0
+R00205,BIP-035,Atyrau,West,Comfort,17.0,153.0,2024-04-10,2,Frame,204.0,212.0,8.0,6.0,1.0,213.0,1.0
+R00206,BIP-035,Atyrau,West,Comfort,17.0,153.0,2024-10-31,3,Walls & masonry,156.0,256.0,100.0,49.0,0.0,213.0,1.0
+R00207,BIP-035,Atyrau,West,Comfort,17.0,153.0,2025-04-05,4,Networks & utilities,87.0,114.0,27.0,2.0,10.0,213.0,1.0
+R00208,BIP-035,Atyrau,West,Comfort,17.0,153.0,2025-07-01,5,Facade & finishing,151.0,192.0,41.0,1.0,2.0,213.0,1.0
+R00209,BIP-035,Atyrau,West,Comfort,17.0,153.0,2025-11-29,6,Acceptance,30.0,41.0,11.0,0.0,6.0,213.0,1.0
+R00210,BIP-036,Karaganda,Other,Economy,10.0,60.0,2023-06-16,1,Foundation,80.0,88.0,8.0,3.0,2.0,,
+R00211,BIP-036,Karaganda,Other,Economy,10.0,60.0,2023-09-04,2,Frame,120.0,110.0,-10.0,0.0,1.0,,
+R00212,BIP-036,Karaganda,Other,Economy,10.0,60.0,2024-01-02,3,Walls & masonry,100.0,95.0,-5.0,0.0,0.0,,
+R00213,BIP-036,Karaganda,Other,Economy,10.0,60.0,2024-04-11,4,Networks & utilities,80.0,88.0,8.0,3.0,2.0,,
+R00214,BIP-036,Karaganda,Other,Economy,10.0,60.0,2024-06-30,5,Facade & finishing,130.0,,,2.0,0.0,,
+R00215,BIP-036,Karaganda,Other,Economy,10.0,60.0,2024-11-07,6,Acceptance,30.0,23.0,-7.0,2.0,1.0,,
+R00216,BIP-037,Atyrau,West,Comfort,19.0,152.0,2023-03-29,1,Foundation,98.0,94.0,-4.0,1.0,2.0,-4.0,0.0
+R00217,BIP-037,Atyrau,West,Comfort,19.0,152.0,2023-07-05,2,Frame,228.0,228.0,0.0,2.0,1.0,-4.0,0.0
+R00218,BIP-037,Atyrau,West,Comfort,19.0,152.0,2024-02-18,3,Walls & masonry,172.0,171.0,-1.0,2.0,1.0,-4.0,0.0
+R00219,BIP-037,Atyrau,West,Comfort,19.0,152.0,2024-08-08,4,Networks & utilities,89.0,97.0,8.0,1.0,5.0,-4.0,0.0
+R00220,BIP-037,Atyrau,West,Comfort,19.0,152.0,2024-11-05,5,Facade & finishing,157.0,158.0,1.0,3.0,,-4.0,0.0
+R00221,BIP-037,Atyrau,West,Comfort,19.0,152.0,2025-04-11,6,Acceptance,30.0,22.0,-8.0,3.0,1.0,-4.0,0.0
+R00222,BIP-038,Astana,Other,Economy,15.0,150.0,2022-09-29,1,Foundation,90.0,90.0,0.0,2.0,0.0,19.0,0.0
+R00223,BIP-038,Astana,Other,Economy,15.0,150.0,2022-12-28,2,Frame,180.0,181.0,1.0,1.0,0.0,19.0,0.0
+R00224,BIP-038,Astana,Other,Economy,15.0,150.0,2023-06-26,3,Walls & masonry,140.0,142.0,2.0,1.0,2.0,19.0,0.0
+R00225,BIP-038,Astana,Other,Economy,15.0,150.0,2023-11-13,4,Networks & utilities,85.0,86.0,1.0,1.0,1.0,19.0,0.0
+R00226,BIP-038,Astana,Other,Economy,15.0,150.0,2024-02-06,5,Facade & finishing,145.0,155.0,10.0,1.0,1.0,19.0,0.0
+R00227,BIP-038,Astana,Other,Economy,15.0,150.0,2024-06-30,6,Acceptance,30.0,35.0,5.0,2.0,2.0,19.0,0.0
+R00228,BIP-039,Almaty,Other,Comfort,14.0,84.0,2023-05-12,1,Foundation,88.0,100.0,12.0,1.0,0.0,14.0,0.0
+R00229,BIP-039,Almaty,Other,Comfort,14.0,84.0,2023-08-08,2,Frame,168.0,174.0,6.0,3.0,2.0,14.0,0.0
+R00230,BIP-039,Almaty,Other,Comfort,14.0,84.0,2024-01-23,3,Walls & masonry,132.0,127.0,-5.0,0.0,2.0,14.0,0.0
+R00231,BIP-039,Almaty,Other,Comfort,14.0,84.0,2024-06-03,4,Networks & utilities,84.0,87.0,3.0,1.0,1.0,14.0,0.0
+R00232,BIP-039,Almaty,Other,Comfort,14.0,84.0,2024-08-26,5,Facade & finishing,142.0,144.0,2.0,0.0,0.0,14.0,0.0
+R00233,BIP-039,Almaty,Other,Comfort,14.0,84.0,2025-01-15,6,Acceptance,30.0,26.0,-4.0,3.0,0.0,14.0,0.0
+R00234,BIP-040,Astana,Other,Business,16.0,128.0,2023-02-02,1,Foundation,92.0,97.0,5.0,0.0,1.0,91.0,0.0
+R00235,BIP-040,Astana,Other,Business,16.0,128.0,2023-05-05,2,Frame,192.0,202.0,10.0,7.0,0.0,91.0,0.0
+R00236,BIP-040,Astana,Other,Business,16.0,128.0,2023-11-13,3,Walls & masonry,148.0,175.0,27.0,20.0,0.0,91.0,0.0
+R00237,BIP-040,Astana,Other,Business,16.0,128.0,2024-04-09,4,Networks & utilities,86.0,118.0,32.0,2.0,21.0,91.0,0.0
+R00238,BIP-040,Astana,Other,Business,16.0,128.0,2024-07-04,5,Facade & finishing,148.0,158.0,10.0,0.0,1.0,91.0,0.0
+R00239,BIP-040,Astana,Other,Business,16.0,128.0,2024-11-29,6,Acceptance,30.0,37.0,7.0,2.0,4.0,91.0,0.0
+R00240,BIP-041,Astana,Other,Business,13.0,104.0,2022-08-20,1,Foundation,86.0,85.0,-1.0,2.0,0.0,-1.0,0.0
+R00241,BIP-041,Astana,Other,Business,13.0,104.0,2022-11-14,2,Frame,156.0,161.0,5.0,4.0,,-1.0,0.0
+R00242,BIP-041,Astana,Other,Business,13.0,104.0,2023-04-19,3,Walls & masonry,124.0,122.0,-2.0,3.0,1.0,-1.0,0.0
+R00243,BIP-041,Astana,Other,Business,13.0,104.0,2023-08-21,4,Networks & utilities,83.0,79.0,-4.0,3.0,2.0,-1.0,0.0
+R00244,BIP-041,Astana,Other,Business,13.0,104.0,2023-11-12,5,Facade & finishing,139.0,137.0,-2.0,3.0,0.0,-1.0,0.0
+R00245,BIP-041,Astana,Other,Business,13.0,104.0,2024-03-30,6,Acceptance,30.0,33.0,3.0,0.0,2.0,-1.0,0.0
+R00246,BIP-042,Astana,Other,Business,18.0,108.0,2023-02-02,1,Foundation,96.0,121.0,25.0,,2.0,406.0,1.0
+R00247,BIP-042,Astana,Other,Business,18.0,108.0,2023-05-09,2,Frame,216.0,295.0,79.0,60.0,0.0,406.0,1.0
+R00248,BIP-042,Astana,Other,Business,18.0,108.0,2023-12-11,3,Walls & masonry,164.0,274.0,110.0,57.0,2.0,406.0,1.0
+R00249,BIP-042,Astana,Other,Business,18.0,108.0,2024-05-23,4,Networks & utilities,88.0,230.0,142.0,3.0,73.0,406.0,1.0
+R00250,BIP-042,Astana,Other,Business,18.0,108.0,2024-08-19,5,Facade & finishing,154.0,191.0,37.0,0.0,2.0,406.0,1.0
+R00251,BIP-042,Astana,Other,Business,18.0,108.0,2025-01-20,6,Acceptance,30.0,43.0,13.0,,5.0,406.0,1.0
+R00252,BIP-043,Astana,Other,Business,12.0,84.0,2022-09-19,1,Foundation,84.0,166.0,82.0,0.0,2.0,963.0,1.0
+R00253,BIP-043,Astana,Other,Business,12.0,84.0,2022-12-12,2,Frame,144.0,389.0,245.0,132.0,2.0,963.0,1.0
+R00254,BIP-043,Astana,Other,Business,12.0,84.0,2023-05-05,3,Walls & masonry,116.0,311.0,195.0,143.0,1.0,963.0,1.0
+R00255,BIP-043,Astana,Other,Business,12.0,84.0,2023-08-29,4,Networks & utilities,82.0,216.0,134.0,2.0,92.0,963.0,1.0
+R00256,BIP-043,Astana,Other,Business,12.0,84.0,2023-11-19,5,Facade & finishing,136.0,417.0,281.0,3.0,1.0,963.0,1.0
+R00257,BIP-043,Astana,Other,Business,12.0,84.0,2024-04-03,6,Acceptance,30.0,56.0,26.0,3.0,14.0,963.0,1.0
+R00258,BIP-044,Almaty,Other,Economy,14.0,112.0,2023-09-25,1,Foundation,88.0,81.0,-7.0,2.0,1.0,0.0,0.0
+R00259,BIP-044,Almaty,Other,Economy,14.0,112.0,2023-12-22,2,Frame,168.0,169.0,1.0,1.0,0.0,0.0,0.0
+R00260,BIP-044,Almaty,Other,Economy,14.0,112.0,2024-06-07,3,Walls & masonry,132.0,146.0,14.0,9.0,2.0,0.0,0.0
+R00261,BIP-044,Almaty,Other,Economy,14.0,112.0,2024-10-17,4,Networks & utilities,84.0,81.0,-3.0,3.0,0.0,0.0,0.0
+R00262,BIP-044,Almaty,Other,Economy,14.0,112.0,2025-01-09,5,Facade & finishing,142.0,139.0,-3.0,1.0,0.0,0.0,0.0
+R00263,BIP-044,Almaty,Other,Economy,14.0,112.0,2025-05-31,6,Acceptance,30.0,28.0,-2.0,3.0,0.0,0.0,0.0
+R00264,BIP-045,Almaty,Other,Comfort,14.0,112.0,2022-12-01,1,Foundation,88.0,95.0,7.0,0.0,1.0,61.0,0.0
+R00265,BIP-045,Almaty,Other,Comfort,14.0,112.0,2023-02-27,2,Frame,168.0,178.0,10.0,7.0,1.0,61.0,0.0
+R00266,BIP-045,Almaty,Other,Comfort,14.0,112.0,2023-08-14,3,Walls & masonry,132.0,141.0,9.0,5.0,1.0,61.0,0.0
+R00267,BIP-045,Almaty,Other,Comfort,14.0,112.0,2023-12-24,4,Networks & utilities,84.0,108.0,24.0,3.0,8.0,61.0,0.0
+R00268,BIP-045,Almaty,Other,Comfort,14.0,112.0,2024-03-17,5,Facade & finishing,142.0,146.0,4.0,3.0,0.0,61.0,0.0
+R00269,BIP-045,Almaty,Other,Comfort,14.0,112.0,2024-08-06,6,Acceptance,30.0,37.0,7.0,0.0,3.0,61.0,0.0
+R00270,BIP-046,Aktobe,West,Economy,21.0,210.0,2022-10-16,1,Foundation,102.0,154.0,52.0,0.0,1.0,356.0,1.0
+R00271,BIP-046,Aktobe,West,Economy,21.0,210.0,2023-01-26,2,Frame,252.0,280.0,28.0,12.0,2.0,356.0,1.0
+R00272,BIP-046,Aktobe,West,Economy,21.0,210.0,2023-10-05,3,Walls & masonry,188.0,254.0,66.0,42.0,1.0,356.0,1.0
+R00273,BIP-046,Aktobe,West,Economy,21.0,210.0,2024-04-10,4,Networks & utilities,91.0,175.0,84.0,3.0,43.0,356.0,1.0
+R00274,BIP-046,Aktobe,West,Economy,21.0,210.0,2024-07-10,5,Facade & finishing,163.0,264.0,101.0,,2.0,356.0,1.0
+R00275,BIP-046,Aktobe,West,Economy,21.0,210.0,2024-12-20,6,Acceptance,30.0,55.0,25.0,0.0,8.0,356.0,1.0
+R00276,BIP-047,Karaganda,Other,Comfort,14.0,126.0,2023-10-01,1,Foundation,88.0,78.0,-10.0,,1.0,5.0,0.0
+R00277,BIP-047,Karaganda,Other,Comfort,14.0,126.0,2023-12-28,2,Frame,168.0,176.0,8.0,5.0,0.0,5.0,0.0
+R00278,BIP-047,Karaganda,Other,Comfort,14.0,126.0,2024-06-13,3,Walls & masonry,132.0,138.0,6.0,4.0,1.0,5.0,0.0
+R00279,BIP-047,Karaganda,Other,Comfort,14.0,126.0,2024-10-23,4,Networks & utilities,84.0,86.0,2.0,2.0,1.0,5.0,0.0
+R00280,BIP-047,Karaganda,Other,Comfort,14.0,126.0,2025-01-15,5,Facade & finishing,142.0,142.0,0.0,1.0,1.0,5.0,0.0
+R00281,BIP-047,Karaganda,Other,Comfort,14.0,126.0,2025-06-06,6,Acceptance,30.0,29.0,-1.0,2.0,1.0,5.0,0.0
+R00282,BIP-048,Aktobe,West,Economy,12.0,108.0,2023-03-20,1,Foundation,84.0,76.0,-8.0,1.0,1.0,-3.0,0.0
+R00283,BIP-048,Aktobe,West,Economy,12.0,108.0,2023-06-12,2,Frame,144.0,139.0,-5.0,3.0,0.0,-3.0,0.0
+R00284,BIP-048,Aktobe,West,Economy,12.0,108.0,2023-11-03,3,Walls & masonry,116.0,123.0,7.0,4.0,2.0,-3.0,0.0
+R00285,BIP-048,Aktobe,West,Economy,12.0,108.0,2024-02-27,4,Networks & utilities,82.0,88.0,6.0,0.0,4.0,-3.0,0.0
+R00286,BIP-048,Aktobe,West,Economy,12.0,108.0,2024-05-19,5,Facade & finishing,136.0,136.0,0.0,3.0,1.0,-3.0,0.0
+R00287,BIP-048,Aktobe,West,Economy,12.0,108.0,2024-10-02,6,Acceptance,30.0,27.0,-3.0,0.0,0.0,-3.0,0.0
+R00288,BIP-049,Astana,Other,Economy,20.0,160.0,2023-08-04,1,Foundation,100.0,103.0,3.0,0.0,2.0,46.0,0.0
+R00289,BIP-049,Astana,Other,Economy,20.0,160.0,2023-11-12,2,Frame,240.0,242.0,2.0,1.0,2.0,46.0,0.0
+R00290,BIP-049,Astana,Other,Economy,20.0,160.0,2024-07-09,3,Walls & masonry,180.0,197.0,17.0,8.0,2.0,46.0,0.0
+R00291,BIP-049,Astana,Other,Economy,20.0,160.0,2025-01-05,4,Networks & utilities,90.0,107.0,17.0,0.0,,46.0,0.0
+R00292,BIP-049,Astana,Other,Economy,20.0,160.0,2025-04-05,5,Facade & finishing,160.0,166.0,6.0,3.0,1.0,46.0,0.0
+R00293,BIP-049,Astana,Other,Economy,20.0,160.0,2025-09-12,6,Acceptance,30.0,31.0,1.0,3.0,1.0,46.0,0.0
+R00294,BIP-050,Almaty,Other,Comfort,9.0,72.0,2022-07-10,1,Foundation,78.0,73.0,-5.0,3.0,1.0,9.0,0.0
+R00295,BIP-050,Almaty,Other,Comfort,9.0,72.0,2022-09-26,2,Frame,108.0,115.0,7.0,4.0,2.0,9.0,0.0
+R00296,BIP-050,Almaty,Other,Comfort,9.0,72.0,2023-01-12,3,Walls & masonry,92.0,99.0,7.0,3.0,0.0,9.0,0.0
+R00297,BIP-050,Almaty,Other,Comfort,9.0,72.0,2023-04-14,4,Networks & utilities,79.0,90.0,11.0,2.0,5.0,9.0,0.0
+R00298,BIP-050,Almaty,Other,Comfort,9.0,72.0,2023-07-02,5,Facade & finishing,127.0,119.0,-8.0,,1.0,9.0,0.0
+R00299,BIP-050,Almaty,Other,Comfort,9.0,72.0,2023-11-06,6,Acceptance,30.0,27.0,-3.0,3.0,0.0,9.0,0.0
+R00300,BIP-051,Astana,Other,Comfort,9.0,90.0,2023-03-15,1,Foundation,78.0,80.0,2.0,1.0,0.0,25.0,0.0
+R00301,BIP-051,Astana,Other,Comfort,9.0,90.0,2023-06-01,2,Frame,108.0,112.0,4.0,3.0,0.0,25.0,0.0
+R00302,BIP-051,Astana,Other,Comfort,9.0,90.0,2023-09-17,3,Walls & masonry,92.0,99.0,7.0,3.0,1.0,25.0,0.0
+R00303,BIP-051,Astana,Other,Comfort,9.0,90.0,2023-12-18,4,Networks & utilities,79.0,81.0,2.0,3.0,1.0,25.0,0.0
+R00304,BIP-051,Astana,Other,Comfort,9.0,90.0,2024-03-06,5,Facade & finishing,127.0,133.0,6.0,3.0,1.0,25.0,0.0
+R00305,BIP-051,Astana,Other,Comfort,9.0,90.0,2024-07-11,6,Acceptance,30.0,34.0,4.0,3.0,2.0,25.0,0.0
+R00306,BIP-052,Almaty,Other,Comfort,21.0,168.0,2024-01-29,1,Foundation,102.0,108.0,6.0,3.0,2.0,15.0,0.0
+R00307,BIP-052,Almaty,Other,Comfort,21.0,168.0,2024-05-10,2,Frame,252.0,259.0,7.0,4.0,0.0,15.0,0.0
+R00308,BIP-052,Almaty,Other,Comfort,21.0,168.0,2025-01-17,3,Walls & masonry,188.0,187.0,-1.0,1.0,2.0,15.0,0.0
+R00309,BIP-052,Almaty,Other,Comfort,21.0,168.0,2025-07-24,4,Networks & utilities,91.0,87.0,-4.0,1.0,2.0,15.0,0.0
+R00310,BIP-052,Almaty,Other,Comfort,21.0,168.0,2025-10-23,5,Facade & finishing,163.0,165.0,2.0,3.0,2.0,15.0,0.0
+R00311,BIP-052,Almaty,Other,Comfort,21.0,168.0,2026-04-04,6,Acceptance,30.0,35.0,5.0,1.0,3.0,15.0,0.0
+R00312,BIP-053,Almaty,Other,Economy,14.0,112.0,2023-06-13,1,Foundation,88.0,99.0,11.0,2.0,0.0,-9.0,0.0
+R00313,BIP-053,Almaty,Other,Economy,14.0,112.0,2023-09-09,2,Frame,168.0,167.0,-1.0,0.0,2.0,-9.0,0.0
+R00314,BIP-053,Almaty,Other,Economy,14.0,112.0,2024-02-24,3,Walls & masonry,132.0,127.0,-5.0,3.0,2.0,-9.0,0.0
+R00315,BIP-053,Almaty,Other,Economy,14.0,112.0,2024-07-05,4,Networks & utilities,84.0,80.0,-4.0,,0.0,-9.0,0.0
+R00316,BIP-053,Almaty,Other,Economy,14.0,112.0,2024-09-27,5,Facade & finishing,142.0,132.0,-10.0,3.0,1.0,-9.0,0.0
+R00317,BIP-053,Almaty,Other,Economy,14.0,112.0,2025-02-16,6,Acceptance,30.0,30.0,0.0,0.0,1.0,-9.0,0.0
+R00318,BIP-054,Shymkent,Other,Economy,21.0,189.0,2022-07-21,1,Foundation,102.0,99.0,-3.0,0.0,2.0,105.0,0.0
+R00319,BIP-054,Shymkent,Other,Economy,21.0,189.0,2022-10-31,2,Frame,252.0,278.0,26.0,16.0,2.0,105.0,0.0
+R00320,BIP-054,Shymkent,Other,Economy,21.0,189.0,2023-07-10,3,Walls & masonry,188.0,237.0,49.0,26.0,1.0,105.0,0.0
+R00321,BIP-054,Shymkent,Other,Economy,21.0,189.0,2024-01-14,4,Networks & utilities,91.0,103.0,12.0,1.0,6.0,105.0,0.0
+R00322,BIP-054,Shymkent,Other,Economy,21.0,189.0,2024-04-14,5,Facade & finishing,163.0,182.0,19.0,0.0,1.0,105.0,0.0
+R00323,BIP-054,Shymkent,Other,Economy,21.0,189.0,2024-09-24,6,Acceptance,30.0,32.0,2.0,2.0,1.0,105.0,0.0
+R00324,BIP-055,Astana,Other,Business,15.0,150.0,2023-06-28,1,Foundation,90.0,80.0,-10.0,2.0,1.0,-9.0,0.0
+R00325,BIP-055,Astana,Other,Business,15.0,150.0,2023-09-26,2,Frame,180.0,185.0,5.0,2.0,0.0,-9.0,0.0
+R00326,BIP-055,Astana,Other,Business,15.0,150.0,2024-03-24,3,Walls & masonry,140.0,137.0,-3.0,0.0,0.0,-9.0,0.0
+R00327,BIP-055,Astana,Other,Business,15.0,150.0,2024-08-11,4,Networks & utilities,85.0,82.0,-3.0,0.0,2.0,-9.0,0.0
+R00328,BIP-055,Astana,Other,Business,15.0,150.0,2024-11-04,5,Facade & finishing,145.0,141.0,-4.0,1.0,1.0,-9.0,0.0
+R00329,BIP-055,Astana,Other,Business,15.0,150.0,2025-03-29,6,Acceptance,30.0,36.0,6.0,3.0,2.0,-9.0,0.0
+R00330,BIP-056,Astana,Other,Economy,15.0,120.0,2023-08-21,1,Foundation,90.0,106.0,16.0,3.0,2.0,61.0,0.0
+R00331,BIP-056,Astana,Other,Economy,15.0,120.0,2023-11-19,2,Frame,180.0,180.0,0.0,3.0,0.0,61.0,0.0
+R00332,BIP-056,Astana,Other,Economy,15.0,120.0,2024-05-17,3,Walls & masonry,140.0,145.0,5.0,3.0,0.0,61.0,0.0
+R00333,BIP-056,Astana,Other,Economy,15.0,120.0,2024-10-04,4,Networks & utilities,85.0,101.0,16.0,3.0,11.0,61.0,0.0
+R00334,BIP-056,Astana,Other,Economy,15.0,120.0,2024-12-28,5,Facade & finishing,145.0,163.0,18.0,1.0,2.0,61.0,0.0
+R00335,BIP-056,Astana,Other,Economy,15.0,120.0,2025-05-22,6,Acceptance,30.0,36.0,6.0,0.0,2.0,61.0,0.0
+R00336,BIP-057,Shymkent,Other,Comfort,12.0,72.0,2022-10-05,1,Foundation,84.0,93.0,9.0,3.0,2.0,-9.0,0.0
+R00337,BIP-057,Shymkent,Other,Comfort,12.0,72.0,2022-12-28,2,Frame,144.0,144.0,0.0,1.0,1.0,-9.0,0.0
+R00338,BIP-057,Shymkent,Other,Comfort,12.0,72.0,2023-05-21,3,Walls & masonry,116.0,112.0,-4.0,1.0,1.0,-9.0,0.0
+R00339,BIP-057,Shymkent,Other,Comfort,12.0,72.0,2023-09-14,4,Networks & utilities,82.0,80.0,-2.0,3.0,2.0,-9.0,0.0
+R00340,BIP-057,Shymkent,Other,Comfort,12.0,72.0,2023-12-05,5,Facade & finishing,136.0,134.0,-2.0,1.0,0.0,-9.0,0.0
+R00341,BIP-057,Shymkent,Other,Comfort,12.0,72.0,2024-04-19,6,Acceptance,30.0,20.0,-10.0,3.0,2.0,-9.0,0.0
+R00342,BIP-058,Shymkent,Other,Comfort,16.0,96.0,2024-01-12,1,Foundation,92.0,91.0,-1.0,1.0,2.0,26.0,0.0
+R00343,BIP-058,Shymkent,Other,Comfort,16.0,96.0,2024-04-13,2,Frame,192.0,196.0,4.0,2.0,1.0,26.0,0.0
+R00344,BIP-058,Shymkent,Other,Comfort,16.0,96.0,2024-10-22,3,Walls & masonry,148.0,152.0,4.0,3.0,2.0,26.0,0.0
+R00345,BIP-058,Shymkent,Other,Comfort,16.0,96.0,2025-03-19,4,Networks & utilities,86.0,94.0,8.0,0.0,3.0,26.0,0.0
+R00346,BIP-058,Shymkent,Other,Comfort,16.0,96.0,2025-06-13,5,Facade & finishing,148.0,158.0,10.0,3.0,2.0,26.0,0.0
+R00347,BIP-058,Shymkent,Other,Comfort,16.0,96.0,2025-11-08,6,Acceptance,30.0,31.0,1.0,0.0,0.0,26.0,0.0
+R00348,BIP-059,Karaganda,Other,Economy,21.0,168.0,2023-02-09,1,Foundation,102.0,107.0,5.0,3.0,0.0,22.0,0.0
+R00349,BIP-059,Karaganda,Other,Economy,21.0,168.0,2023-05-22,2,Frame,252.0,245.0,-7.0,0.0,1.0,22.0,0.0
+R00350,BIP-059,Karaganda,Other,Economy,21.0,168.0,2024-01-29,3,Walls & masonry,188.0,195.0,7.0,3.0,1.0,22.0,0.0
+R00351,BIP-059,Karaganda,Other,Economy,21.0,168.0,2024-08-04,4,Networks & utilities,91.0,94.0,3.0,2.0,1.0,22.0,0.0
+R00352,BIP-059,Karaganda,Other,Economy,21.0,168.0,2024-11-03,5,Facade & finishing,163.0,173.0,10.0,2.0,1.0,22.0,0.0
+R00353,BIP-059,Karaganda,Other,Economy,21.0,168.0,2025-04-15,6,Acceptance,30.0,34.0,4.0,3.0,2.0,22.0,0.0
+R00354,BIP-060,Almaty,Other,Economy,16.0,160.0,2022-07-28,1,Foundation,92.0,108.0,16.0,3.0,2.0,114.0,0.0
+R00355,BIP-060,Almaty,Other,Economy,16.0,160.0,2022-10-28,2,Frame,192.0,219.0,27.0,15.0,2.0,114.0,0.0
+R00356,BIP-060,Almaty,Other,Economy,16.0,160.0,2023-05-08,3,Walls & masonry,148.0,167.0,19.0,13.0,1.0,114.0,0.0
+R00357,BIP-060,Almaty,Other,Economy,16.0,160.0,2023-10-03,4,Networks & utilities,86.0,130.0,44.0,2.0,16.0,114.0,0.0
+R00358,BIP-060,Almaty,Other,Economy,16.0,160.0,2023-12-28,5,Facade & finishing,148.0,151.0,3.0,3.0,1.0,114.0,0.0
+R00359,BIP-060,Almaty,Other,Economy,16.0,160.0,2024-05-24,6,Acceptance,30.0,35.0,5.0,1.0,3.0,114.0,0.0
+R00360,BIP-061,Almaty,Other,Comfort,20.0,120.0,2023-11-20,1,Foundation,100.0,122.0,22.0,,1.0,,
+R00361,BIP-061,Almaty,Other,Comfort,20.0,120.0,2024-02-28,2,Frame,240.0,274.0,34.0,26.0,0.0,,
+R00362,BIP-061,Almaty,Other,Comfort,20.0,120.0,2024-10-25,3,Walls & masonry,180.0,224.0,44.0,24.0,2.0,,
+R00363,BIP-061,Almaty,Other,Comfort,20.0,120.0,2025-04-23,4,Networks & utilities,90.0,173.0,83.0,1.0,54.0,,
+R00364,BIP-061,Almaty,Other,Comfort,20.0,120.0,2025-07-22,5,Facade & finishing,160.0,244.0,84.0,2.0,2.0,,
+R00365,BIP-061,Almaty,Other,Comfort,20.0,120.0,2025-12-29,6,Acceptance,30.0,,,2.0,2.0,,
+R00366,BIP-062,Shymkent,Other,Comfort,24.0,144.0,2022-12-22,1,Foundation,108.0,107.0,-1.0,3.0,2.0,7.0,0.0
+R00367,BIP-062,Shymkent,Other,Comfort,24.0,144.0,2023-04-09,2,Frame,288.0,291.0,3.0,2.0,1.0,7.0,0.0
+R00368,BIP-062,Shymkent,Other,Comfort,24.0,144.0,2024-01-22,3,Walls & masonry,212.0,219.0,7.0,3.0,2.0,7.0,0.0
+R00369,BIP-062,Shymkent,Other,Comfort,24.0,144.0,2024-08-21,4,Networks & utilities,94.0,93.0,-1.0,2.0,0.0,7.0,0.0
+R00370,BIP-062,Shymkent,Other,Comfort,24.0,144.0,2024-11-23,5,Facade & finishing,172.0,174.0,2.0,1.0,2.0,7.0,0.0
+R00371,BIP-062,Shymkent,Other,Comfort,24.0,144.0,2025-05-14,6,Acceptance,30.0,27.0,-3.0,2.0,2.0,7.0,0.0
+R00372,BIP-063,Almaty,Other,Business,11.0,88.0,2022-11-22,1,Foundation,82.0,84.0,2.0,,1.0,48.0,0.0
+R00373,BIP-063,Almaty,Other,Business,11.0,88.0,2023-02-12,2,Frame,132.0,136.0,4.0,,1.0,48.0,0.0
+R00374,BIP-063,Almaty,Other,Business,11.0,88.0,2023-06-24,3,Walls & masonry,108.0,122.0,14.0,9.0,2.0,48.0,0.0
+R00375,BIP-063,Almaty,Other,Business,11.0,88.0,2023-10-10,4,Networks & utilities,81.0,89.0,8.0,0.0,3.0,48.0,0.0
+R00376,BIP-063,Almaty,Other,Business,11.0,88.0,2023-12-30,5,Facade & finishing,133.0,146.0,13.0,0.0,2.0,48.0,0.0
+R00377,BIP-063,Almaty,Other,Business,11.0,88.0,2024-05-11,6,Acceptance,30.0,37.0,7.0,3.0,4.0,48.0,0.0
+R00378,BIP-064,Almaty,Other,Economy,18.0,180.0,2023-02-01,1,Foundation,96.0,90.0,-6.0,2.0,2.0,1.0,0.0
+R00379,BIP-064,Almaty,Other,Economy,18.0,180.0,2023-05-08,2,Frame,216.0,213.0,-3.0,0.0,0.0,1.0,0.0
+R00380,BIP-064,Almaty,Other,Economy,18.0,180.0,2023-12-10,3,Walls & masonry,164.0,163.0,-1.0,1.0,2.0,1.0,0.0
+R00381,BIP-064,Almaty,Other,Economy,18.0,180.0,2024-05-22,4,Networks & utilities,88.0,83.0,-5.0,1.0,1.0,1.0,0.0
+R00382,BIP-064,Almaty,Other,Economy,18.0,180.0,2024-08-18,5,Facade & finishing,154.0,160.0,6.0,2.0,0.0,1.0,0.0
+R00383,BIP-064,Almaty,Other,Economy,18.0,180.0,2025-01-19,6,Acceptance,30.0,40.0,10.0,0.0,3.0,1.0,0.0
+R00384,BIP-065,Astana,Other,Comfort,17.0,136.0,2023-07-29,1,Foundation,94.0,147.0,53.0,3.0,0.0,644.0,1.0
+R00385,BIP-065,Astana,Other,Comfort,17.0,136.0,2023-10-31,2,Frame,204.0,383.0,179.0,115.0,0.0,644.0,1.0
+R00386,BIP-065,Astana,Other,Comfort,17.0,136.0,2024-05-22,3,Walls & masonry,156.0,340.0,184.0,132.0,0.0,644.0,1.0
+R00387,BIP-065,Astana,Other,Comfort,17.0,136.0,2024-10-25,4,Networks & utilities,87.0,181.0,94.0,3.0,56.0,644.0,1.0
+R00388,BIP-065,Astana,Other,Comfort,17.0,136.0,2025-01-20,5,Facade & finishing,151.0,232.0,81.0,2.0,2.0,644.0,1.0
+R00389,BIP-065,Astana,Other,Comfort,17.0,136.0,2025-06-20,6,Acceptance,30.0,83.0,53.0,1.0,29.0,644.0,1.0
+R00390,BIP-066,Almaty,Other,Business,20.0,180.0,2022-10-20,1,Foundation,100.0,113.0,13.0,0.0,2.0,94.0,0.0
+R00391,BIP-066,Almaty,Other,Business,20.0,180.0,2023-01-28,2,Frame,240.0,262.0,22.0,15.0,2.0,94.0,0.0
+R00392,BIP-066,Almaty,Other,Business,20.0,180.0,2023-09-25,3,Walls & masonry,180.0,208.0,28.0,14.0,1.0,94.0,0.0
+R00393,BIP-066,Almaty,Other,Business,20.0,180.0,2024-03-23,4,Networks & utilities,90.0,114.0,24.0,1.0,16.0,94.0,0.0
+R00394,BIP-066,Almaty,Other,Business,20.0,180.0,2024-06-21,5,Facade & finishing,160.0,175.0,15.0,,2.0,94.0,0.0
+R00395,BIP-066,Almaty,Other,Business,20.0,180.0,2024-11-28,6,Acceptance,30.0,22.0,-8.0,1.0,2.0,94.0,0.0
+R00396,BIP-067,Aktobe,West,Comfort,17.0,136.0,2023-02-16,1,Foundation,94.0,103.0,9.0,0.0,2.0,77.0,0.0
+R00397,BIP-067,Aktobe,West,Comfort,17.0,136.0,2023-05-21,2,Frame,204.0,234.0,30.0,17.0,1.0,77.0,0.0
+R00398,BIP-067,Aktobe,West,Comfort,17.0,136.0,2023-12-11,3,Walls & masonry,156.0,184.0,28.0,17.0,2.0,77.0,0.0
+R00399,BIP-067,Aktobe,West,Comfort,17.0,136.0,2024-05-15,4,Networks & utilities,87.0,93.0,6.0,1.0,4.0,77.0,0.0
+R00400,BIP-067,Aktobe,West,Comfort,17.0,136.0,2024-08-10,5,Facade & finishing,151.0,158.0,7.0,3.0,2.0,77.0,0.0
+R00401,BIP-067,Aktobe,West,Comfort,17.0,136.0,2025-01-08,6,Acceptance,30.0,27.0,-3.0,1.0,0.0,77.0,0.0
+R00402,BIP-068,Almaty,Other,Business,10.0,100.0,2023-08-24,1,Foundation,80.0,83.0,3.0,3.0,2.0,83.0,0.0
+R00403,BIP-068,Almaty,Other,Business,10.0,100.0,2023-11-12,2,Frame,120.0,133.0,13.0,8.0,0.0,83.0,0.0
+R00404,BIP-068,Almaty,Other,Business,10.0,100.0,2024-03-11,3,Walls & masonry,100.0,119.0,19.0,14.0,0.0,83.0,0.0
+R00405,BIP-068,Almaty,Other,Business,10.0,100.0,2024-06-19,4,Networks & utilities,80.0,118.0,38.0,1.0,14.0,83.0,0.0
+R00406,BIP-068,Almaty,Other,Business,10.0,100.0,2024-09-07,5,Facade & finishing,130.0,135.0,5.0,0.0,1.0,83.0,0.0
+R00407,BIP-068,Almaty,Other,Business,10.0,100.0,2025-01-15,6,Acceptance,30.0,35.0,5.0,0.0,3.0,83.0,0.0
+R00408,BIP-069,Astana,Other,Business,13.0,91.0,2023-01-20,1,Foundation,86.0,88.0,2.0,2.0,2.0,37.0,0.0
+R00409,BIP-069,Astana,Other,Business,13.0,91.0,2023-04-16,2,Frame,156.0,157.0,1.0,1.0,1.0,37.0,0.0
+R00410,BIP-069,Astana,Other,Business,13.0,91.0,2023-09-19,3,Walls & masonry,124.0,135.0,11.0,7.0,0.0,37.0,0.0
+R00411,BIP-069,Astana,Other,Business,13.0,91.0,2024-01-21,4,Networks & utilities,83.0,93.0,10.0,0.0,4.0,37.0,0.0
+R00412,BIP-069,Astana,Other,Business,13.0,91.0,2024-04-13,5,Facade & finishing,139.0,146.0,7.0,0.0,0.0,37.0,0.0
+R00413,BIP-069,Astana,Other,Business,13.0,91.0,2024-08-30,6,Acceptance,30.0,36.0,6.0,,2.0,37.0,0.0
+R00414,BIP-070,Karaganda,Other,Business,11.0,77.0,2023-06-26,1,Foundation,82.0,84.0,2.0,0.0,0.0,98.0,0.0
+R00415,BIP-070,Karaganda,Other,Business,11.0,77.0,2023-09-16,2,Frame,132.0,145.0,13.0,8.0,0.0,98.0,0.0
+R00416,BIP-070,Karaganda,Other,Business,11.0,77.0,2024-01-26,3,Walls & masonry,108.0,148.0,40.0,30.0,0.0,98.0,0.0
+R00417,BIP-070,Karaganda,Other,Business,11.0,77.0,2024-05-13,4,Networks & utilities,81.0,107.0,26.0,2.0,9.0,98.0,0.0
+R00418,BIP-070,Karaganda,Other,Business,11.0,77.0,2024-08-02,5,Facade & finishing,133.0,146.0,13.0,0.0,1.0,98.0,0.0
+R00419,BIP-070,Karaganda,Other,Business,11.0,77.0,2024-12-13,6,Acceptance,30.0,34.0,4.0,1.0,1.0,98.0,0.0
+R00420,BIP-071,Karaganda,Other,Comfort,16.0,96.0,2023-08-10,1,Foundation,92.0,102.0,10.0,2.0,1.0,33.0,0.0
+R00421,BIP-071,Karaganda,Other,Comfort,16.0,96.0,2023-11-10,2,Frame,192.0,205.0,13.0,8.0,0.0,33.0,0.0
+R00422,BIP-071,Karaganda,Other,Comfort,16.0,96.0,2024-05-20,3,Walls & masonry,148.0,146.0,-2.0,1.0,1.0,33.0,0.0
+R00423,BIP-071,Karaganda,Other,Comfort,16.0,96.0,2024-10-15,4,Networks & utilities,86.0,89.0,3.0,1.0,1.0,33.0,0.0
+R00424,BIP-071,Karaganda,Other,Comfort,16.0,96.0,2025-01-09,5,Facade & finishing,148.0,152.0,4.0,0.0,0.0,33.0,0.0
+R00425,BIP-071,Karaganda,Other,Comfort,16.0,96.0,2025-06-06,6,Acceptance,30.0,35.0,5.0,2.0,3.0,33.0,0.0
+R00426,BIP-072,Shymkent,Other,Comfort,19.0,114.0,2023-11-10,1,Foundation,98.0,100.0,2.0,1.0,,18.0,0.0
+R00427,BIP-072,Shymkent,Other,Comfort,19.0,114.0,2024-02-16,2,Frame,228.0,226.0,-2.0,2.0,,18.0,0.0
+R00428,BIP-072,Shymkent,Other,Comfort,19.0,114.0,2024-10-01,3,Walls & masonry,172.0,174.0,2.0,2.0,2.0,18.0,0.0
+R00429,BIP-072,Shymkent,Other,Comfort,19.0,114.0,2025-03-22,4,Networks & utilities,89.0,96.0,7.0,3.0,5.0,18.0,0.0
+R00430,BIP-072,Shymkent,Other,Comfort,19.0,114.0,2025-06-19,5,Facade & finishing,157.0,166.0,9.0,3.0,1.0,18.0,0.0
+R00431,BIP-072,Shymkent,Other,Comfort,19.0,114.0,2025-11-23,6,Acceptance,30.0,30.0,0.0,1.0,2.0,18.0,0.0
+R00432,BIP-073,Almaty,Other,Comfort,16.0,128.0,2023-04-02,1,Foundation,92.0,89.0,-3.0,0.0,2.0,42.0,0.0
+R00433,BIP-073,Almaty,Other,Comfort,16.0,128.0,2023-07-03,2,Frame,192.0,199.0,7.0,5.0,0.0,42.0,0.0
+R00434,BIP-073,Almaty,Other,Comfort,16.0,128.0,2024-01-11,3,Walls & masonry,148.0,165.0,17.0,9.0,0.0,42.0,0.0
+R00435,BIP-073,Almaty,Other,Comfort,16.0,128.0,2024-06-07,4,Networks & utilities,86.0,93.0,7.0,3.0,3.0,42.0,0.0
+R00436,BIP-073,Almaty,Other,Comfort,16.0,128.0,2024-09-01,5,Facade & finishing,148.0,155.0,7.0,1.0,1.0,42.0,0.0
+R00437,BIP-073,Almaty,Other,Comfort,16.0,128.0,2025-01-27,6,Acceptance,30.0,37.0,7.0,2.0,4.0,42.0,0.0
+R00438,BIP-074,Shymkent,Other,Comfort,13.0,78.0,2023-10-21,1,Foundation,86.0,94.0,8.0,1.0,1.0,132.0,0.0
+R00439,BIP-074,Shymkent,Other,Comfort,13.0,78.0,2024-01-15,2,Frame,156.0,173.0,17.0,8.0,1.0,132.0,0.0
+R00440,BIP-074,Shymkent,Other,Comfort,13.0,78.0,2024-06-19,3,Walls & masonry,124.0,153.0,29.0,15.0,0.0,132.0,0.0
+R00441,BIP-074,Shymkent,Other,Comfort,13.0,78.0,2024-10-21,4,Networks & utilities,83.0,144.0,61.0,2.0,26.0,132.0,0.0
+R00442,BIP-074,Shymkent,Other,Comfort,13.0,78.0,2025-01-12,5,Facade & finishing,139.0,153.0,14.0,1.0,0.0,132.0,0.0
+R00443,BIP-074,Shymkent,Other,Comfort,13.0,78.0,2025-05-31,6,Acceptance,30.0,33.0,3.0,3.0,1.0,132.0,0.0
+R00444,BIP-075,Almaty,Other,Economy,14.0,112.0,2023-12-27,1,Foundation,88.0,93.0,5.0,1.0,1.0,32.0,0.0
+R00445,BIP-075,Almaty,Other,Economy,14.0,112.0,2024-03-24,2,Frame,168.0,172.0,4.0,2.0,1.0,32.0,0.0
+R00446,BIP-075,Almaty,Other,Economy,14.0,112.0,2024-09-08,3,Walls & masonry,132.0,143.0,11.0,5.0,2.0,32.0,0.0
+R00447,BIP-075,Almaty,Other,Economy,14.0,112.0,2025-01-18,4,Networks & utilities,84.0,82.0,-2.0,2.0,2.0,32.0,0.0
+R00448,BIP-075,Almaty,Other,Economy,14.0,112.0,2025-04-12,5,Facade & finishing,142.0,158.0,16.0,2.0,0.0,32.0,0.0
+R00449,BIP-075,Almaty,Other,Economy,14.0,112.0,2025-09-01,6,Acceptance,30.0,28.0,-2.0,3.0,0.0,32.0,0.0
+R00450,BIP-076,Aktobe,West,Comfort,17.0,102.0,2023-12-27,1,Foundation,94.0,114.0,20.0,3.0,2.0,213.0,1.0
+R00451,BIP-076,Aktobe,West,Comfort,17.0,102.0,2024-03-30,2,Frame,204.0,237.0,33.0,26.0,2.0,213.0,1.0
+R00452,BIP-076,Aktobe,West,Comfort,17.0,102.0,2024-10-20,3,Walls & masonry,156.0,215.0,59.0,34.0,1.0,213.0,1.0
+R00453,BIP-076,Aktobe,West,Comfort,17.0,102.0,2025-03-25,4,Networks & utilities,87.0,121.0,34.0,0.0,22.0,213.0,1.0
+R00454,BIP-076,Aktobe,West,Comfort,17.0,102.0,2025-06-20,5,Facade & finishing,151.0,201.0,50.0,0.0,0.0,213.0,1.0
+R00455,BIP-076,Aktobe,West,Comfort,17.0,102.0,2025-11-18,6,Acceptance,30.0,47.0,17.0,3.0,10.0,213.0,1.0
+R00456,BIP-077,Almaty,Other,Comfort,18.0,162.0,2023-08-07,1,Foundation,96.0,109.0,13.0,2.0,0.0,31.0,0.0
+R00457,BIP-077,Almaty,Other,Comfort,18.0,162.0,2023-11-11,2,Frame,216.0,222.0,6.0,2.0,0.0,31.0,0.0
+R00458,BIP-077,Almaty,Other,Comfort,18.0,162.0,2024-06-14,3,Walls & masonry,164.0,168.0,4.0,3.0,1.0,31.0,0.0
+R00459,BIP-077,Almaty,Other,Comfort,18.0,162.0,2024-11-25,4,Networks & utilities,88.0,87.0,-1.0,2.0,2.0,31.0,0.0
+R00460,BIP-077,Almaty,Other,Comfort,18.0,162.0,2025-02-21,5,Facade & finishing,154.0,159.0,5.0,2.0,0.0,31.0,0.0
+R00461,BIP-077,Almaty,Other,Comfort,18.0,162.0,2025-07-25,6,Acceptance,30.0,34.0,4.0,2.0,2.0,31.0,0.0
+R00462,BIP-078,Almaty,Other,Economy,15.0,90.0,2022-12-27,1,Foundation,90.0,98.0,8.0,3.0,0.0,18.0,0.0
+R00463,BIP-078,Almaty,Other,Economy,15.0,90.0,2023-03-27,2,Frame,180.0,176.0,-4.0,0.0,2.0,18.0,0.0
+R00464,BIP-078,Almaty,Other,Economy,15.0,90.0,2023-09-23,3,Walls & masonry,140.0,143.0,3.0,1.0,0.0,18.0,0.0
+R00465,BIP-078,Almaty,Other,Economy,15.0,90.0,2024-02-10,4,Networks & utilities,85.0,98.0,13.0,0.0,8.0,18.0,0.0
+R00466,BIP-078,Almaty,Other,Economy,15.0,90.0,2024-05-05,5,Facade & finishing,145.0,144.0,-1.0,,1.0,18.0,0.0
+R00467,BIP-078,Almaty,Other,Economy,15.0,90.0,2024-09-27,6,Acceptance,30.0,29.0,-1.0,2.0,1.0,18.0,0.0
+R00468,BIP-079,Almaty,Other,Economy,18.0,144.0,2023-12-25,1,Foundation,96.0,101.0,5.0,1.0,0.0,11.0,0.0
+R00469,BIP-079,Almaty,Other,Economy,18.0,144.0,2024-03-30,2,Frame,216.0,215.0,-1.0,1.0,2.0,11.0,0.0
+R00470,BIP-079,Almaty,Other,Economy,18.0,144.0,2024-11-01,3,Walls & masonry,164.0,166.0,2.0,1.0,2.0,11.0,0.0
+R00471,BIP-079,Almaty,Other,Economy,18.0,144.0,2025-04-14,4,Networks & utilities,88.0,90.0,2.0,0.0,1.0,11.0,0.0
+R00472,BIP-079,Almaty,Other,Economy,18.0,144.0,2025-07-11,5,Facade & finishing,154.0,160.0,6.0,3.0,2.0,11.0,0.0
+R00473,BIP-079,Almaty,Other,Economy,18.0,144.0,2025-12-12,6,Acceptance,30.0,27.0,-3.0,2.0,0.0,11.0,0.0
+R00474,BIP-080,Atyrau,West,Comfort,16.0,112.0,2023-09-04,1,Foundation,92.0,96.0,4.0,3.0,0.0,64.0,0.0
+R00475,BIP-080,Atyrau,West,Comfort,16.0,112.0,2023-12-05,2,Frame,192.0,199.0,7.0,5.0,1.0,64.0,0.0
+R00476,BIP-080,Atyrau,West,Comfort,16.0,112.0,2024-06-14,3,Walls & masonry,148.0,169.0,21.0,17.0,0.0,64.0,0.0
+R00477,BIP-080,Atyrau,West,Comfort,16.0,112.0,2024-11-09,4,Networks & utilities,86.0,108.0,22.0,3.0,10.0,64.0,0.0
+R00478,BIP-080,Atyrau,West,Comfort,16.0,112.0,2025-02-03,5,Facade & finishing,148.0,150.0,2.0,0.0,0.0,64.0,0.0
+R00479,BIP-080,Atyrau,West,Comfort,16.0,112.0,2025-07-01,6,Acceptance,30.0,38.0,8.0,3.0,5.0,64.0,0.0
+R00480,BIP-081,Almaty,Other,Economy,14.0,84.0,2022-11-25,1,Foundation,88.0,105.0,17.0,1.0,1.0,128.0,0.0
+R00481,BIP-081,Almaty,Other,Economy,14.0,84.0,2023-02-21,2,Frame,168.0,184.0,16.0,8.0,,128.0,0.0
+R00482,BIP-081,Almaty,Other,Economy,14.0,84.0,2023-08-08,3,Walls & masonry,132.0,173.0,41.0,25.0,1.0,128.0,0.0
+R00483,BIP-081,Almaty,Other,Economy,14.0,84.0,2023-12-18,4,Networks & utilities,84.0,112.0,28.0,2.0,14.0,128.0,0.0
+R00484,BIP-081,Almaty,Other,Economy,14.0,84.0,2024-03-11,5,Facade & finishing,142.0,161.0,19.0,0.0,2.0,128.0,0.0
+R00485,BIP-081,Almaty,Other,Economy,14.0,84.0,2024-07-31,6,Acceptance,30.0,37.0,7.0,,5.0,128.0,0.0
+R00486,BIP-082,Karaganda,Other,Comfort,20.0,160.0,2023-04-26,1,Foundation,100.0,102.0,2.0,0.0,2.0,55.0,0.0
+R00487,BIP-082,Karaganda,Other,Comfort,20.0,160.0,2023-08-04,2,Frame,240.0,246.0,6.0,4.0,1.0,55.0,0.0
+R00488,BIP-082,Karaganda,Other,Comfort,20.0,160.0,2024-03-31,3,Walls & masonry,180.0,199.0,19.0,8.0,2.0,55.0,0.0
+R00489,BIP-082,Karaganda,Other,Comfort,20.0,160.0,2024-09-27,4,Networks & utilities,90.0,102.0,12.0,0.0,7.0,55.0,0.0
+R00490,BIP-082,Karaganda,Other,Comfort,20.0,160.0,2024-12-26,5,Facade & finishing,160.0,167.0,7.0,2.0,2.0,55.0,0.0
+R00491,BIP-082,Karaganda,Other,Comfort,20.0,160.0,2025-06-04,6,Acceptance,30.0,39.0,9.0,,3.0,55.0,0.0
+R00492,BIP-083,Karaganda,Other,Comfort,18.0,126.0,2022-10-25,1,Foundation,96.0,101.0,5.0,1.0,2.0,103.0,0.0
+R00493,BIP-083,Karaganda,Other,Comfort,18.0,126.0,2023-01-29,2,Frame,216.0,224.0,8.0,6.0,2.0,103.0,0.0
+R00494,BIP-083,Karaganda,Other,Comfort,18.0,126.0,2023-09-02,3,Walls & masonry,164.0,177.0,13.0,10.0,0.0,103.0,0.0
+R00495,BIP-083,Karaganda,Other,Comfort,18.0,126.0,2024-02-13,4,Networks & utilities,88.0,119.0,31.0,2.0,21.0,103.0,0.0
+R00496,BIP-083,Karaganda,Other,Comfort,18.0,126.0,2024-05-11,5,Facade & finishing,154.0,194.0,40.0,3.0,0.0,103.0,0.0
+R00497,BIP-083,Karaganda,Other,Comfort,18.0,126.0,2024-10-12,6,Acceptance,30.0,36.0,6.0,1.0,2.0,103.0,0.0
+R00498,BIP-084,Almaty,Other,Economy,15.0,135.0,2023-05-27,1,Foundation,90.0,97.0,7.0,0.0,1.0,39.0,0.0
+R00499,BIP-084,Almaty,Other,Economy,15.0,135.0,2023-08-25,2,Frame,180.0,185.0,5.0,3.0,0.0,39.0,0.0
+R00500,BIP-084,Almaty,Other,Economy,15.0,135.0,2024-02-21,3,Walls & masonry,140.0,153.0,13.0,8.0,0.0,39.0,0.0
+R00501,BIP-084,Almaty,Other,Economy,15.0,135.0,2024-07-10,4,Networks & utilities,85.0,90.0,5.0,2.0,,39.0,0.0
+R00502,BIP-084,Almaty,Other,Economy,15.0,135.0,2024-10-03,5,Facade & finishing,145.0,147.0,2.0,0.0,2.0,39.0,0.0
+R00503,BIP-084,Almaty,Other,Economy,15.0,135.0,2025-02-25,6,Acceptance,30.0,37.0,7.0,3.0,2.0,39.0,0.0
+R00504,BIP-085,Aktobe,West,Economy,16.0,160.0,2023-02-21,1,Foundation,92.0,132.0,40.0,1.0,2.0,1034.0,1.0
+R00505,BIP-085,Aktobe,West,Economy,16.0,160.0,2023-05-24,2,Frame,192.0,318.0,126.0,74.0,2.0,1034.0,1.0
+R00506,BIP-085,Aktobe,West,Economy,16.0,160.0,2023-12-02,3,Walls & masonry,148.0,513.0,365.0,273.0,0.0,1034.0,1.0
+R00507,BIP-085,Aktobe,West,Economy,16.0,160.0,2024-04-28,4,Networks & utilities,86.0,379.0,293.0,0.0,175.0,1034.0,1.0
+R00508,BIP-085,Aktobe,West,Economy,16.0,160.0,2024-07-23,5,Facade & finishing,148.0,349.0,201.0,0.0,0.0,1034.0,1.0
+R00509,BIP-085,Aktobe,West,Economy,16.0,160.0,2024-12-18,6,Acceptance,30.0,39.0,9.0,3.0,6.0,1034.0,1.0
+R00510,BIP-086,Aktobe,West,Comfort,19.0,152.0,2023-09-21,1,Foundation,98.0,,,3.0,1.0,,
+R00511,BIP-086,Aktobe,West,Comfort,19.0,152.0,2023-12-28,2,Frame,228.0,237.0,9.0,4.0,1.0,,
+R00512,BIP-086,Aktobe,West,Comfort,19.0,152.0,2024-08-12,3,Walls & masonry,172.0,181.0,9.0,5.0,2.0,,
+R00513,BIP-086,Aktobe,West,Comfort,19.0,152.0,2025-01-31,4,Networks & utilities,89.0,97.0,8.0,3.0,3.0,,
+R00514,BIP-086,Aktobe,West,Comfort,19.0,152.0,2025-04-30,5,Facade & finishing,157.0,161.0,4.0,0.0,,,
+R00515,BIP-086,Aktobe,West,Comfort,19.0,152.0,2025-10-04,6,Acceptance,30.0,30.0,0.0,0.0,,,
+R00516,BIP-087,Almaty,Other,Economy,16.0,112.0,2022-10-23,1,Foundation,92.0,99.0,7.0,1.0,1.0,187.0,1.0
+R00517,BIP-087,Almaty,Other,Economy,16.0,112.0,2023-01-23,2,Frame,192.0,247.0,55.0,29.0,2.0,187.0,1.0
+R00518,BIP-087,Almaty,Other,Economy,16.0,112.0,2023-08-03,3,Walls & masonry,148.0,200.0,52.0,38.0,2.0,187.0,1.0
+R00519,BIP-087,Almaty,Other,Economy,16.0,112.0,2023-12-29,4,Networks & utilities,86.0,126.0,40.0,3.0,16.0,187.0,1.0
+R00520,BIP-087,Almaty,Other,Economy,16.0,112.0,2024-03-24,5,Facade & finishing,148.0,170.0,22.0,2.0,1.0,187.0,1.0
+R00521,BIP-087,Almaty,Other,Economy,16.0,112.0,2024-08-19,6,Acceptance,30.0,41.0,11.0,1.0,5.0,187.0,1.0
+R00522,BIP-088,Astana,Other,Comfort,22.0,176.0,2024-01-14,1,Foundation,104.0,101.0,-3.0,2.0,1.0,1.0,0.0
+R00523,BIP-088,Astana,Other,Comfort,22.0,176.0,2024-04-27,2,Frame,264.0,263.0,-1.0,3.0,0.0,1.0,0.0
+R00524,BIP-088,Astana,Other,Comfort,22.0,176.0,2025-01-16,3,Walls & masonry,196.0,197.0,1.0,0.0,0.0,1.0,0.0
+R00525,BIP-088,Astana,Other,Comfort,22.0,176.0,2025-07-31,4,Networks & utilities,92.0,84.0,-8.0,3.0,0.0,1.0,0.0
+R00526,BIP-088,Astana,Other,Comfort,22.0,176.0,2025-10-31,5,Facade & finishing,166.0,176.0,10.0,3.0,2.0,1.0,0.0
+R00527,BIP-088,Astana,Other,Comfort,22.0,176.0,2026-04-15,6,Acceptance,30.0,32.0,2.0,2.0,,1.0,0.0
+R00528,BIP-089,Astana,Other,Comfort,17.0,153.0,2023-04-30,1,Foundation,94.0,116.0,22.0,2.0,0.0,137.0,0.0
+R00529,BIP-089,Astana,Other,Comfort,17.0,153.0,2023-08-02,2,Frame,204.0,218.0,14.0,8.0,2.0,137.0,0.0
+R00530,BIP-089,Astana,Other,Comfort,17.0,153.0,2024-02-22,3,Walls & masonry,156.0,193.0,37.0,22.0,1.0,137.0,0.0
+R00531,BIP-089,Astana,Other,Comfort,17.0,153.0,2024-07-27,4,Networks & utilities,87.0,125.0,38.0,3.0,16.0,137.0,0.0
+R00532,BIP-089,Astana,Other,Comfort,17.0,153.0,2024-10-22,5,Facade & finishing,151.0,165.0,14.0,3.0,1.0,137.0,0.0
+R00533,BIP-089,Astana,Other,Comfort,17.0,153.0,2025-03-22,6,Acceptance,30.0,42.0,12.0,3.0,6.0,137.0,0.0
+R00534,BIP-090,Almaty,Other,Economy,16.0,160.0,2023-04-01,1,Foundation,92.0,96.0,4.0,0.0,1.0,11.0,0.0
+R00535,BIP-090,Almaty,Other,Economy,16.0,160.0,2023-07-02,2,Frame,192.0,193.0,1.0,0.0,0.0,11.0,0.0
+R00536,BIP-090,Almaty,Other,Economy,16.0,160.0,2024-01-10,3,Walls & masonry,148.0,151.0,3.0,2.0,1.0,11.0,0.0
+R00537,BIP-090,Almaty,Other,Economy,16.0,160.0,2024-06-06,4,Networks & utilities,86.0,87.0,1.0,2.0,1.0,11.0,0.0
+R00538,BIP-090,Almaty,Other,Economy,16.0,160.0,2024-08-31,5,Facade & finishing,148.0,144.0,-4.0,0.0,2.0,11.0,0.0
+R00539,BIP-090,Almaty,Other,Economy,16.0,160.0,2025-01-26,6,Acceptance,30.0,36.0,6.0,1.0,4.0,11.0,0.0
+R00540,BIP-091,Astana,Other,Business,17.0,170.0,2024-01-10,1,Foundation,94.0,93.0,-1.0,1.0,2.0,226.0,1.0
+R00541,BIP-091,Astana,Other,Business,17.0,170.0,2024-04-13,2,Frame,204.0,229.0,25.0,19.0,1.0,226.0,1.0
+R00542,BIP-091,Astana,Other,Business,17.0,170.0,2024-11-03,3,Walls & masonry,156.0,274.0,118.0,90.0,0.0,226.0,1.0
+R00543,BIP-091,Astana,Other,Business,17.0,170.0,2025-04-08,4,Networks & utilities,87.0,132.0,45.0,0.0,26.0,226.0,1.0
+R00544,BIP-091,Astana,Other,Business,17.0,170.0,2025-07-04,5,Facade & finishing,151.0,168.0,17.0,2.0,0.0,226.0,1.0
+R00545,BIP-091,Astana,Other,Business,17.0,170.0,2025-12-02,6,Acceptance,30.0,52.0,22.0,2.0,14.0,226.0,1.0
+R00546,BIP-092,Aktobe,West,Business,11.0,110.0,2023-10-18,1,Foundation,82.0,85.0,3.0,0.0,0.0,111.0,0.0
+R00547,BIP-092,Aktobe,West,Business,11.0,110.0,2024-01-08,2,Frame,132.0,145.0,13.0,10.0,1.0,111.0,0.0
+R00548,BIP-092,Aktobe,West,Business,11.0,110.0,2024-05-19,3,Walls & masonry,108.0,143.0,35.0,20.0,,111.0,0.0
+R00549,BIP-092,Aktobe,West,Business,11.0,110.0,2024-09-04,4,Networks & utilities,81.0,121.0,40.0,0.0,27.0,111.0,0.0
+R00550,BIP-092,Aktobe,West,Business,11.0,110.0,2024-11-24,5,Facade & finishing,133.0,152.0,19.0,2.0,2.0,111.0,0.0
+R00551,BIP-092,Aktobe,West,Business,11.0,110.0,2025-04-06,6,Acceptance,30.0,31.0,1.0,1.0,1.0,111.0,0.0
+R00552,BIP-093,Atyrau,West,Comfort,16.0,144.0,2022-07-09,1,Foundation,92.0,85.0,-7.0,0.0,0.0,20.0,0.0
+R00553,BIP-093,Atyrau,West,Comfort,16.0,144.0,2022-10-09,2,Frame,192.0,194.0,2.0,1.0,1.0,20.0,0.0
+R00554,BIP-093,Atyrau,West,Comfort,16.0,144.0,2023-04-19,3,Walls & masonry,148.0,156.0,8.0,4.0,1.0,20.0,0.0
+R00555,BIP-093,Atyrau,West,Comfort,16.0,144.0,2023-09-14,4,Networks & utilities,86.0,93.0,7.0,3.0,3.0,20.0,0.0
+R00556,BIP-093,Atyrau,West,Comfort,16.0,144.0,2023-12-09,5,Facade & finishing,148.0,155.0,7.0,3.0,0.0,20.0,0.0
+R00557,BIP-093,Atyrau,West,Comfort,16.0,144.0,2024-05-05,6,Acceptance,30.0,33.0,3.0,3.0,1.0,20.0,0.0
+R00558,BIP-094,Astana,Other,Economy,15.0,120.0,2022-09-12,1,Foundation,90.0,99.0,9.0,0.0,2.0,156.0,1.0
+R00559,BIP-094,Astana,Other,Economy,15.0,120.0,2022-12-11,2,Frame,180.0,209.0,29.0,19.0,1.0,156.0,1.0
+R00560,BIP-094,Astana,Other,Economy,15.0,120.0,2023-06-09,3,Walls & masonry,140.0,209.0,69.0,53.0,0.0,156.0,1.0
+R00561,BIP-094,Astana,Other,Economy,15.0,120.0,2023-10-27,4,Networks & utilities,85.0,115.0,30.0,3.0,20.0,156.0,1.0
+R00562,BIP-094,Astana,Other,Economy,15.0,120.0,2024-01-20,5,Facade & finishing,145.0,155.0,10.0,0.0,0.0,156.0,1.0
+R00563,BIP-094,Astana,Other,Economy,15.0,120.0,2024-06-13,6,Acceptance,30.0,39.0,9.0,1.0,5.0,156.0,1.0
+R00564,BIP-095,Astana,Other,Economy,9.0,81.0,2022-07-02,1,Foundation,78.0,69.0,-9.0,,1.0,-12.0,0.0
+R00565,BIP-095,Astana,Other,Economy,9.0,81.0,2022-09-18,2,Frame,108.0,112.0,4.0,2.0,2.0,-12.0,0.0
+R00566,BIP-095,Astana,Other,Economy,9.0,81.0,2023-01-04,3,Walls & masonry,92.0,93.0,1.0,1.0,0.0,-12.0,0.0
+R00567,BIP-095,Astana,Other,Economy,9.0,81.0,2023-04-06,4,Networks & utilities,79.0,79.0,0.0,0.0,0.0,-12.0,0.0
+R00568,BIP-095,Astana,Other,Economy,9.0,81.0,2023-06-24,5,Facade & finishing,127.0,117.0,-10.0,2.0,1.0,-12.0,0.0
+R00569,BIP-095,Astana,Other,Economy,9.0,81.0,2023-10-29,6,Acceptance,30.0,32.0,2.0,0.0,1.0,-12.0,0.0
+R00570,BIP-096,Karaganda,Other,Business,19.0,190.0,2022-07-10,1,Foundation,98.0,103.0,5.0,2.0,1.0,13.0,0.0
+R00571,BIP-096,Karaganda,Other,Business,19.0,190.0,2022-10-16,2,Frame,228.0,239.0,11.0,7.0,2.0,13.0,0.0
+R00572,BIP-096,Karaganda,Other,Business,19.0,190.0,2023-06-01,3,Walls & masonry,172.0,170.0,-2.0,0.0,2.0,13.0,0.0
+R00573,BIP-096,Karaganda,Other,Business,19.0,190.0,2023-11-20,4,Networks & utilities,89.0,90.0,1.0,2.0,1.0,13.0,0.0
+R00574,BIP-096,Karaganda,Other,Business,19.0,190.0,2024-02-17,5,Facade & finishing,157.0,156.0,-1.0,3.0,1.0,13.0,0.0
+R00575,BIP-096,Karaganda,Other,Business,19.0,190.0,2024-07-23,6,Acceptance,30.0,29.0,-1.0,0.0,0.0,13.0,0.0
+R00576,BIP-097,Almaty,Other,Business,12.0,96.0,2023-04-07,1,Foundation,84.0,95.0,11.0,2.0,1.0,76.0,0.0
+R00577,BIP-097,Almaty,Other,Business,12.0,96.0,2023-06-30,2,Frame,144.0,152.0,8.0,5.0,2.0,76.0,0.0
+R00578,BIP-097,Almaty,Other,Business,12.0,96.0,2023-11-21,3,Walls & masonry,116.0,145.0,29.0,15.0,1.0,76.0,0.0
+R00579,BIP-097,Almaty,Other,Business,12.0,96.0,2024-03-16,4,Networks & utilities,82.0,96.0,14.0,0.0,5.0,76.0,0.0
+R00580,BIP-097,Almaty,Other,Business,12.0,96.0,2024-06-06,5,Facade & finishing,136.0,145.0,9.0,2.0,0.0,76.0,0.0
+R00581,BIP-097,Almaty,Other,Business,12.0,96.0,2024-10-20,6,Acceptance,30.0,35.0,5.0,3.0,2.0,76.0,0.0
+R00582,BIP-098,Karaganda,Other,Business,25.0,250.0,2023-11-02,1,Foundation,110.0,124.0,14.0,2.0,2.0,189.0,1.0
+R00583,BIP-098,Karaganda,Other,Business,25.0,250.0,2024-02-20,2,Frame,300.0,353.0,53.0,23.0,0.0,189.0,1.0
+R00584,BIP-098,Karaganda,Other,Business,25.0,250.0,2024-12-16,3,Walls & masonry,220.0,252.0,32.0,25.0,2.0,189.0,1.0
+R00585,BIP-098,Karaganda,Other,Business,25.0,250.0,2025-07-24,4,Networks & utilities,95.0,132.0,37.0,2.0,17.0,189.0,1.0
+R00586,BIP-098,Karaganda,Other,Business,25.0,250.0,2025-10-27,5,Facade & finishing,175.0,198.0,23.0,0.0,,189.0,1.0
+R00587,BIP-098,Karaganda,Other,Business,25.0,250.0,2026-04-20,6,Acceptance,30.0,60.0,30.0,0.0,21.0,189.0,1.0
+R00588,BIP-099,Almaty,Other,Business,20.0,160.0,2022-07-23,1,Foundation,100.0,99.0,-1.0,3.0,1.0,,
+R00589,BIP-099,Almaty,Other,Business,20.0,160.0,2022-10-31,2,Frame,240.0,252.0,12.0,8.0,2.0,,
+R00590,BIP-099,Almaty,Other,Business,20.0,160.0,2023-06-28,3,Walls & masonry,180.0,,,11.0,0.0,,
+R00591,BIP-099,Almaty,Other,Business,20.0,160.0,2023-12-25,4,Networks & utilities,90.0,101.0,11.0,0.0,6.0,,
+R00592,BIP-099,Almaty,Other,Business,20.0,160.0,2024-03-24,5,Facade & finishing,160.0,175.0,15.0,0.0,1.0,,
+R00593,BIP-099,Almaty,Other,Business,20.0,160.0,2024-08-31,6,Acceptance,30.0,36.0,6.0,2.0,,,
+R00594,BIP-100,Almaty,Other,Comfort,16.0,128.0,2023-06-11,1,Foundation,92.0,100.0,8.0,1.0,2.0,64.0,0.0
+R00595,BIP-100,Almaty,Other,Comfort,16.0,128.0,2023-09-11,2,Frame,192.0,196.0,4.0,2.0,0.0,64.0,0.0
+R00596,BIP-100,Almaty,Other,Comfort,16.0,128.0,2024-03-21,3,Walls & masonry,148.0,183.0,35.0,23.0,2.0,64.0,0.0
+R00597,BIP-100,Almaty,Other,Comfort,16.0,128.0,2024-08-16,4,Networks & utilities,86.0,90.0,4.0,2.0,3.0,64.0,0.0
+R00598,BIP-100,Almaty,Other,Comfort,16.0,128.0,2024-11-10,5,Facade & finishing,148.0,158.0,10.0,3.0,0.0,64.0,0.0
+R00599,BIP-100,Almaty,Other,Comfort,16.0,128.0,2025-04-07,6,Acceptance,30.0,33.0,3.0,1.0,1.0,64.0,0.0
+R00600,BIP-101,Almaty,Other,Comfort,14.0,140.0,2022-10-30,1,Foundation,88.0,107.0,19.0,1.0,1.0,184.0,1.0
+R00601,BIP-101,Almaty,Other,Comfort,14.0,140.0,2023-01-26,2,Frame,168.0,191.0,23.0,16.0,0.0,184.0,1.0
+R00602,BIP-101,Almaty,Other,Comfort,14.0,140.0,2023-07-13,3,Walls & masonry,132.0,200.0,68.0,29.0,0.0,184.0,1.0
+R00603,BIP-101,Almaty,Other,Comfort,14.0,140.0,2023-11-22,4,Networks & utilities,84.0,111.0,27.0,2.0,10.0,184.0,1.0
+R00604,BIP-101,Almaty,Other,Comfort,14.0,140.0,2024-02-14,5,Facade & finishing,142.0,165.0,23.0,3.0,1.0,184.0,1.0
+R00605,BIP-101,Almaty,Other,Comfort,14.0,140.0,2024-07-05,6,Acceptance,30.0,54.0,24.0,1.0,15.0,184.0,1.0
+R00606,BIP-102,Almaty,Other,Comfort,9.0,81.0,2023-10-21,1,Foundation,78.0,79.0,1.0,,2.0,-12.0,0.0
+R00607,BIP-102,Almaty,Other,Comfort,9.0,81.0,2024-01-07,2,Frame,108.0,108.0,0.0,3.0,0.0,-12.0,0.0
+R00608,BIP-102,Almaty,Other,Comfort,9.0,81.0,2024-04-24,3,Walls & masonry,92.0,93.0,1.0,1.0,,-12.0,0.0
+R00609,BIP-102,Almaty,Other,Comfort,9.0,81.0,2024-07-25,4,Networks & utilities,79.0,69.0,-10.0,0.0,1.0,-12.0,0.0
+R00610,BIP-102,Almaty,Other,Comfort,9.0,81.0,2024-10-12,5,Facade & finishing,127.0,126.0,-1.0,0.0,1.0,-12.0,0.0
+R00611,BIP-102,Almaty,Other,Comfort,9.0,81.0,2025-02-16,6,Acceptance,30.0,27.0,-3.0,1.0,1.0,-12.0,0.0
+R00612,BIP-103,Shymkent,Other,Economy,10.0,60.0,2023-09-04,1,Foundation,80.0,84.0,4.0,0.0,0.0,48.0,0.0
+R00613,BIP-103,Shymkent,Other,Economy,10.0,60.0,2023-11-23,2,Frame,120.0,131.0,11.0,8.0,0.0,48.0,0.0
+R00614,BIP-103,Shymkent,Other,Economy,10.0,60.0,2024-03-22,3,Walls & masonry,100.0,116.0,16.0,,2.0,48.0,0.0
+R00615,BIP-103,Shymkent,Other,Economy,10.0,60.0,2024-06-30,4,Networks & utilities,80.0,92.0,12.0,3.0,7.0,48.0,0.0
+R00616,BIP-103,Shymkent,Other,Economy,10.0,60.0,2024-09-18,5,Facade & finishing,130.0,135.0,5.0,3.0,0.0,48.0,0.0
+R00617,BIP-103,Shymkent,Other,Economy,10.0,60.0,2025-01-26,6,Acceptance,30.0,30.0,0.0,0.0,0.0,48.0,0.0
+R00618,BIP-104,Astana,Other,Comfort,20.0,140.0,2023-10-02,1,Foundation,100.0,102.0,2.0,0.0,2.0,17.0,0.0
+R00619,BIP-104,Astana,Other,Comfort,20.0,140.0,2024-01-10,2,Frame,240.0,237.0,-3.0,1.0,1.0,17.0,0.0
+R00620,BIP-104,Astana,Other,Comfort,20.0,140.0,2024-09-06,3,Walls & masonry,180.0,191.0,11.0,,0.0,17.0,0.0
+R00621,BIP-104,Astana,Other,Comfort,20.0,140.0,2025-03-05,4,Networks & utilities,90.0,98.0,8.0,0.0,4.0,17.0,0.0
+R00622,BIP-104,Astana,Other,Comfort,20.0,140.0,2025-06-03,5,Facade & finishing,160.0,160.0,0.0,2.0,0.0,17.0,0.0
+R00623,BIP-104,Astana,Other,Comfort,20.0,140.0,2025-11-10,6,Acceptance,30.0,29.0,-1.0,2.0,0.0,17.0,0.0
+R00624,BIP-105,Atyrau,West,Comfort,19.0,152.0,2022-10-08,1,Foundation,98.0,106.0,8.0,0.0,,-3.0,0.0
+R00625,BIP-105,Atyrau,West,Comfort,19.0,152.0,2023-01-14,2,Frame,228.0,225.0,-3.0,2.0,0.0,-3.0,0.0
+R00626,BIP-105,Atyrau,West,Comfort,19.0,152.0,2023-08-30,3,Walls & masonry,172.0,170.0,-2.0,1.0,0.0,-3.0,0.0
+R00627,BIP-105,Atyrau,West,Comfort,19.0,152.0,2024-02-18,4,Networks & utilities,89.0,82.0,-7.0,0.0,,-3.0,0.0
+R00628,BIP-105,Atyrau,West,Comfort,19.0,152.0,2024-05-17,5,Facade & finishing,157.0,156.0,-1.0,1.0,2.0,-3.0,0.0
+R00629,BIP-105,Atyrau,West,Comfort,19.0,152.0,2024-10-21,6,Acceptance,30.0,32.0,2.0,0.0,1.0,-3.0,0.0
+R00630,BIP-106,Aktau,West,Economy,14.0,140.0,2023-12-09,1,Foundation,88.0,94.0,6.0,2.0,1.0,452.0,1.0
+R00631,BIP-106,Aktau,West,Economy,14.0,140.0,2024-03-06,2,Frame,168.0,283.0,115.0,,0.0,452.0,1.0
+R00632,BIP-106,Aktau,West,Economy,14.0,140.0,2024-08-21,3,Walls & masonry,132.0,218.0,86.0,42.0,0.0,452.0,1.0
+R00633,BIP-106,Aktau,West,Economy,14.0,140.0,2024-12-31,4,Networks & utilities,84.0,249.0,165.0,2.0,91.0,452.0,1.0
+R00634,BIP-106,Aktau,West,Economy,14.0,140.0,2025-03-25,5,Facade & finishing,142.0,183.0,41.0,2.0,0.0,452.0,1.0
+R00635,BIP-106,Aktau,West,Economy,14.0,140.0,2025-08-14,6,Acceptance,30.0,69.0,39.0,0.0,19.0,452.0,1.0
+R00636,BIP-107,Astana,Other,Comfort,18.0,162.0,2024-01-15,1,Foundation,96.0,113.0,17.0,0.0,0.0,226.0,1.0
+R00637,BIP-107,Astana,Other,Comfort,18.0,162.0,2024-04-20,2,Frame,216.0,296.0,80.0,55.0,,226.0,1.0
+R00638,BIP-107,Astana,Other,Comfort,18.0,162.0,2024-11-22,3,Walls & masonry,164.0,209.0,45.0,34.0,1.0,226.0,1.0
+R00639,BIP-107,Astana,Other,Comfort,18.0,162.0,2025-05-05,4,Networks & utilities,88.0,128.0,40.0,2.0,22.0,226.0,1.0
+R00640,BIP-107,Astana,Other,Comfort,18.0,162.0,2025-08-01,5,Facade & finishing,154.0,183.0,29.0,3.0,0.0,226.0,1.0
+R00641,BIP-107,Astana,Other,Comfort,18.0,162.0,2026-01-02,6,Acceptance,30.0,45.0,15.0,3.0,5.0,226.0,1.0
+R00642,BIP-108,Astana,Other,Economy,18.0,162.0,2022-10-21,1,Foundation,96.0,103.0,7.0,3.0,2.0,223.0,1.0
+R00643,BIP-108,Astana,Other,Economy,18.0,162.0,2023-01-25,2,Frame,216.0,273.0,57.0,42.0,2.0,223.0,1.0
+R00644,BIP-108,Astana,Other,Economy,18.0,162.0,2023-08-29,3,Walls & masonry,164.0,239.0,75.0,45.0,2.0,223.0,1.0
+R00645,BIP-108,Astana,Other,Economy,18.0,162.0,2024-02-09,4,Networks & utilities,88.0,109.0,21.0,0.0,13.0,223.0,1.0
+R00646,BIP-108,Astana,Other,Economy,18.0,162.0,2024-05-07,5,Facade & finishing,154.0,199.0,45.0,3.0,2.0,223.0,1.0
+R00647,BIP-108,Astana,Other,Economy,18.0,162.0,2024-10-08,6,Acceptance,30.0,48.0,18.0,2.0,7.0,223.0,1.0
+R00648,BIP-109,Astana,Other,Business,15.0,120.0,2023-07-15,1,Foundation,90.0,91.0,1.0,0.0,2.0,27.0,0.0
+R00649,BIP-109,Astana,Other,Business,15.0,120.0,2023-10-13,2,Frame,180.0,180.0,0.0,3.0,0.0,27.0,0.0
+R00650,BIP-109,Astana,Other,Business,15.0,120.0,2024-04-10,3,Walls & masonry,140.0,148.0,8.0,5.0,0.0,27.0,0.0
+R00651,BIP-109,Astana,Other,Business,15.0,120.0,2024-08-28,4,Networks & utilities,85.0,95.0,10.0,1.0,5.0,27.0,0.0
+R00652,BIP-109,Astana,Other,Business,15.0,120.0,2024-11-21,5,Facade & finishing,145.0,157.0,12.0,0.0,2.0,27.0,0.0
+R00653,BIP-109,Astana,Other,Business,15.0,120.0,2025-04-15,6,Acceptance,30.0,26.0,-4.0,2.0,2.0,27.0,0.0
+R00654,BIP-110,Shymkent,Other,Comfort,14.0,140.0,2023-05-03,1,Foundation,88.0,86.0,-2.0,1.0,1.0,87.0,0.0
+R00655,BIP-110,Shymkent,Other,Comfort,14.0,140.0,2023-07-30,2,Frame,168.0,203.0,35.0,20.0,1.0,87.0,0.0
+R00656,BIP-110,Shymkent,Other,Comfort,14.0,140.0,2024-01-14,3,Walls & masonry,132.0,167.0,35.0,19.0,0.0,87.0,0.0
+R00657,BIP-110,Shymkent,Other,Comfort,14.0,140.0,2024-05-25,4,Networks & utilities,84.0,93.0,9.0,,6.0,87.0,0.0
+R00658,BIP-110,Shymkent,Other,Comfort,14.0,140.0,2024-08-17,5,Facade & finishing,142.0,146.0,4.0,1.0,1.0,87.0,0.0
+R00659,BIP-110,Shymkent,Other,Comfort,14.0,140.0,2025-01-06,6,Acceptance,30.0,36.0,6.0,2.0,3.0,87.0,0.0
+R00660,BIP-111,Shymkent,Other,Business,10.0,100.0,2022-12-12,1,Foundation,80.0,166.0,86.0,0.0,0.0,349.0,1.0
+R00661,BIP-111,Shymkent,Other,Business,10.0,100.0,2023-03-02,2,Frame,120.0,170.0,50.0,36.0,2.0,349.0,1.0
+R00662,BIP-111,Shymkent,Other,Business,10.0,100.0,2023-06-30,3,Walls & masonry,100.0,231.0,131.0,84.0,1.0,349.0,1.0
+R00663,BIP-111,Shymkent,Other,Business,10.0,100.0,2023-10-08,4,Networks & utilities,80.0,94.0,14.0,1.0,6.0,349.0,1.0
+R00664,BIP-111,Shymkent,Other,Business,10.0,100.0,2023-12-27,5,Facade & finishing,130.0,176.0,46.0,0.0,1.0,349.0,1.0
+R00665,BIP-111,Shymkent,Other,Business,10.0,100.0,2024-05-05,6,Acceptance,30.0,52.0,22.0,2.0,15.0,349.0,1.0
+R00666,BIP-112,Astana,Other,Economy,13.0,91.0,2022-12-02,1,Foundation,86.0,114.0,28.0,0.0,0.0,236.0,1.0
+R00667,BIP-112,Astana,Other,Economy,13.0,91.0,2023-02-26,2,Frame,156.0,172.0,16.0,11.0,2.0,236.0,1.0
+R00668,BIP-112,Astana,Other,Economy,13.0,91.0,2023-08-01,3,Walls & masonry,124.0,200.0,76.0,35.0,0.0,236.0,1.0
+R00669,BIP-112,Astana,Other,Economy,13.0,91.0,2023-12-03,4,Networks & utilities,83.0,149.0,66.0,2.0,36.0,236.0,1.0
+R00670,BIP-112,Astana,Other,Economy,13.0,91.0,2024-02-24,5,Facade & finishing,139.0,163.0,24.0,3.0,1.0,236.0,1.0
+R00671,BIP-112,Astana,Other,Economy,13.0,91.0,2024-07-12,6,Acceptance,30.0,56.0,26.0,2.0,14.0,236.0,1.0
+R00672,BIP-113,Karaganda,Other,Comfort,13.0,78.0,2023-12-14,1,Foundation,86.0,93.0,7.0,2.0,1.0,,
+R00673,BIP-113,Karaganda,Other,Comfort,13.0,78.0,2024-03-09,2,Frame,156.0,,,12.0,1.0,,
+R00674,BIP-113,Karaganda,Other,Comfort,13.0,78.0,2024-08-12,3,Walls & masonry,124.0,152.0,28.0,14.0,2.0,,
+R00675,BIP-113,Karaganda,Other,Comfort,13.0,78.0,2024-12-14,4,Networks & utilities,83.0,107.0,24.0,1.0,11.0,,
+R00676,BIP-113,Karaganda,Other,Comfort,13.0,78.0,2025-03-07,5,Facade & finishing,139.0,139.0,0.0,0.0,2.0,,
+R00677,BIP-113,Karaganda,Other,Comfort,13.0,78.0,2025-07-24,6,Acceptance,30.0,30.0,0.0,3.0,2.0,,
+R00678,BIP-114,Almaty,Other,Comfort,17.0,102.0,2024-01-21,1,Foundation,94.0,102.0,8.0,2.0,0.0,34.0,0.0
+R00679,BIP-114,Almaty,Other,Comfort,17.0,102.0,2024-04-24,2,Frame,204.0,205.0,1.0,1.0,2.0,34.0,0.0
+R00680,BIP-114,Almaty,Other,Comfort,17.0,102.0,2024-11-14,3,Walls & masonry,156.0,166.0,10.0,8.0,2.0,34.0,0.0
+R00681,BIP-114,Almaty,Other,Comfort,17.0,102.0,2025-04-19,4,Networks & utilities,87.0,93.0,6.0,0.0,2.0,34.0,0.0
+R00682,BIP-114,Almaty,Other,Comfort,17.0,102.0,2025-07-15,5,Facade & finishing,151.0,155.0,4.0,2.0,2.0,34.0,0.0
+R00683,BIP-114,Almaty,Other,Comfort,17.0,102.0,2025-12-13,6,Acceptance,30.0,35.0,5.0,1.0,2.0,34.0,0.0
+R00684,BIP-115,Almaty,Other,Economy,19.0,114.0,2023-06-03,1,Foundation,98.0,104.0,6.0,1.0,1.0,25.0,0.0
+R00685,BIP-115,Almaty,Other,Economy,19.0,114.0,2023-09-09,2,Frame,228.0,232.0,4.0,3.0,2.0,25.0,0.0
+R00686,BIP-115,Almaty,Other,Economy,19.0,114.0,2024-04-24,3,Walls & masonry,172.0,177.0,5.0,3.0,0.0,25.0,0.0
+R00687,BIP-115,Almaty,Other,Economy,19.0,114.0,2024-10-13,4,Networks & utilities,89.0,96.0,7.0,3.0,4.0,25.0,0.0
+R00688,BIP-115,Almaty,Other,Economy,19.0,114.0,2025-01-10,5,Facade & finishing,157.0,155.0,-2.0,3.0,1.0,25.0,0.0
+R00689,BIP-115,Almaty,Other,Economy,19.0,114.0,2025-06-16,6,Acceptance,30.0,35.0,5.0,1.0,3.0,25.0,0.0
+R00690,BIP-116,Astana,Other,Business,14.0,84.0,2023-08-24,1,Foundation,88.0,88.0,0.0,1.0,2.0,-6.0,0.0
+R00691,BIP-116,Astana,Other,Business,14.0,84.0,2023-11-20,2,Frame,168.0,158.0,-10.0,1.0,0.0,-6.0,0.0
+R00692,BIP-116,Astana,Other,Business,14.0,84.0,2024-05-06,3,Walls & masonry,132.0,133.0,1.0,0.0,2.0,-6.0,0.0
+R00693,BIP-116,Astana,Other,Business,14.0,84.0,2024-09-15,4,Networks & utilities,84.0,89.0,5.0,0.0,2.0,-6.0,0.0
+R00694,BIP-116,Astana,Other,Business,14.0,84.0,2024-12-08,5,Facade & finishing,142.0,145.0,3.0,1.0,0.0,-6.0,0.0
+R00695,BIP-116,Astana,Other,Business,14.0,84.0,2025-04-29,6,Acceptance,30.0,25.0,-5.0,1.0,1.0,-6.0,0.0
+R00696,BIP-117,Karaganda,Other,Comfort,15.0,105.0,2022-08-21,1,Foundation,90.0,93.0,3.0,3.0,1.0,63.0,0.0
+R00697,BIP-117,Karaganda,Other,Comfort,15.0,105.0,2022-11-19,2,Frame,180.0,178.0,-2.0,2.0,1.0,63.0,0.0
+R00698,BIP-117,Karaganda,Other,Comfort,15.0,105.0,2023-05-18,3,Walls & masonry,140.0,160.0,20.0,,1.0,63.0,0.0
+R00699,BIP-117,Karaganda,Other,Comfort,15.0,105.0,2023-10-05,4,Networks & utilities,85.0,106.0,21.0,1.0,14.0,63.0,0.0
+R00700,BIP-117,Karaganda,Other,Comfort,15.0,105.0,2023-12-29,5,Facade & finishing,145.0,162.0,17.0,,2.0,63.0,0.0
+R00701,BIP-117,Karaganda,Other,Comfort,15.0,105.0,2024-05-22,6,Acceptance,30.0,34.0,4.0,2.0,2.0,63.0,0.0
+R00702,BIP-118,Astana,Other,Comfort,17.0,136.0,2023-12-01,1,Foundation,94.0,93.0,-1.0,3.0,0.0,-20.0,0.0
+R00703,BIP-118,Astana,Other,Comfort,17.0,136.0,2024-03-04,2,Frame,204.0,197.0,-7.0,2.0,0.0,-20.0,0.0
+R00704,BIP-118,Astana,Other,Comfort,17.0,136.0,2024-09-24,3,Walls & masonry,156.0,151.0,-5.0,3.0,1.0,-20.0,0.0
+R00705,BIP-118,Astana,Other,Comfort,17.0,136.0,2025-02-27,4,Networks & utilities,87.0,99.0,12.0,1.0,5.0,-20.0,0.0
+R00706,BIP-118,Astana,Other,Comfort,17.0,136.0,2025-05-25,5,Facade & finishing,151.0,141.0,-10.0,2.0,2.0,-20.0,0.0
+R00707,BIP-118,Astana,Other,Comfort,17.0,136.0,2025-10-23,6,Acceptance,30.0,21.0,-9.0,3.0,1.0,-20.0,0.0
+R00708,BIP-119,Atyrau,West,Economy,15.0,120.0,2022-08-13,1,Foundation,90.0,95.0,5.0,3.0,1.0,88.0,0.0
+R00709,BIP-119,Atyrau,West,Economy,15.0,120.0,2022-11-11,2,Frame,180.0,192.0,12.0,5.0,2.0,88.0,0.0
+R00710,BIP-119,Atyrau,West,Economy,15.0,120.0,2023-05-10,3,Walls & masonry,140.0,160.0,20.0,13.0,0.0,88.0,0.0
+R00711,BIP-119,Atyrau,West,Economy,15.0,120.0,2023-09-27,4,Networks & utilities,85.0,115.0,30.0,0.0,20.0,88.0,0.0
+R00712,BIP-119,Atyrau,West,Economy,15.0,120.0,2023-12-21,5,Facade & finishing,145.0,156.0,11.0,0.0,1.0,88.0,0.0
+R00713,BIP-119,Atyrau,West,Economy,15.0,120.0,2024-05-14,6,Acceptance,30.0,40.0,10.0,2.0,6.0,88.0,0.0
+R00714,BIP-120,Almaty,Other,Business,20.0,200.0,2023-07-07,1,Foundation,100.0,104.0,4.0,2.0,0.0,113.0,0.0
+R00715,BIP-120,Almaty,Other,Business,20.0,200.0,2023-10-15,2,Frame,240.0,243.0,3.0,1.0,1.0,113.0,0.0
+R00716,BIP-120,Almaty,Other,Business,20.0,200.0,2024-06-11,3,Walls & masonry,180.0,217.0,37.0,25.0,2.0,113.0,0.0
+R00717,BIP-120,Almaty,Other,Business,20.0,200.0,2024-12-08,4,Networks & utilities,90.0,123.0,33.0,0.0,11.0,113.0,0.0
+R00718,BIP-120,Almaty,Other,Business,20.0,200.0,2025-03-08,5,Facade & finishing,160.0,187.0,27.0,2.0,1.0,113.0,0.0
+R00719,BIP-120,Almaty,Other,Business,20.0,200.0,2025-08-15,6,Acceptance,30.0,39.0,9.0,3.0,5.0,113.0,0.0
+R00720,BIP-121,Almaty,Other,Comfort,11.0,88.0,2023-11-27,1,Foundation,82.0,91.0,9.0,0.0,2.0,17.0,0.0
+R00721,BIP-121,Almaty,Other,Comfort,11.0,88.0,2024-02-17,2,Frame,132.0,132.0,0.0,0.0,2.0,17.0,0.0
+R00722,BIP-121,Almaty,Other,Comfort,11.0,88.0,2024-06-28,3,Walls & masonry,108.0,116.0,8.0,4.0,0.0,17.0,0.0
+R00723,BIP-121,Almaty,Other,Comfort,11.0,88.0,2024-10-14,4,Networks & utilities,81.0,84.0,3.0,0.0,2.0,17.0,0.0
+R00724,BIP-121,Almaty,Other,Comfort,11.0,88.0,2025-01-03,5,Facade & finishing,133.0,130.0,-3.0,3.0,,17.0,0.0
+R00725,BIP-121,Almaty,Other,Comfort,11.0,88.0,2025-05-16,6,Acceptance,30.0,30.0,0.0,3.0,1.0,17.0,0.0
+R00726,BIP-122,Shymkent,Other,Comfort,17.0,136.0,2022-10-19,1,Foundation,94.0,98.0,4.0,2.0,2.0,34.0,0.0
+R00727,BIP-122,Shymkent,Other,Comfort,17.0,136.0,2023-01-21,2,Frame,204.0,210.0,6.0,3.0,2.0,34.0,0.0
+R00728,BIP-122,Shymkent,Other,Comfort,17.0,136.0,2023-08-13,3,Walls & masonry,156.0,167.0,11.0,7.0,0.0,34.0,0.0
+R00729,BIP-122,Shymkent,Other,Comfort,17.0,136.0,2024-01-16,4,Networks & utilities,87.0,91.0,4.0,0.0,2.0,34.0,0.0
+R00730,BIP-122,Shymkent,Other,Comfort,17.0,136.0,2024-04-12,5,Facade & finishing,151.0,156.0,5.0,2.0,0.0,34.0,0.0
+R00731,BIP-122,Shymkent,Other,Comfort,17.0,136.0,2024-09-10,6,Acceptance,30.0,34.0,4.0,1.0,2.0,34.0,0.0
+R00732,BIP-123,Karaganda,Other,Comfort,13.0,117.0,2023-08-20,1,Foundation,86.0,89.0,3.0,0.0,0.0,10.0,0.0
+R00733,BIP-123,Karaganda,Other,Comfort,13.0,117.0,2023-11-14,2,Frame,156.0,156.0,0.0,2.0,1.0,10.0,0.0
+R00734,BIP-123,Karaganda,Other,Comfort,13.0,117.0,2024-04-18,3,Walls & masonry,124.0,126.0,2.0,1.0,2.0,10.0,0.0
+R00735,BIP-123,Karaganda,Other,Comfort,13.0,117.0,2024-08-20,4,Networks & utilities,83.0,88.0,5.0,2.0,3.0,10.0,0.0
+R00736,BIP-123,Karaganda,Other,Comfort,13.0,117.0,2024-11-11,5,Facade & finishing,139.0,149.0,10.0,2.0,1.0,10.0,0.0
+R00737,BIP-123,Karaganda,Other,Comfort,13.0,117.0,2025-03-30,6,Acceptance,30.0,20.0,-10.0,3.0,2.0,10.0,0.0
+R00738,BIP-124,Shymkent,Other,Economy,17.0,153.0,2024-01-26,1,Foundation,94.0,139.0,45.0,0.0,1.0,184.0,1.0
+R00739,BIP-124,Shymkent,Other,Economy,17.0,153.0,2024-04-29,2,Frame,204.0,225.0,21.0,14.0,2.0,184.0,1.0
+R00740,BIP-124,Shymkent,Other,Economy,17.0,153.0,2024-11-19,3,Walls & masonry,156.0,223.0,67.0,34.0,1.0,184.0,1.0
+R00741,BIP-124,Shymkent,Other,Economy,17.0,153.0,2025-04-24,4,Networks & utilities,87.0,118.0,31.0,3.0,9.0,184.0,1.0
+R00742,BIP-124,Shymkent,Other,Economy,17.0,153.0,2025-07-20,5,Facade & finishing,151.0,166.0,15.0,3.0,2.0,184.0,1.0
+R00743,BIP-124,Shymkent,Other,Economy,17.0,153.0,2025-12-18,6,Acceptance,30.0,35.0,5.0,1.0,2.0,184.0,1.0
+R00744,BIP-125,Astana,Other,Economy,14.0,84.0,2023-01-04,1,Foundation,88.0,92.0,4.0,1.0,1.0,62.0,0.0
+R00745,BIP-125,Astana,Other,Economy,14.0,84.0,2023-04-02,2,Frame,168.0,182.0,14.0,10.0,1.0,62.0,0.0
+R00746,BIP-125,Astana,Other,Economy,14.0,84.0,2023-09-17,3,Walls & masonry,132.0,144.0,12.0,9.0,1.0,62.0,0.0
+R00747,BIP-125,Astana,Other,Economy,14.0,84.0,2024-01-27,4,Networks & utilities,84.0,99.0,15.0,3.0,10.0,62.0,0.0
+R00748,BIP-125,Astana,Other,Economy,14.0,84.0,2024-04-20,5,Facade & finishing,142.0,158.0,16.0,3.0,2.0,62.0,0.0
+R00749,BIP-125,Astana,Other,Economy,14.0,84.0,2024-09-09,6,Acceptance,30.0,31.0,1.0,2.0,1.0,62.0,0.0
+R00750,BIP-126,Aktau,West,Comfort,9.0,63.0,2023-08-08,1,Foundation,78.0,99.0,21.0,1.0,1.0,163.0,1.0
+R00751,BIP-126,Aktau,West,Comfort,9.0,63.0,2023-10-25,2,Frame,108.0,137.0,29.0,17.0,2.0,163.0,1.0
+R00752,BIP-126,Aktau,West,Comfort,9.0,63.0,2024-02-10,3,Walls & masonry,92.0,163.0,71.0,36.0,0.0,163.0,1.0
+R00753,BIP-126,Aktau,West,Comfort,9.0,63.0,2024-05-12,4,Networks & utilities,79.0,93.0,14.0,2.0,8.0,163.0,1.0
+R00754,BIP-126,Aktau,West,Comfort,9.0,63.0,2024-07-30,5,Facade & finishing,127.0,145.0,18.0,2.0,2.0,163.0,1.0
+R00755,BIP-126,Aktau,West,Comfort,9.0,63.0,2024-12-04,6,Acceptance,30.0,40.0,10.0,2.0,3.0,163.0,1.0
+R00756,BIP-127,Astana,Other,Economy,15.0,135.0,2022-11-01,1,Foundation,90.0,,,0.0,0.0,,
+R00757,BIP-127,Astana,Other,Economy,15.0,135.0,2023-01-30,2,Frame,180.0,189.0,9.0,4.0,0.0,,
+R00758,BIP-127,Astana,Other,Economy,15.0,135.0,2023-07-29,3,Walls & masonry,140.0,160.0,20.0,9.0,1.0,,
+R00759,BIP-127,Astana,Other,Economy,15.0,135.0,2023-12-16,4,Networks & utilities,85.0,90.0,5.0,,3.0,,
+R00760,BIP-127,Astana,Other,Economy,15.0,135.0,2024-03-10,5,Facade & finishing,145.0,149.0,4.0,3.0,2.0,,
+R00761,BIP-127,Astana,Other,Economy,15.0,135.0,2024-08-02,6,Acceptance,30.0,34.0,4.0,3.0,1.0,,
+R00762,BIP-128,Aktau,West,Economy,18.0,144.0,2023-10-23,1,Foundation,96.0,106.0,10.0,3.0,,149.0,0.0
+R00763,BIP-128,Aktau,West,Economy,18.0,144.0,2024-01-27,2,Frame,216.0,226.0,10.0,6.0,2.0,149.0,0.0
+R00764,BIP-128,Aktau,West,Economy,18.0,144.0,2024-08-30,3,Walls & masonry,164.0,216.0,52.0,21.0,2.0,149.0,0.0
+R00765,BIP-128,Aktau,West,Economy,18.0,144.0,2025-02-10,4,Networks & utilities,88.0,119.0,31.0,1.0,12.0,149.0,0.0
+R00766,BIP-128,Aktau,West,Economy,18.0,144.0,2025-05-09,5,Facade & finishing,154.0,184.0,30.0,3.0,1.0,149.0,0.0
+R00767,BIP-128,Aktau,West,Economy,18.0,144.0,2025-10-10,6,Acceptance,30.0,46.0,16.0,3.0,10.0,149.0,0.0
+R00768,BIP-129,Astana,Other,Business,23.0,138.0,2023-12-18,1,Foundation,106.0,123.0,17.0,1.0,2.0,138.0,0.0
+R00769,BIP-129,Astana,Other,Business,23.0,138.0,2024-04-02,2,Frame,276.0,299.0,23.0,10.0,0.0,138.0,0.0
+R00770,BIP-129,Astana,Other,Business,23.0,138.0,2025-01-03,3,Walls & masonry,204.0,227.0,23.0,15.0,0.0,138.0,0.0
+R00771,BIP-129,Astana,Other,Business,23.0,138.0,2025-07-26,4,Networks & utilities,93.0,130.0,37.0,2.0,26.0,138.0,0.0
+R00772,BIP-129,Astana,Other,Business,23.0,138.0,2025-10-27,5,Facade & finishing,169.0,193.0,24.0,1.0,2.0,138.0,0.0
+R00773,BIP-129,Astana,Other,Business,23.0,138.0,2026-04-14,6,Acceptance,30.0,44.0,14.0,0.0,10.0,138.0,0.0
+R00774,BIP-130,Aktobe,West,Business,12.0,108.0,2023-11-24,1,Foundation,84.0,88.0,4.0,1.0,0.0,8.0,0.0
+R00775,BIP-130,Aktobe,West,Business,12.0,108.0,2024-02-16,2,Frame,144.0,139.0,-5.0,3.0,2.0,8.0,0.0
+R00776,BIP-130,Aktobe,West,Business,12.0,108.0,2024-07-09,3,Walls & masonry,116.0,117.0,1.0,1.0,0.0,8.0,0.0
+R00777,BIP-130,Aktobe,West,Business,12.0,108.0,2024-11-02,4,Networks & utilities,82.0,90.0,8.0,1.0,3.0,8.0,0.0
+R00778,BIP-130,Aktobe,West,Business,12.0,108.0,2025-01-23,5,Facade & finishing,136.0,139.0,3.0,2.0,0.0,8.0,0.0
+R00779,BIP-130,Aktobe,West,Business,12.0,108.0,2025-06-08,6,Acceptance,30.0,27.0,-3.0,1.0,2.0,8.0,0.0
+R00780,BIP-131,Almaty,Other,Business,17.0,102.0,2023-12-02,1,Foundation,94.0,108.0,14.0,0.0,0.0,217.0,1.0
+R00781,BIP-131,Almaty,Other,Business,17.0,102.0,2024-03-05,2,Frame,204.0,267.0,63.0,49.0,2.0,217.0,1.0
+R00782,BIP-131,Almaty,Other,Business,17.0,102.0,2024-09-25,3,Walls & masonry,156.0,190.0,34.0,22.0,2.0,217.0,1.0
+R00783,BIP-131,Almaty,Other,Business,17.0,102.0,2025-02-28,4,Networks & utilities,87.0,124.0,37.0,0.0,18.0,217.0,1.0
+R00784,BIP-131,Almaty,Other,Business,17.0,102.0,2025-05-26,5,Facade & finishing,151.0,185.0,34.0,2.0,,217.0,1.0
+R00785,BIP-131,Almaty,Other,Business,17.0,102.0,2025-10-24,6,Acceptance,30.0,65.0,35.0,2.0,20.0,217.0,1.0
+R00786,BIP-132,Karaganda,Other,Economy,18.0,180.0,2023-09-08,1,Foundation,96.0,142.0,46.0,2.0,2.0,627.0,1.0
+R00787,BIP-132,Karaganda,Other,Economy,18.0,180.0,2023-12-13,2,Frame,216.0,283.0,67.0,44.0,1.0,627.0,1.0
+R00788,BIP-132,Karaganda,Other,Economy,18.0,180.0,2024-07-16,3,Walls & masonry,164.0,434.0,270.0,147.0,0.0,627.0,1.0
+R00789,BIP-132,Karaganda,Other,Economy,18.0,180.0,2024-12-27,4,Networks & utilities,88.0,216.0,128.0,3.0,52.0,627.0,1.0
+R00790,BIP-132,Karaganda,Other,Economy,18.0,180.0,2025-03-25,5,Facade & finishing,154.0,233.0,79.0,,1.0,627.0,1.0
+R00791,BIP-132,Karaganda,Other,Economy,18.0,180.0,2025-08-26,6,Acceptance,30.0,67.0,37.0,2.0,17.0,627.0,1.0
+R00792,BIP-133,Atyrau,West,Economy,23.0,184.0,2023-02-10,1,Foundation,106.0,107.0,1.0,3.0,2.0,52.0,0.0
+R00793,BIP-133,Atyrau,West,Economy,23.0,184.0,2023-05-27,2,Frame,276.0,287.0,11.0,8.0,0.0,52.0,0.0
+R00794,BIP-133,Atyrau,West,Economy,23.0,184.0,2024-02-27,3,Walls & masonry,204.0,222.0,18.0,10.0,1.0,52.0,0.0
+R00795,BIP-133,Atyrau,West,Economy,23.0,184.0,2024-09-18,4,Networks & utilities,93.0,109.0,16.0,0.0,8.0,52.0,0.0
+R00796,BIP-133,Atyrau,West,Economy,23.0,184.0,2024-12-20,5,Facade & finishing,169.0,172.0,3.0,1.0,0.0,52.0,0.0
+R00797,BIP-133,Atyrau,West,Economy,23.0,184.0,2025-06-07,6,Acceptance,30.0,33.0,3.0,1.0,2.0,52.0,0.0
+R00798,BIP-134,Shymkent,Other,Comfort,11.0,88.0,2023-01-16,1,Foundation,82.0,83.0,1.0,3.0,1.0,8.0,0.0
+R00799,BIP-134,Shymkent,Other,Comfort,11.0,88.0,2023-04-08,2,Frame,132.0,142.0,10.0,8.0,2.0,8.0,0.0
+R00800,BIP-134,Shymkent,Other,Comfort,11.0,88.0,2023-08-18,3,Walls & masonry,108.0,98.0,-10.0,0.0,1.0,8.0,0.0
+R00801,BIP-134,Shymkent,Other,Comfort,11.0,88.0,2023-12-04,4,Networks & utilities,81.0,83.0,2.0,1.0,1.0,8.0,0.0
+R00802,BIP-134,Shymkent,Other,Comfort,11.0,88.0,2024-02-23,5,Facade & finishing,133.0,131.0,-2.0,3.0,0.0,8.0,0.0
+R00803,BIP-134,Shymkent,Other,Comfort,11.0,88.0,2024-07-05,6,Acceptance,30.0,37.0,7.0,0.0,3.0,8.0,0.0
+R00804,BIP-135,Almaty,Other,Economy,17.0,119.0,2022-09-30,1,Foundation,94.0,96.0,2.0,1.0,1.0,126.0,0.0
+R00805,BIP-135,Almaty,Other,Economy,17.0,119.0,2023-01-02,2,Frame,204.0,217.0,13.0,7.0,2.0,126.0,0.0
+R00806,BIP-135,Almaty,Other,Economy,17.0,119.0,2023-07-25,3,Walls & masonry,156.0,204.0,48.0,36.0,1.0,126.0,0.0
+R00807,BIP-135,Almaty,Other,Economy,17.0,119.0,2023-12-28,4,Networks & utilities,87.0,123.0,36.0,2.0,24.0,126.0,0.0
+R00808,BIP-135,Almaty,Other,Economy,17.0,119.0,2024-03-24,5,Facade & finishing,151.0,174.0,23.0,2.0,0.0,126.0,0.0
+R00809,BIP-135,Almaty,Other,Economy,17.0,119.0,2024-08-22,6,Acceptance,30.0,34.0,4.0,3.0,2.0,126.0,0.0
+R00810,BIP-136,Aktobe,West,Comfort,12.0,84.0,2022-07-08,1,Foundation,84.0,91.0,7.0,2.0,0.0,99.0,0.0
+R00811,BIP-136,Aktobe,West,Comfort,12.0,84.0,2022-09-30,2,Frame,144.0,154.0,10.0,7.0,1.0,99.0,0.0
+R00812,BIP-136,Aktobe,West,Comfort,12.0,84.0,2023-02-21,3,Walls & masonry,116.0,145.0,29.0,13.0,,99.0,0.0
+R00813,BIP-136,Aktobe,West,Comfort,12.0,84.0,2023-06-17,4,Networks & utilities,82.0,117.0,35.0,2.0,23.0,99.0,0.0
+R00814,BIP-136,Aktobe,West,Comfort,12.0,84.0,2023-09-07,5,Facade & finishing,136.0,146.0,10.0,,1.0,99.0,0.0
+R00815,BIP-136,Aktobe,West,Comfort,12.0,84.0,2024-01-21,6,Acceptance,30.0,38.0,8.0,3.0,5.0,99.0,0.0
+R00816,BIP-137,Shymkent,Other,Economy,21.0,210.0,2023-10-12,1,Foundation,102.0,101.0,-1.0,1.0,2.0,148.0,0.0
+R00817,BIP-137,Shymkent,Other,Economy,21.0,210.0,2024-01-22,2,Frame,252.0,274.0,22.0,12.0,2.0,148.0,0.0
+R00818,BIP-137,Shymkent,Other,Economy,21.0,210.0,2024-09-30,3,Walls & masonry,188.0,246.0,58.0,44.0,2.0,148.0,0.0
+R00819,BIP-137,Shymkent,Other,Economy,21.0,210.0,2025-04-06,4,Networks & utilities,91.0,118.0,27.0,2.0,18.0,148.0,0.0
+R00820,BIP-137,Shymkent,Other,Economy,21.0,210.0,2025-07-06,5,Facade & finishing,163.0,192.0,29.0,1.0,1.0,148.0,0.0
+R00821,BIP-137,Shymkent,Other,Economy,21.0,210.0,2025-12-16,6,Acceptance,30.0,43.0,13.0,3.0,7.0,148.0,0.0
+R00822,BIP-138,Almaty,Other,Comfort,19.0,133.0,2023-01-31,1,Foundation,98.0,95.0,-3.0,1.0,2.0,106.0,0.0
+R00823,BIP-138,Almaty,Other,Comfort,19.0,133.0,2023-05-09,2,Frame,228.0,248.0,20.0,10.0,0.0,106.0,0.0
+R00824,BIP-138,Almaty,Other,Comfort,19.0,133.0,2023-12-23,3,Walls & masonry,172.0,232.0,60.0,35.0,0.0,106.0,0.0
+R00825,BIP-138,Almaty,Other,Comfort,19.0,133.0,2024-06-12,4,Networks & utilities,89.0,104.0,15.0,1.0,9.0,106.0,0.0
+R00826,BIP-138,Almaty,Other,Comfort,19.0,133.0,2024-09-09,5,Facade & finishing,157.0,173.0,16.0,0.0,2.0,106.0,0.0
+R00827,BIP-138,Almaty,Other,Comfort,19.0,133.0,2025-02-13,6,Acceptance,30.0,28.0,-2.0,1.0,0.0,106.0,0.0
+R00828,BIP-139,Aktobe,West,Comfort,17.0,153.0,2022-09-23,1,Foundation,94.0,98.0,4.0,0.0,1.0,103.0,0.0
+R00829,BIP-139,Aktobe,West,Comfort,17.0,153.0,2022-12-26,2,Frame,204.0,228.0,24.0,14.0,0.0,103.0,0.0
+R00830,BIP-139,Aktobe,West,Comfort,17.0,153.0,2023-07-18,3,Walls & masonry,156.0,197.0,41.0,29.0,2.0,103.0,0.0
+R00831,BIP-139,Aktobe,West,Comfort,17.0,153.0,2023-12-21,4,Networks & utilities,87.0,112.0,25.0,,15.0,103.0,0.0
+R00832,BIP-139,Aktobe,West,Comfort,17.0,153.0,2024-03-17,5,Facade & finishing,151.0,157.0,6.0,1.0,1.0,103.0,0.0
+R00833,BIP-139,Aktobe,West,Comfort,17.0,153.0,2024-08-15,6,Acceptance,30.0,33.0,3.0,1.0,1.0,103.0,0.0
+R00834,BIP-140,Astana,Other,Economy,12.0,108.0,2022-08-19,1,Foundation,84.0,86.0,2.0,0.0,0.0,130.0,0.0
+R00835,BIP-140,Astana,Other,Economy,12.0,108.0,2022-11-11,2,Frame,144.0,171.0,27.0,13.0,1.0,130.0,0.0
+R00836,BIP-140,Astana,Other,Economy,12.0,108.0,2023-04-04,3,Walls & masonry,116.0,163.0,47.0,25.0,2.0,130.0,0.0
+R00837,BIP-140,Astana,Other,Economy,12.0,108.0,2023-07-29,4,Networks & utilities,82.0,106.0,24.0,2.0,14.0,130.0,0.0
+R00838,BIP-140,Astana,Other,Economy,12.0,108.0,2023-10-19,5,Facade & finishing,136.0,158.0,22.0,2.0,2.0,130.0,0.0
+R00839,BIP-140,Astana,Other,Economy,12.0,108.0,2024-03-03,6,Acceptance,30.0,38.0,8.0,1.0,5.0,130.0,0.0
+R00840,BIP-141,Aktobe,West,Comfort,14.0,112.0,2023-03-13,1,Foundation,88.0,93.0,5.0,3.0,0.0,-16.0,0.0
+R00841,BIP-141,Aktobe,West,Comfort,14.0,112.0,2023-06-09,2,Frame,168.0,164.0,-4.0,1.0,0.0,-16.0,0.0
+R00842,BIP-141,Aktobe,West,Comfort,14.0,112.0,2023-11-24,3,Walls & masonry,132.0,129.0,-3.0,0.0,1.0,-16.0,0.0
+R00843,BIP-141,Aktobe,West,Comfort,14.0,112.0,2024-04-04,4,Networks & utilities,84.0,74.0,-10.0,1.0,0.0,-16.0,0.0
+R00844,BIP-141,Aktobe,West,Comfort,14.0,112.0,2024-06-27,5,Facade & finishing,142.0,145.0,3.0,3.0,2.0,-16.0,0.0
+R00845,BIP-141,Aktobe,West,Comfort,14.0,112.0,2024-11-16,6,Acceptance,30.0,23.0,-7.0,3.0,1.0,-16.0,0.0
+R00846,BIP-142,Astana,Other,Business,14.0,126.0,2022-10-12,1,Foundation,88.0,87.0,-1.0,2.0,2.0,-29.0,0.0
+R00847,BIP-142,Astana,Other,Business,14.0,126.0,2023-01-08,2,Frame,168.0,158.0,-10.0,0.0,0.0,-29.0,0.0
+R00848,BIP-142,Astana,Other,Business,14.0,126.0,2023-06-25,3,Walls & masonry,132.0,122.0,-10.0,1.0,1.0,-29.0,0.0
+R00849,BIP-142,Astana,Other,Business,14.0,126.0,2023-11-04,4,Networks & utilities,84.0,85.0,1.0,0.0,0.0,-29.0,0.0
+R00850,BIP-142,Astana,Other,Business,14.0,126.0,2024-01-27,5,Facade & finishing,142.0,136.0,-6.0,3.0,1.0,-29.0,0.0
+R00851,BIP-142,Astana,Other,Business,14.0,126.0,2024-06-17,6,Acceptance,30.0,27.0,-3.0,3.0,0.0,-29.0,0.0
+R00852,BIP-143,Almaty,Other,Comfort,14.0,112.0,2023-10-14,1,Foundation,88.0,93.0,5.0,0.0,0.0,34.0,0.0
+R00853,BIP-143,Almaty,Other,Comfort,14.0,112.0,2024-01-10,2,Frame,168.0,170.0,2.0,,2.0,34.0,0.0
+R00854,BIP-143,Almaty,Other,Comfort,14.0,112.0,2024-06-26,3,Walls & masonry,132.0,142.0,10.0,5.0,2.0,34.0,0.0
+R00855,BIP-143,Almaty,Other,Comfort,14.0,112.0,2024-11-05,4,Networks & utilities,84.0,94.0,10.0,2.0,3.0,34.0,0.0
+R00856,BIP-143,Almaty,Other,Comfort,14.0,112.0,2025-01-28,5,Facade & finishing,142.0,147.0,5.0,1.0,1.0,34.0,0.0
+R00857,BIP-143,Almaty,Other,Comfort,14.0,112.0,2025-06-19,6,Acceptance,30.0,32.0,2.0,3.0,1.0,34.0,0.0
+R00858,BIP-144,Atyrau,West,Comfort,17.0,136.0,2023-01-14,1,Foundation,94.0,103.0,9.0,,2.0,49.0,0.0
+R00859,BIP-144,Atyrau,West,Comfort,17.0,136.0,2023-04-18,2,Frame,204.0,207.0,3.0,2.0,1.0,49.0,0.0
+R00860,BIP-144,Atyrau,West,Comfort,17.0,136.0,2023-11-08,3,Walls & masonry,156.0,173.0,17.0,10.0,2.0,49.0,0.0
+R00861,BIP-144,Atyrau,West,Comfort,17.0,136.0,2024-04-12,4,Networks & utilities,87.0,97.0,10.0,2.0,4.0,49.0,0.0
+R00862,BIP-144,Atyrau,West,Comfort,17.0,136.0,2024-07-08,5,Facade & finishing,151.0,163.0,12.0,,2.0,49.0,0.0
+R00863,BIP-144,Atyrau,West,Comfort,17.0,136.0,2024-12-06,6,Acceptance,30.0,28.0,-2.0,0.0,1.0,49.0,0.0
+R00864,BIP-145,Karaganda,Other,Business,15.0,135.0,2023-04-01,1,Foundation,90.0,110.0,20.0,0.0,1.0,120.0,0.0
+R00865,BIP-145,Karaganda,Other,Business,15.0,135.0,2023-06-30,2,Frame,180.0,229.0,49.0,24.0,2.0,120.0,0.0
+R00866,BIP-145,Karaganda,Other,Business,15.0,135.0,2023-12-27,3,Walls & masonry,140.0,148.0,8.0,5.0,0.0,120.0,0.0
+R00867,BIP-145,Karaganda,Other,Business,15.0,135.0,2024-05-15,4,Networks & utilities,85.0,98.0,13.0,1.0,5.0,120.0,0.0
+R00868,BIP-145,Karaganda,Other,Business,15.0,135.0,2024-08-08,5,Facade & finishing,145.0,155.0,10.0,3.0,2.0,120.0,0.0
+R00869,BIP-145,Karaganda,Other,Business,15.0,135.0,2024-12-31,6,Acceptance,30.0,50.0,20.0,3.0,7.0,120.0,0.0
+R00870,BIP-146,Almaty,Other,Business,15.0,150.0,2022-07-28,1,Foundation,90.0,87.0,-3.0,0.0,0.0,87.0,0.0
+R00871,BIP-146,Almaty,Other,Business,15.0,150.0,2022-10-26,2,Frame,180.0,203.0,23.0,,2.0,87.0,0.0
+R00872,BIP-146,Almaty,Other,Business,15.0,150.0,2023-04-24,3,Walls & masonry,140.0,161.0,21.0,9.0,2.0,87.0,0.0
+R00873,BIP-146,Almaty,Other,Business,15.0,150.0,2023-09-11,4,Networks & utilities,85.0,101.0,16.0,2.0,10.0,87.0,0.0
+R00874,BIP-146,Almaty,Other,Business,15.0,150.0,2023-12-05,5,Facade & finishing,145.0,162.0,17.0,2.0,1.0,87.0,0.0
+R00875,BIP-146,Almaty,Other,Business,15.0,150.0,2024-04-28,6,Acceptance,30.0,43.0,13.0,2.0,7.0,87.0,0.0
+R00876,BIP-147,Karaganda,Other,Economy,19.0,133.0,2023-07-18,1,Foundation,98.0,108.0,10.0,3.0,1.0,141.0,0.0
+R00877,BIP-147,Karaganda,Other,Economy,19.0,133.0,2023-10-24,2,Frame,228.0,243.0,15.0,,1.0,141.0,0.0
+R00878,BIP-147,Karaganda,Other,Economy,19.0,133.0,2024-06-08,3,Walls & masonry,172.0,221.0,49.0,38.0,2.0,141.0,0.0
+R00879,BIP-147,Karaganda,Other,Economy,19.0,133.0,2024-11-27,4,Networks & utilities,89.0,111.0,22.0,0.0,12.0,141.0,0.0
+R00880,BIP-147,Karaganda,Other,Economy,19.0,133.0,2025-02-24,5,Facade & finishing,157.0,180.0,23.0,1.0,0.0,141.0,0.0
+R00881,BIP-147,Karaganda,Other,Economy,19.0,133.0,2025-07-31,6,Acceptance,30.0,52.0,22.0,1.0,,141.0,0.0
+R00882,BIP-148,Astana,Other,Economy,13.0,117.0,2023-04-15,1,Foundation,86.0,86.0,0.0,2.0,0.0,6.0,0.0
+R00883,BIP-148,Astana,Other,Economy,13.0,117.0,2023-07-10,2,Frame,156.0,152.0,-4.0,0.0,0.0,6.0,0.0
+R00884,BIP-148,Astana,Other,Economy,13.0,117.0,2023-12-13,3,Walls & masonry,124.0,120.0,-4.0,2.0,0.0,6.0,0.0
+R00885,BIP-148,Astana,Other,Economy,13.0,117.0,2024-04-15,4,Networks & utilities,83.0,95.0,12.0,0.0,7.0,6.0,0.0
+R00886,BIP-148,Astana,Other,Economy,13.0,117.0,2024-07-07,5,Facade & finishing,139.0,147.0,8.0,3.0,2.0,6.0,0.0
+R00887,BIP-148,Astana,Other,Economy,13.0,117.0,2024-11-23,6,Acceptance,30.0,24.0,-6.0,0.0,1.0,6.0,0.0
+R00888,BIP-149,Almaty,Other,Comfort,22.0,198.0,2023-05-23,1,Foundation,104.0,95.0,-9.0,2.0,1.0,-8.0,0.0
+R00889,BIP-149,Almaty,Other,Comfort,22.0,198.0,2023-09-04,2,Frame,264.0,264.0,0.0,1.0,0.0,-8.0,0.0
+R00890,BIP-149,Almaty,Other,Comfort,22.0,198.0,2024-05-25,3,Walls & masonry,196.0,195.0,-1.0,3.0,2.0,-8.0,0.0
+R00891,BIP-149,Almaty,Other,Comfort,22.0,198.0,2024-12-07,4,Networks & utilities,92.0,93.0,1.0,1.0,0.0,-8.0,0.0
+R00892,BIP-149,Almaty,Other,Comfort,22.0,198.0,2025-03-09,5,Facade & finishing,166.0,163.0,-3.0,1.0,1.0,-8.0,0.0
+R00893,BIP-149,Almaty,Other,Comfort,22.0,198.0,2025-08-22,6,Acceptance,30.0,34.0,4.0,3.0,2.0,-8.0,0.0
+R00894,BIP-150,Astana,Other,Comfort,21.0,210.0,2023-09-04,1,Foundation,102.0,107.0,5.0,1.0,1.0,110.0,0.0
+R00895,BIP-150,Astana,Other,Comfort,21.0,210.0,2023-12-15,2,Frame,252.0,265.0,13.0,9.0,0.0,110.0,0.0
+R00896,BIP-150,Astana,Other,Comfort,21.0,210.0,2024-08-23,3,Walls & masonry,188.0,240.0,52.0,39.0,2.0,110.0,0.0
+R00897,BIP-150,Astana,Other,Comfort,21.0,210.0,2025-02-27,4,Networks & utilities,91.0,113.0,22.0,1.0,7.0,110.0,0.0
+R00898,BIP-150,Astana,Other,Comfort,21.0,210.0,2025-05-29,5,Facade & finishing,163.0,170.0,7.0,3.0,0.0,110.0,0.0
+R00899,BIP-150,Astana,Other,Comfort,21.0,210.0,2025-11-08,6,Acceptance,30.0,41.0,11.0,,4.0,110.0,0.0
+R00900,BIP-151,Karaganda,Other,Comfort,21.0,210.0,2023-11-10,1,Foundation,102.0,101.0,-1.0,1.0,1.0,16.0,0.0
+R00901,BIP-151,Karaganda,Other,Comfort,21.0,210.0,2024-02-20,2,Frame,252.0,254.0,2.0,1.0,0.0,16.0,0.0
+R00902,BIP-151,Karaganda,Other,Comfort,21.0,210.0,2024-10-29,3,Walls & masonry,188.0,191.0,3.0,2.0,0.0,16.0,0.0
+R00903,BIP-151,Karaganda,Other,Comfort,21.0,210.0,2025-05-05,4,Networks & utilities,91.0,101.0,10.0,3.0,6.0,16.0,0.0
+R00904,BIP-151,Karaganda,Other,Comfort,21.0,210.0,2025-08-04,5,Facade & finishing,163.0,164.0,1.0,2.0,2.0,16.0,0.0
+R00905,BIP-151,Karaganda,Other,Comfort,21.0,210.0,2026-01-14,6,Acceptance,30.0,31.0,1.0,3.0,0.0,16.0,0.0
+R00906,BIP-152,Shymkent,Other,Economy,14.0,126.0,2023-02-22,1,Foundation,88.0,96.0,8.0,2.0,1.0,104.0,0.0
+R00907,BIP-152,Shymkent,Other,Economy,14.0,126.0,2023-05-21,2,Frame,168.0,181.0,13.0,6.0,1.0,104.0,0.0
+R00908,BIP-152,Shymkent,Other,Economy,14.0,126.0,2023-11-05,3,Walls & masonry,132.0,170.0,38.0,16.0,2.0,104.0,0.0
+R00909,BIP-152,Shymkent,Other,Economy,14.0,126.0,2024-03-16,4,Networks & utilities,84.0,105.0,21.0,0.0,14.0,104.0,0.0
+R00910,BIP-152,Shymkent,Other,Economy,14.0,126.0,2024-06-08,5,Facade & finishing,142.0,160.0,18.0,3.0,1.0,104.0,0.0
+R00911,BIP-152,Shymkent,Other,Economy,14.0,126.0,2024-10-28,6,Acceptance,30.0,36.0,6.0,2.0,4.0,104.0,0.0
+R00912,BIP-153,Shymkent,Other,Economy,20.0,120.0,2022-11-06,1,Foundation,100.0,113.0,13.0,1.0,0.0,71.0,0.0
+R00913,BIP-153,Shymkent,Other,Economy,20.0,120.0,2023-02-14,2,Frame,240.0,247.0,7.0,3.0,1.0,71.0,0.0
+R00914,BIP-153,Shymkent,Other,Economy,20.0,120.0,2023-10-12,3,Walls & masonry,180.0,187.0,7.0,4.0,1.0,71.0,0.0
+R00915,BIP-153,Shymkent,Other,Economy,20.0,120.0,2024-04-09,4,Networks & utilities,90.0,107.0,17.0,0.0,7.0,71.0,0.0
+R00916,BIP-153,Shymkent,Other,Economy,20.0,120.0,2024-07-08,5,Facade & finishing,160.0,178.0,18.0,0.0,0.0,71.0,0.0
+R00917,BIP-153,Shymkent,Other,Economy,20.0,120.0,2024-12-15,6,Acceptance,30.0,39.0,9.0,3.0,4.0,71.0,0.0
+R00918,BIP-154,Almaty,Other,Economy,9.0,54.0,2022-10-10,1,Foundation,78.0,86.0,8.0,1.0,2.0,30.0,0.0
+R00919,BIP-154,Almaty,Other,Economy,9.0,54.0,2022-12-27,2,Frame,108.0,106.0,-2.0,,2.0,30.0,0.0
+R00920,BIP-154,Almaty,Other,Economy,9.0,54.0,2023-04-14,3,Walls & masonry,92.0,92.0,0.0,3.0,0.0,30.0,0.0
+R00921,BIP-154,Almaty,Other,Economy,9.0,54.0,2023-07-15,4,Networks & utilities,79.0,87.0,8.0,0.0,5.0,30.0,0.0
+R00922,BIP-154,Almaty,Other,Economy,9.0,54.0,2023-10-02,5,Facade & finishing,127.0,140.0,13.0,3.0,0.0,30.0,0.0
+R00923,BIP-154,Almaty,Other,Economy,9.0,54.0,2024-02-06,6,Acceptance,30.0,33.0,3.0,2.0,2.0,30.0,0.0
+R00924,BIP-155,Almaty,Other,Comfort,15.0,90.0,2022-09-22,1,Foundation,90.0,91.0,1.0,2.0,0.0,68.0,0.0
+R00925,BIP-155,Almaty,Other,Comfort,15.0,90.0,2022-12-21,2,Frame,180.0,193.0,13.0,10.0,1.0,68.0,0.0
+R00926,BIP-155,Almaty,Other,Comfort,15.0,90.0,2023-06-19,3,Walls & masonry,140.0,158.0,18.0,14.0,,68.0,0.0
+R00927,BIP-155,Almaty,Other,Comfort,15.0,90.0,2023-11-06,4,Networks & utilities,85.0,108.0,23.0,2.0,11.0,68.0,0.0
+R00928,BIP-155,Almaty,Other,Comfort,15.0,90.0,2024-01-30,5,Facade & finishing,145.0,152.0,7.0,,0.0,68.0,0.0
+R00929,BIP-155,Almaty,Other,Comfort,15.0,90.0,2024-06-23,6,Acceptance,30.0,36.0,6.0,1.0,4.0,68.0,0.0
+R00930,BIP-156,Astana,Other,Comfort,12.0,120.0,2023-05-09,1,Foundation,84.0,89.0,5.0,3.0,1.0,64.0,0.0
+R00931,BIP-156,Astana,Other,Comfort,12.0,120.0,2023-08-01,2,Frame,144.0,161.0,17.0,11.0,2.0,64.0,0.0
+R00932,BIP-156,Astana,Other,Comfort,12.0,120.0,2023-12-23,3,Walls & masonry,116.0,129.0,13.0,9.0,0.0,64.0,0.0
+R00933,BIP-156,Astana,Other,Comfort,12.0,120.0,2024-04-17,4,Networks & utilities,82.0,86.0,4.0,3.0,2.0,64.0,0.0
+R00934,BIP-156,Astana,Other,Comfort,12.0,120.0,2024-07-08,5,Facade & finishing,136.0,166.0,30.0,3.0,2.0,64.0,0.0
+R00935,BIP-156,Astana,Other,Comfort,12.0,120.0,2024-11-21,6,Acceptance,30.0,25.0,-5.0,3.0,1.0,64.0,0.0
+R00936,BIP-157,Shymkent,Other,Economy,24.0,168.0,2023-10-08,1,Foundation,108.0,109.0,1.0,3.0,0.0,138.0,0.0
+R00937,BIP-157,Shymkent,Other,Economy,24.0,168.0,2024-01-24,2,Frame,288.0,307.0,19.0,8.0,1.0,138.0,0.0
+R00938,BIP-157,Shymkent,Other,Economy,24.0,168.0,2024-11-07,3,Walls & masonry,212.0,252.0,40.0,32.0,2.0,138.0,0.0
+R00939,BIP-157,Shymkent,Other,Economy,24.0,168.0,2025-06-07,4,Networks & utilities,94.0,111.0,17.0,0.0,8.0,138.0,0.0
+R00940,BIP-157,Shymkent,Other,Economy,24.0,168.0,2025-09-09,5,Facade & finishing,172.0,197.0,25.0,1.0,0.0,138.0,0.0
+R00941,BIP-157,Shymkent,Other,Economy,24.0,168.0,2026-02-28,6,Acceptance,30.0,66.0,36.0,1.0,18.0,138.0,0.0
+R00942,BIP-158,Astana,Other,Comfort,16.0,112.0,2022-10-31,1,Foundation,92.0,143.0,51.0,0.0,1.0,778.0,1.0
+R00943,BIP-158,Astana,Other,Comfort,16.0,112.0,2023-01-31,2,Frame,192.0,329.0,137.0,84.0,1.0,778.0,1.0
+R00944,BIP-158,Astana,Other,Comfort,16.0,112.0,2023-08-11,3,Walls & masonry,148.0,417.0,269.0,140.0,2.0,778.0,1.0
+R00945,BIP-158,Astana,Other,Comfort,16.0,112.0,2024-01-06,4,Networks & utilities,86.0,253.0,167.0,2.0,86.0,778.0,1.0
+R00946,BIP-158,Astana,Other,Comfort,16.0,112.0,2024-04-01,5,Facade & finishing,148.0,263.0,115.0,3.0,0.0,778.0,1.0
+R00947,BIP-158,Astana,Other,Comfort,16.0,112.0,2024-08-27,6,Acceptance,30.0,69.0,39.0,3.0,14.0,778.0,1.0
+R00948,BIP-159,Astana,Other,Economy,14.0,98.0,2023-10-06,1,Foundation,88.0,97.0,9.0,2.0,2.0,11.0,0.0
+R00949,BIP-159,Astana,Other,Economy,14.0,98.0,2024-01-02,2,Frame,168.0,175.0,7.0,5.0,2.0,11.0,0.0
+R00950,BIP-159,Astana,Other,Economy,14.0,98.0,2024-06-18,3,Walls & masonry,132.0,134.0,2.0,1.0,1.0,11.0,0.0
+R00951,BIP-159,Astana,Other,Economy,14.0,98.0,2024-10-28,4,Networks & utilities,84.0,76.0,-8.0,3.0,1.0,11.0,0.0
+R00952,BIP-159,Astana,Other,Economy,14.0,98.0,2025-01-20,5,Facade & finishing,142.0,148.0,6.0,2.0,0.0,11.0,0.0
+R00953,BIP-159,Astana,Other,Economy,14.0,98.0,2025-06-11,6,Acceptance,30.0,25.0,-5.0,0.0,0.0,11.0,0.0
+R00954,BIP-160,Astana,Other,Business,10.0,90.0,2023-11-15,1,Foundation,80.0,82.0,2.0,3.0,2.0,237.0,1.0
+R00955,BIP-160,Astana,Other,Business,10.0,90.0,2024-02-03,2,Frame,120.0,163.0,43.0,20.0,2.0,237.0,1.0
+R00956,BIP-160,Astana,Other,Business,10.0,90.0,2024-06-02,3,Walls & masonry,100.0,200.0,100.0,76.0,2.0,237.0,1.0
+R00957,BIP-160,Astana,Other,Business,10.0,90.0,2024-09-10,4,Networks & utilities,80.0,122.0,42.0,2.0,20.0,237.0,1.0
+R00958,BIP-160,Astana,Other,Business,10.0,90.0,2024-11-29,5,Facade & finishing,130.0,164.0,34.0,0.0,1.0,237.0,1.0
+R00959,BIP-160,Astana,Other,Business,10.0,90.0,2025-04-08,6,Acceptance,30.0,46.0,16.0,1.0,9.0,237.0,1.0
+R00960,BIP-161,Shymkent,Other,Comfort,19.0,133.0,2023-08-27,1,Foundation,98.0,98.0,0.0,2.0,1.0,7.0,0.0
+R00961,BIP-161,Shymkent,Other,Comfort,19.0,133.0,2023-12-03,2,Frame,228.0,233.0,5.0,3.0,2.0,7.0,0.0
+R00962,BIP-161,Shymkent,Other,Comfort,19.0,133.0,2024-07-18,3,Walls & masonry,172.0,172.0,0.0,0.0,0.0,7.0,0.0
+R00963,BIP-161,Shymkent,Other,Comfort,19.0,133.0,2025-01-06,4,Networks & utilities,89.0,93.0,4.0,3.0,3.0,7.0,0.0
+R00964,BIP-161,Shymkent,Other,Comfort,19.0,133.0,2025-04-05,5,Facade & finishing,157.0,148.0,-9.0,1.0,0.0,7.0,0.0
+R00965,BIP-161,Shymkent,Other,Comfort,19.0,133.0,2025-09-09,6,Acceptance,30.0,37.0,7.0,1.0,3.0,7.0,0.0
+R00966,BIP-162,Astana,Other,Comfort,18.0,126.0,2023-11-29,1,Foundation,96.0,108.0,12.0,0.0,1.0,136.0,0.0
+R00967,BIP-162,Astana,Other,Comfort,18.0,126.0,2024-03-04,2,Frame,216.0,235.0,19.0,12.0,2.0,136.0,0.0
+R00968,BIP-162,Astana,Other,Comfort,18.0,126.0,2024-10-06,3,Walls & masonry,164.0,186.0,22.0,12.0,0.0,136.0,0.0
+R00969,BIP-162,Astana,Other,Comfort,18.0,126.0,2025-03-19,4,Networks & utilities,88.0,122.0,34.0,0.0,13.0,136.0,0.0
+R00970,BIP-162,Astana,Other,Comfort,18.0,126.0,2025-06-15,5,Facade & finishing,154.0,179.0,25.0,3.0,1.0,136.0,0.0
+R00971,BIP-162,Astana,Other,Comfort,18.0,126.0,2025-11-16,6,Acceptance,30.0,54.0,24.0,2.0,16.0,136.0,0.0
+R00972,BIP-163,Almaty,Other,Comfort,19.0,152.0,2023-07-25,1,Foundation,98.0,105.0,7.0,0.0,2.0,73.0,0.0
+R00973,BIP-163,Almaty,Other,Comfort,19.0,152.0,2023-10-31,2,Frame,228.0,235.0,7.0,4.0,0.0,73.0,0.0
+R00974,BIP-163,Almaty,Other,Comfort,19.0,152.0,2024-06-15,3,Walls & masonry,172.0,191.0,19.0,8.0,0.0,73.0,0.0
+R00975,BIP-163,Almaty,Other,Comfort,19.0,152.0,2024-12-04,4,Networks & utilities,89.0,102.0,13.0,,7.0,73.0,0.0
+R00976,BIP-163,Almaty,Other,Comfort,19.0,152.0,2025-03-03,5,Facade & finishing,157.0,175.0,18.0,3.0,0.0,73.0,0.0
+R00977,BIP-163,Almaty,Other,Comfort,19.0,152.0,2025-08-07,6,Acceptance,30.0,39.0,9.0,0.0,4.0,73.0,0.0
+R00978,BIP-164,Aktau,West,Comfort,15.0,105.0,2023-11-30,1,Foundation,90.0,96.0,6.0,2.0,1.0,187.0,1.0
+R00979,BIP-164,Aktau,West,Comfort,15.0,105.0,2024-02-28,2,Frame,180.0,208.0,28.0,12.0,0.0,187.0,1.0
+R00980,BIP-164,Aktau,West,Comfort,15.0,105.0,2024-08-26,3,Walls & masonry,140.0,190.0,50.0,26.0,2.0,187.0,1.0
+R00981,BIP-164,Aktau,West,Comfort,15.0,105.0,2025-01-13,4,Networks & utilities,85.0,109.0,24.0,3.0,13.0,187.0,1.0
+R00982,BIP-164,Aktau,West,Comfort,15.0,105.0,2025-04-08,5,Facade & finishing,145.0,216.0,71.0,2.0,2.0,187.0,1.0
+R00983,BIP-164,Aktau,West,Comfort,15.0,105.0,2025-08-31,6,Acceptance,30.0,38.0,8.0,1.0,2.0,187.0,1.0
+R00984,BIP-165,Shymkent,Other,Comfort,17.0,153.0,2023-07-04,1,Foundation,94.0,100.0,6.0,1.0,2.0,8.0,0.0
+R00985,BIP-165,Shymkent,Other,Comfort,17.0,153.0,2023-10-06,2,Frame,204.0,213.0,9.0,5.0,2.0,8.0,0.0
+R00986,BIP-165,Shymkent,Other,Comfort,17.0,153.0,2024-04-27,3,Walls & masonry,156.0,147.0,-9.0,1.0,1.0,8.0,0.0
+R00987,BIP-165,Shymkent,Other,Comfort,17.0,153.0,2024-09-30,4,Networks & utilities,87.0,80.0,-7.0,3.0,0.0,8.0,0.0
+R00988,BIP-165,Shymkent,Other,Comfort,17.0,153.0,2024-12-26,5,Facade & finishing,151.0,150.0,-1.0,2.0,0.0,8.0,0.0
+R00989,BIP-165,Shymkent,Other,Comfort,17.0,153.0,2025-05-26,6,Acceptance,30.0,40.0,10.0,2.0,6.0,8.0,0.0
+R00990,BIP-166,Atyrau,West,Comfort,10.0,100.0,2023-05-14,1,Foundation,80.0,86.0,6.0,2.0,1.0,111.0,0.0
+R00991,BIP-166,Atyrau,West,Comfort,10.0,100.0,2023-08-02,2,Frame,120.0,128.0,8.0,5.0,0.0,111.0,0.0
+R00992,BIP-166,Atyrau,West,Comfort,10.0,100.0,2023-11-30,3,Walls & masonry,100.0,124.0,24.0,16.0,2.0,111.0,0.0
+R00993,BIP-166,Atyrau,West,Comfort,10.0,100.0,2024-03-09,4,Networks & utilities,80.0,108.0,28.0,1.0,10.0,111.0,0.0
+R00994,BIP-166,Atyrau,West,Comfort,10.0,100.0,2024-05-28,5,Facade & finishing,130.0,174.0,44.0,1.0,0.0,111.0,0.0
+R00995,BIP-166,Atyrau,West,Comfort,10.0,100.0,2024-10-05,6,Acceptance,30.0,31.0,1.0,,0.0,111.0,0.0
+R00996,BIP-167,Shymkent,Other,Comfort,10.0,100.0,2022-09-28,1,Foundation,80.0,81.0,1.0,1.0,0.0,65.0,0.0
+R00997,BIP-167,Shymkent,Other,Comfort,10.0,100.0,2022-12-17,2,Frame,120.0,129.0,9.0,5.0,2.0,65.0,0.0
+R00998,BIP-167,Shymkent,Other,Comfort,10.0,100.0,2023-04-16,3,Walls & masonry,100.0,126.0,26.0,12.0,0.0,65.0,0.0
+R00999,BIP-167,Shymkent,Other,Comfort,10.0,100.0,2023-07-25,4,Networks & utilities,80.0,89.0,9.0,0.0,5.0,65.0,0.0
+R01000,BIP-167,Shymkent,Other,Comfort,10.0,100.0,2023-10-13,5,Facade & finishing,130.0,139.0,9.0,1.0,0.0,65.0,0.0
+R01001,BIP-167,Shymkent,Other,Comfort,10.0,100.0,2024-02-20,6,Acceptance,30.0,41.0,11.0,2.0,7.0,65.0,0.0
+R01002,BIP-168,Astana,Other,Comfort,15.0,120.0,2023-05-25,1,Foundation,90.0,92.0,2.0,1.0,0.0,-4.0,0.0
+R01003,BIP-168,Astana,Other,Comfort,15.0,120.0,2023-08-23,2,Frame,180.0,184.0,4.0,2.0,1.0,-4.0,0.0
+R01004,BIP-168,Astana,Other,Comfort,15.0,120.0,2024-02-19,3,Walls & masonry,140.0,130.0,-10.0,0.0,0.0,-4.0,0.0
+R01005,BIP-168,Astana,Other,Comfort,15.0,120.0,2024-07-08,4,Networks & utilities,85.0,93.0,8.0,3.0,3.0,-4.0,0.0
+R01006,BIP-168,Astana,Other,Comfort,15.0,120.0,2024-10-01,5,Facade & finishing,145.0,141.0,-4.0,0.0,1.0,-4.0,0.0
+R01007,BIP-168,Astana,Other,Comfort,15.0,120.0,2025-02-23,6,Acceptance,30.0,26.0,-4.0,2.0,2.0,-4.0,0.0
+R01008,BIP-169,Atyrau,West,Business,16.0,160.0,2022-07-24,1,Foundation,92.0,108.0,16.0,2.0,2.0,514.0,1.0
+R01009,BIP-169,Atyrau,West,Business,16.0,160.0,2022-10-24,2,Frame,192.0,257.0,65.0,,0.0,514.0,1.0
+R01010,BIP-169,Atyrau,West,Business,16.0,160.0,2023-05-04,3,Walls & masonry,148.0,393.0,245.0,99.0,0.0,514.0,1.0
+R01011,BIP-169,Atyrau,West,Business,16.0,160.0,2023-09-29,4,Networks & utilities,86.0,203.0,117.0,1.0,52.0,514.0,1.0
+R01012,BIP-169,Atyrau,West,Business,16.0,160.0,2023-12-24,5,Facade & finishing,148.0,211.0,63.0,2.0,0.0,514.0,1.0
+R01013,BIP-169,Atyrau,West,Business,16.0,160.0,2024-05-20,6,Acceptance,30.0,38.0,8.0,2.0,5.0,514.0,1.0
+R01014,BIP-170,Astana,Other,Business,15.0,150.0,2023-07-21,1,Foundation,90.0,84.0,-6.0,0.0,2.0,-7.0,0.0
+R01015,BIP-170,Astana,Other,Business,15.0,150.0,2023-10-19,2,Frame,180.0,172.0,-8.0,0.0,1.0,-7.0,0.0
+R01016,BIP-170,Astana,Other,Business,15.0,150.0,2024-04-16,3,Walls & masonry,140.0,150.0,10.0,6.0,2.0,-7.0,0.0
+R01017,BIP-170,Astana,Other,Business,15.0,150.0,2024-09-03,4,Networks & utilities,85.0,84.0,-1.0,1.0,0.0,-7.0,0.0
+R01018,BIP-170,Astana,Other,Business,15.0,150.0,2024-11-27,5,Facade & finishing,145.0,147.0,2.0,3.0,0.0,-7.0,0.0
+R01019,BIP-170,Astana,Other,Business,15.0,150.0,2025-04-21,6,Acceptance,30.0,26.0,-4.0,2.0,0.0,-7.0,0.0
+R01020,BIP-171,Astana,Other,Comfort,10.0,80.0,2023-03-05,1,Foundation,80.0,82.0,2.0,3.0,1.0,155.0,1.0
+R01021,BIP-171,Astana,Other,Comfort,10.0,80.0,2023-05-24,2,Frame,120.0,128.0,8.0,3.0,2.0,155.0,1.0
+R01022,BIP-171,Astana,Other,Comfort,10.0,80.0,2023-09-21,3,Walls & masonry,100.0,151.0,51.0,26.0,2.0,155.0,1.0
+R01023,BIP-171,Astana,Other,Comfort,10.0,80.0,2023-12-30,4,Networks & utilities,80.0,126.0,46.0,3.0,18.0,155.0,1.0
+R01024,BIP-171,Astana,Other,Comfort,10.0,80.0,2024-03-19,5,Facade & finishing,130.0,147.0,17.0,1.0,2.0,155.0,1.0
+R01025,BIP-171,Astana,Other,Comfort,10.0,80.0,2024-07-27,6,Acceptance,30.0,61.0,31.0,1.0,19.0,155.0,1.0
+R01026,BIP-172,Almaty,Other,Business,13.0,104.0,2024-01-05,1,Foundation,86.0,101.0,15.0,3.0,0.0,20.0,0.0
+R01027,BIP-172,Almaty,Other,Business,13.0,104.0,2024-03-31,2,Frame,156.0,154.0,-2.0,3.0,1.0,20.0,0.0
+R01028,BIP-172,Almaty,Other,Business,13.0,104.0,2024-09-03,3,Walls & masonry,124.0,138.0,14.0,8.0,1.0,20.0,0.0
+R01029,BIP-172,Almaty,Other,Business,13.0,104.0,2025-01-05,4,Networks & utilities,83.0,78.0,-5.0,2.0,2.0,20.0,0.0
+R01030,BIP-172,Almaty,Other,Business,13.0,104.0,2025-03-29,5,Facade & finishing,139.0,138.0,-1.0,1.0,2.0,20.0,0.0
+R01031,BIP-172,Almaty,Other,Business,13.0,104.0,2025-08-15,6,Acceptance,30.0,29.0,-1.0,3.0,0.0,20.0,0.0
+R01032,BIP-173,Shymkent,Other,Comfort,16.0,160.0,2023-09-29,1,Foundation,92.0,121.0,29.0,3.0,1.0,217.0,1.0
+R01033,BIP-173,Shymkent,Other,Comfort,16.0,160.0,2023-12-30,2,Frame,192.0,215.0,23.0,16.0,2.0,217.0,1.0
+R01034,BIP-173,Shymkent,Other,Comfort,16.0,160.0,2024-07-09,3,Walls & masonry,148.0,232.0,84.0,43.0,1.0,217.0,1.0
+R01035,BIP-173,Shymkent,Other,Comfort,16.0,160.0,2024-12-04,4,Networks & utilities,86.0,113.0,27.0,3.0,17.0,217.0,1.0
+R01036,BIP-173,Shymkent,Other,Comfort,16.0,160.0,2025-02-28,5,Facade & finishing,148.0,187.0,39.0,2.0,0.0,217.0,1.0
+R01037,BIP-173,Shymkent,Other,Comfort,16.0,160.0,2025-07-26,6,Acceptance,30.0,45.0,15.0,2.0,10.0,217.0,1.0
+R01038,BIP-174,Aktobe,West,Business,21.0,210.0,2023-07-03,1,Foundation,102.0,101.0,-1.0,3.0,0.0,9.0,0.0
+R01039,BIP-174,Aktobe,West,Business,21.0,210.0,2023-10-13,2,Frame,252.0,264.0,12.0,7.0,2.0,9.0,0.0
+R01040,BIP-174,Aktobe,West,Business,21.0,210.0,2024-06-21,3,Walls & masonry,188.0,181.0,-7.0,0.0,2.0,9.0,0.0
+R01041,BIP-174,Aktobe,West,Business,21.0,210.0,2024-12-26,4,Networks & utilities,91.0,95.0,4.0,1.0,2.0,9.0,0.0
+R01042,BIP-174,Aktobe,West,Business,21.0,210.0,2025-03-27,5,Facade & finishing,163.0,165.0,2.0,0.0,1.0,9.0,0.0
+R01043,BIP-174,Aktobe,West,Business,21.0,210.0,2025-09-06,6,Acceptance,30.0,29.0,-1.0,1.0,0.0,9.0,0.0
+R01044,BIP-175,Astana,Other,Business,15.0,120.0,2023-05-05,1,Foundation,90.0,111.0,21.0,1.0,2.0,168.0,1.0
+R01045,BIP-175,Astana,Other,Business,15.0,120.0,2023-08-03,2,Frame,180.0,209.0,29.0,12.0,2.0,168.0,1.0
+R01046,BIP-175,Astana,Other,Business,15.0,120.0,2024-01-30,3,Walls & masonry,140.0,190.0,50.0,33.0,1.0,168.0,1.0
+R01047,BIP-175,Astana,Other,Business,15.0,120.0,2024-06-18,4,Networks & utilities,85.0,108.0,23.0,3.0,14.0,168.0,1.0
+R01048,BIP-175,Astana,Other,Business,15.0,120.0,2024-09-11,5,Facade & finishing,145.0,185.0,40.0,3.0,0.0,168.0,1.0
+R01049,BIP-175,Astana,Other,Business,15.0,120.0,2025-02-03,6,Acceptance,30.0,35.0,5.0,1.0,2.0,168.0,1.0
+R01050,BIP-176,Astana,Other,Comfort,14.0,112.0,2023-03-23,1,Foundation,88.0,97.0,9.0,2.0,2.0,117.0,0.0
+R01051,BIP-176,Astana,Other,Comfort,14.0,112.0,2023-06-19,2,Frame,168.0,188.0,20.0,13.0,2.0,117.0,0.0
+R01052,BIP-176,Astana,Other,Comfort,14.0,112.0,2023-12-04,3,Walls & masonry,132.0,173.0,41.0,23.0,0.0,117.0,0.0
+R01053,BIP-176,Astana,Other,Comfort,14.0,112.0,2024-04-14,4,Networks & utilities,84.0,93.0,9.0,0.0,5.0,117.0,0.0
+R01054,BIP-176,Astana,Other,Comfort,14.0,112.0,2024-07-07,5,Facade & finishing,142.0,157.0,15.0,1.0,2.0,117.0,0.0
+R01055,BIP-176,Astana,Other,Comfort,14.0,112.0,2024-11-26,6,Acceptance,30.0,53.0,23.0,1.0,11.0,117.0,0.0
+R01056,BIP-177,Shymkent,Other,Economy,14.0,126.0,2023-02-23,1,Foundation,88.0,95.0,7.0,1.0,2.0,33.0,0.0
+R01057,BIP-177,Shymkent,Other,Economy,14.0,126.0,2023-05-22,2,Frame,168.0,171.0,3.0,2.0,1.0,33.0,0.0
+R01058,BIP-177,Shymkent,Other,Economy,14.0,126.0,2023-11-06,3,Walls & masonry,132.0,145.0,13.0,7.0,0.0,33.0,0.0
+R01059,BIP-177,Shymkent,Other,Economy,14.0,126.0,2024-03-17,4,Networks & utilities,84.0,90.0,6.0,1.0,3.0,33.0,0.0
+R01060,BIP-177,Shymkent,Other,Economy,14.0,126.0,2024-06-09,5,Facade & finishing,142.0,141.0,-1.0,3.0,1.0,33.0,0.0
+R01061,BIP-177,Shymkent,Other,Economy,14.0,126.0,2024-10-29,6,Acceptance,30.0,35.0,5.0,2.0,3.0,33.0,0.0
+R01062,BIP-178,Almaty,Other,Comfort,11.0,88.0,2023-09-14,1,Foundation,82.0,87.0,5.0,0.0,0.0,23.0,0.0
+R01063,BIP-178,Almaty,Other,Comfort,11.0,88.0,2023-12-05,2,Frame,132.0,138.0,6.0,4.0,1.0,23.0,0.0
+R01064,BIP-178,Almaty,Other,Comfort,11.0,88.0,2024-04-15,3,Walls & masonry,108.0,111.0,3.0,2.0,2.0,23.0,0.0
+R01065,BIP-178,Almaty,Other,Comfort,11.0,88.0,2024-08-01,4,Networks & utilities,81.0,84.0,3.0,2.0,1.0,23.0,0.0
+R01066,BIP-178,Almaty,Other,Comfort,11.0,88.0,2024-10-21,5,Facade & finishing,133.0,138.0,5.0,3.0,0.0,23.0,0.0
+R01067,BIP-178,Almaty,Other,Comfort,11.0,88.0,2025-03-03,6,Acceptance,30.0,31.0,1.0,0.0,1.0,23.0,0.0
+R01068,BIP-179,Astana,Other,Comfort,11.0,88.0,2023-02-14,1,Foundation,82.0,83.0,1.0,2.0,1.0,75.0,0.0
+R01069,BIP-179,Astana,Other,Comfort,11.0,88.0,2023-05-07,2,Frame,132.0,155.0,23.0,15.0,0.0,75.0,0.0
+R01070,BIP-179,Astana,Other,Comfort,11.0,88.0,2023-09-16,3,Walls & masonry,108.0,133.0,25.0,18.0,1.0,75.0,0.0
+R01071,BIP-179,Astana,Other,Comfort,11.0,88.0,2024-01-02,4,Networks & utilities,81.0,93.0,12.0,1.0,6.0,75.0,0.0
+R01072,BIP-179,Astana,Other,Comfort,11.0,88.0,2024-03-23,5,Facade & finishing,133.0,141.0,8.0,3.0,1.0,75.0,0.0
+R01073,BIP-179,Astana,Other,Comfort,11.0,88.0,2024-08-03,6,Acceptance,30.0,36.0,6.0,0.0,2.0,75.0,0.0
+R01074,BIP-180,Atyrau,West,Economy,15.0,120.0,2023-06-28,1,Foundation,90.0,86.0,-4.0,0.0,0.0,,
+R01075,BIP-180,Atyrau,West,Economy,15.0,120.0,2023-09-26,2,Frame,180.0,195.0,15.0,,2.0,,
+R01076,BIP-180,Atyrau,West,Economy,15.0,120.0,2024-03-24,3,Walls & masonry,140.0,175.0,35.0,20.0,0.0,,
+R01077,BIP-180,Atyrau,West,Economy,15.0,120.0,2024-08-11,4,Networks & utilities,85.0,114.0,29.0,2.0,17.0,,
+R01078,BIP-180,Atyrau,West,Economy,15.0,120.0,2024-11-04,5,Facade & finishing,145.0,168.0,23.0,0.0,1.0,,
+R01079,BIP-180,Atyrau,West,Economy,15.0,120.0,2025-03-29,6,Acceptance,30.0,,,3.0,4.0,,
+R01080,BIP-181,Almaty,Other,Business,15.0,135.0,2023-12-14,1,Foundation,90.0,97.0,7.0,1.0,1.0,64.0,0.0
+R01081,BIP-181,Almaty,Other,Business,15.0,135.0,2024-03-13,2,Frame,180.0,184.0,4.0,3.0,0.0,64.0,0.0
+R01082,BIP-181,Almaty,Other,Business,15.0,135.0,2024-09-09,3,Walls & masonry,140.0,153.0,13.0,6.0,2.0,64.0,0.0
+R01083,BIP-181,Almaty,Other,Business,15.0,135.0,2025-01-27,4,Networks & utilities,85.0,103.0,18.0,1.0,9.0,64.0,0.0
+R01084,BIP-181,Almaty,Other,Business,15.0,135.0,2025-04-22,5,Facade & finishing,145.0,158.0,13.0,3.0,2.0,64.0,0.0
+R01085,BIP-181,Almaty,Other,Business,15.0,135.0,2025-09-14,6,Acceptance,30.0,39.0,9.0,0.0,4.0,64.0,0.0
+R01086,BIP-182,Almaty,Other,Comfort,12.0,120.0,2024-01-09,1,Foundation,84.0,98.0,14.0,0.0,2.0,173.0,1.0
+R01087,BIP-182,Almaty,Other,Comfort,12.0,120.0,2024-04-02,2,Frame,144.0,171.0,27.0,16.0,2.0,173.0,1.0
+R01088,BIP-182,Almaty,Other,Comfort,12.0,120.0,2024-08-24,3,Walls & masonry,116.0,166.0,50.0,25.0,1.0,173.0,1.0
+R01089,BIP-182,Almaty,Other,Comfort,12.0,120.0,2024-12-18,4,Networks & utilities,82.0,114.0,32.0,1.0,12.0,173.0,1.0
+R01090,BIP-182,Almaty,Other,Comfort,12.0,120.0,2025-03-10,5,Facade & finishing,136.0,168.0,32.0,2.0,0.0,173.0,1.0
+R01091,BIP-182,Almaty,Other,Comfort,12.0,120.0,2025-07-24,6,Acceptance,30.0,48.0,18.0,1.0,7.0,173.0,1.0
+R01092,BIP-183,Almaty,Other,Comfort,14.0,98.0,2022-07-30,1,Foundation,88.0,85.0,-3.0,3.0,2.0,-32.0,0.0
+R01093,BIP-183,Almaty,Other,Comfort,14.0,98.0,2022-10-26,2,Frame,168.0,161.0,-7.0,0.0,0.0,-32.0,0.0
+R01094,BIP-183,Almaty,Other,Comfort,14.0,98.0,2023-04-12,3,Walls & masonry,132.0,128.0,-4.0,0.0,2.0,-32.0,0.0
+R01095,BIP-183,Almaty,Other,Comfort,14.0,98.0,2023-08-22,4,Networks & utilities,84.0,79.0,-5.0,1.0,0.0,-32.0,0.0
+R01096,BIP-183,Almaty,Other,Comfort,14.0,98.0,2023-11-14,5,Facade & finishing,142.0,138.0,-4.0,3.0,2.0,-32.0,0.0
+R01097,BIP-183,Almaty,Other,Comfort,14.0,98.0,2024-04-04,6,Acceptance,30.0,21.0,-9.0,1.0,2.0,-32.0,0.0
+R01098,BIP-184,Astana,Other,Economy,20.0,180.0,2023-12-17,1,Foundation,100.0,109.0,9.0,0.0,1.0,145.0,0.0
+R01099,BIP-184,Astana,Other,Economy,20.0,180.0,2024-03-26,2,Frame,240.0,261.0,21.0,9.0,2.0,145.0,0.0
+R01100,BIP-184,Astana,Other,Economy,20.0,180.0,2024-11-21,3,Walls & masonry,180.0,223.0,43.0,18.0,1.0,145.0,0.0
+R01101,BIP-184,Astana,Other,Economy,20.0,180.0,2025-05-20,4,Networks & utilities,90.0,118.0,28.0,2.0,19.0,145.0,0.0
+R01102,BIP-184,Astana,Other,Economy,20.0,180.0,2025-08-18,5,Facade & finishing,160.0,198.0,38.0,3.0,2.0,145.0,0.0
+R01103,BIP-184,Astana,Other,Economy,20.0,180.0,2026-01-25,6,Acceptance,30.0,36.0,6.0,3.0,3.0,145.0,0.0
+R01104,BIP-185,Shymkent,Other,Comfort,13.0,91.0,2023-11-16,1,Foundation,86.0,91.0,5.0,1.0,1.0,38.0,0.0
+R01105,BIP-185,Shymkent,Other,Comfort,13.0,91.0,2024-02-10,2,Frame,156.0,161.0,5.0,4.0,1.0,38.0,0.0
+R01106,BIP-185,Shymkent,Other,Comfort,13.0,91.0,2024-07-15,3,Walls & masonry,124.0,141.0,17.0,11.0,2.0,38.0,0.0
+R01107,BIP-185,Shymkent,Other,Comfort,13.0,91.0,2024-11-16,4,Networks & utilities,83.0,92.0,9.0,1.0,3.0,38.0,0.0
+R01108,BIP-185,Shymkent,Other,Comfort,13.0,91.0,2025-02-07,5,Facade & finishing,139.0,142.0,3.0,3.0,1.0,38.0,0.0
+R01109,BIP-185,Shymkent,Other,Comfort,13.0,91.0,2025-06-26,6,Acceptance,30.0,29.0,-1.0,1.0,1.0,38.0,0.0
+R01110,BIP-186,Almaty,Other,Comfort,13.0,104.0,2024-01-24,1,Foundation,86.0,89.0,3.0,2.0,2.0,73.0,0.0
+R01111,BIP-186,Almaty,Other,Comfort,13.0,104.0,2024-04-19,2,Frame,156.0,172.0,16.0,7.0,1.0,73.0,0.0
+R01112,BIP-186,Almaty,Other,Comfort,13.0,104.0,2024-09-22,3,Walls & masonry,124.0,146.0,22.0,14.0,1.0,73.0,0.0
+R01113,BIP-186,Almaty,Other,Comfort,13.0,104.0,2025-01-24,4,Networks & utilities,83.0,97.0,14.0,3.0,5.0,73.0,0.0
+R01114,BIP-186,Almaty,Other,Comfort,13.0,104.0,2025-04-17,5,Facade & finishing,139.0,152.0,13.0,1.0,1.0,73.0,0.0
+R01115,BIP-186,Almaty,Other,Comfort,13.0,104.0,2025-09-03,6,Acceptance,30.0,35.0,5.0,0.0,2.0,73.0,0.0
+R01116,BIP-187,Almaty,Other,Economy,11.0,66.0,2023-12-09,1,Foundation,82.0,86.0,4.0,3.0,0.0,61.0,0.0
+R01117,BIP-187,Almaty,Other,Economy,11.0,66.0,2024-02-29,2,Frame,132.0,145.0,13.0,7.0,2.0,61.0,0.0
+R01118,BIP-187,Almaty,Other,Economy,11.0,66.0,2024-07-10,3,Walls & masonry,108.0,122.0,14.0,9.0,1.0,61.0,0.0
+R01119,BIP-187,Almaty,Other,Economy,11.0,66.0,2024-10-26,4,Networks & utilities,81.0,95.0,14.0,2.0,5.0,61.0,0.0
+R01120,BIP-187,Almaty,Other,Economy,11.0,66.0,2025-01-15,5,Facade & finishing,133.0,149.0,16.0,2.0,1.0,61.0,0.0
+R01121,BIP-187,Almaty,Other,Economy,11.0,66.0,2025-05-28,6,Acceptance,30.0,30.0,0.0,1.0,0.0,61.0,0.0
+R01122,BIP-188,Aktau,West,Comfort,14.0,112.0,2024-01-17,1,Foundation,88.0,83.0,-5.0,3.0,0.0,0.0,0.0
+R01123,BIP-188,Aktau,West,Comfort,14.0,112.0,2024-04-14,2,Frame,168.0,173.0,5.0,4.0,1.0,0.0,0.0
+R01124,BIP-188,Aktau,West,Comfort,14.0,112.0,2024-09-29,3,Walls & masonry,132.0,139.0,7.0,5.0,2.0,0.0,0.0
+R01125,BIP-188,Aktau,West,Comfort,14.0,112.0,2025-02-08,4,Networks & utilities,84.0,74.0,-10.0,2.0,2.0,0.0,0.0
+R01126,BIP-188,Aktau,West,Comfort,14.0,112.0,2025-05-03,5,Facade & finishing,142.0,138.0,-4.0,3.0,1.0,0.0,0.0
+R01127,BIP-188,Aktau,West,Comfort,14.0,112.0,2025-09-22,6,Acceptance,30.0,37.0,7.0,0.0,3.0,0.0,0.0
+R01128,BIP-189,Astana,Other,Economy,19.0,190.0,2023-06-04,1,Foundation,98.0,106.0,8.0,0.0,0.0,55.0,0.0
+R01129,BIP-189,Astana,Other,Economy,19.0,190.0,2023-09-10,2,Frame,228.0,231.0,3.0,2.0,1.0,55.0,0.0
+R01130,BIP-189,Astana,Other,Economy,19.0,190.0,2024-04-25,3,Walls & masonry,172.0,183.0,11.0,5.0,0.0,55.0,0.0
+R01131,BIP-189,Astana,Other,Economy,19.0,190.0,2024-10-14,4,Networks & utilities,89.0,104.0,15.0,1.0,5.0,55.0,0.0
+R01132,BIP-189,Astana,Other,Economy,19.0,190.0,2025-01-11,5,Facade & finishing,157.0,166.0,9.0,0.0,0.0,55.0,0.0
+R01133,BIP-189,Astana,Other,Economy,19.0,190.0,2025-06-17,6,Acceptance,30.0,39.0,9.0,1.0,5.0,55.0,0.0
+R01134,BIP-190,Aktobe,West,Comfort,14.0,98.0,2023-11-22,1,Foundation,88.0,89.0,1.0,3.0,1.0,-16.0,0.0
+R01135,BIP-190,Aktobe,West,Comfort,14.0,98.0,2024-02-18,2,Frame,168.0,168.0,0.0,2.0,1.0,-16.0,0.0
+R01136,BIP-190,Aktobe,West,Comfort,14.0,98.0,2024-08-04,3,Walls & masonry,132.0,134.0,2.0,1.0,0.0,-16.0,0.0
+R01137,BIP-190,Aktobe,West,Comfort,14.0,98.0,2024-12-14,4,Networks & utilities,84.0,85.0,1.0,0.0,1.0,-16.0,0.0
+R01138,BIP-190,Aktobe,West,Comfort,14.0,98.0,2025-03-08,5,Facade & finishing,142.0,132.0,-10.0,1.0,0.0,-16.0,0.0
+R01139,BIP-190,Aktobe,West,Comfort,14.0,98.0,2025-07-28,6,Acceptance,30.0,20.0,-10.0,3.0,0.0,-16.0,0.0
+R01140,BIP-191,Almaty,Other,Comfort,12.0,120.0,2022-09-07,1,Foundation,84.0,91.0,7.0,3.0,0.0,70.0,0.0
+R01141,BIP-191,Almaty,Other,Comfort,12.0,120.0,2022-11-30,2,Frame,144.0,153.0,9.0,5.0,2.0,70.0,0.0
+R01142,BIP-191,Almaty,Other,Comfort,12.0,120.0,2023-04-23,3,Walls & masonry,116.0,149.0,33.0,26.0,1.0,70.0,0.0
+R01143,BIP-191,Almaty,Other,Comfort,12.0,120.0,2023-08-17,4,Networks & utilities,82.0,90.0,8.0,1.0,,70.0,0.0
+R01144,BIP-191,Almaty,Other,Comfort,12.0,120.0,2023-11-07,5,Facade & finishing,136.0,143.0,7.0,1.0,0.0,70.0,0.0
+R01145,BIP-191,Almaty,Other,Comfort,12.0,120.0,2024-03-22,6,Acceptance,30.0,36.0,6.0,2.0,2.0,70.0,0.0
+R01146,BIP-192,Astana,Other,Comfort,18.0,180.0,2023-02-01,1,Foundation,96.0,95.0,-1.0,0.0,2.0,37.0,0.0
+R01147,BIP-192,Astana,Other,Comfort,18.0,180.0,2023-05-08,2,Frame,216.0,221.0,5.0,2.0,2.0,37.0,0.0
+R01148,BIP-192,Astana,Other,Comfort,18.0,180.0,2023-12-10,3,Walls & masonry,164.0,179.0,15.0,7.0,1.0,37.0,0.0
+R01149,BIP-192,Astana,Other,Comfort,18.0,180.0,2024-05-22,4,Networks & utilities,88.0,97.0,9.0,0.0,3.0,37.0,0.0
+R01150,BIP-192,Astana,Other,Comfort,18.0,180.0,2024-08-18,5,Facade & finishing,154.0,161.0,7.0,3.0,2.0,37.0,0.0
+R01151,BIP-192,Astana,Other,Comfort,18.0,180.0,2025-01-19,6,Acceptance,30.0,32.0,2.0,0.0,1.0,37.0,0.0
+R01152,BIP-193,Astana,Other,Comfort,15.0,120.0,2023-08-30,1,Foundation,90.0,94.0,4.0,0.0,2.0,-5.0,0.0
+R01153,BIP-193,Astana,Other,Comfort,15.0,120.0,2023-11-28,2,Frame,180.0,181.0,1.0,1.0,1.0,-5.0,0.0
+R01154,BIP-193,Astana,Other,Comfort,15.0,120.0,2024-05-26,3,Walls & masonry,140.0,139.0,-1.0,3.0,2.0,-5.0,0.0
+R01155,BIP-193,Astana,Other,Comfort,15.0,120.0,2024-10-13,4,Networks & utilities,85.0,83.0,-2.0,1.0,1.0,-5.0,0.0
+R01156,BIP-193,Astana,Other,Comfort,15.0,120.0,2025-01-06,5,Facade & finishing,145.0,141.0,-4.0,0.0,2.0,-5.0,0.0
+R01157,BIP-193,Astana,Other,Comfort,15.0,120.0,2025-05-31,6,Acceptance,30.0,27.0,-3.0,0.0,2.0,-5.0,0.0
+R01158,BIP-194,Astana,Other,Comfort,19.0,114.0,2023-07-04,1,Foundation,98.0,109.0,11.0,3.0,1.0,57.0,0.0
+R01159,BIP-194,Astana,Other,Comfort,19.0,114.0,2023-10-10,2,Frame,228.0,232.0,4.0,,0.0,57.0,0.0
+R01160,BIP-194,Astana,Other,Comfort,19.0,114.0,2024-05-25,3,Walls & masonry,172.0,183.0,11.0,7.0,2.0,57.0,0.0
+R01161,BIP-194,Astana,Other,Comfort,19.0,114.0,2024-11-13,4,Networks & utilities,89.0,100.0,11.0,3.0,7.0,57.0,0.0
+R01162,BIP-194,Astana,Other,Comfort,19.0,114.0,2025-02-10,5,Facade & finishing,157.0,166.0,9.0,1.0,1.0,57.0,0.0
+R01163,BIP-194,Astana,Other,Comfort,19.0,114.0,2025-07-17,6,Acceptance,30.0,41.0,11.0,2.0,4.0,57.0,0.0
+R01164,BIP-195,Atyrau,West,Economy,18.0,108.0,2022-09-03,1,Foundation,96.0,95.0,-1.0,1.0,2.0,-6.0,0.0
+R01165,BIP-195,Atyrau,West,Economy,18.0,108.0,2022-12-08,2,Frame,216.0,206.0,-10.0,3.0,1.0,-6.0,0.0
+R01166,BIP-195,Atyrau,West,Economy,18.0,108.0,2023-07-12,3,Walls & masonry,164.0,161.0,-3.0,3.0,2.0,-6.0,0.0
+R01167,BIP-195,Atyrau,West,Economy,18.0,108.0,2023-12-23,4,Networks & utilities,88.0,86.0,-2.0,0.0,1.0,-6.0,0.0
+R01168,BIP-195,Atyrau,West,Economy,18.0,108.0,2024-03-20,5,Facade & finishing,154.0,157.0,3.0,,2.0,-6.0,0.0
+R01169,BIP-195,Atyrau,West,Economy,18.0,108.0,2024-08-21,6,Acceptance,30.0,37.0,7.0,3.0,2.0,-6.0,0.0
+R01170,BIP-196,Almaty,Other,Comfort,18.0,108.0,2023-12-30,1,Foundation,96.0,123.0,27.0,2.0,2.0,233.0,1.0
+R01171,BIP-196,Almaty,Other,Comfort,18.0,108.0,2024-04-04,2,Frame,216.0,258.0,42.0,23.0,2.0,233.0,1.0
+R01172,BIP-196,Almaty,Other,Comfort,18.0,108.0,2024-11-06,3,Walls & masonry,164.0,202.0,38.0,23.0,2.0,233.0,1.0
+R01173,BIP-196,Almaty,Other,Comfort,18.0,108.0,2025-04-19,4,Networks & utilities,88.0,178.0,90.0,2.0,44.0,233.0,1.0
+R01174,BIP-196,Almaty,Other,Comfort,18.0,108.0,2025-07-16,5,Facade & finishing,154.0,179.0,25.0,1.0,1.0,233.0,1.0
+R01175,BIP-196,Almaty,Other,Comfort,18.0,108.0,2025-12-17,6,Acceptance,30.0,41.0,11.0,2.0,4.0,233.0,1.0
+R01176,BIP-197,Almaty,Other,Economy,10.0,100.0,2023-08-01,1,Foundation,80.0,86.0,6.0,1.0,1.0,53.0,0.0
+R01177,BIP-197,Almaty,Other,Economy,10.0,100.0,2023-10-20,2,Frame,120.0,129.0,9.0,6.0,1.0,53.0,0.0
+R01178,BIP-197,Almaty,Other,Economy,10.0,100.0,2024-02-17,3,Walls & masonry,100.0,114.0,14.0,11.0,1.0,53.0,0.0
+R01179,BIP-197,Almaty,Other,Economy,10.0,100.0,2024-05-27,4,Networks & utilities,80.0,97.0,17.0,1.0,7.0,53.0,0.0
+R01180,BIP-197,Almaty,Other,Economy,10.0,100.0,2024-08-15,5,Facade & finishing,130.0,137.0,7.0,2.0,2.0,53.0,0.0
+R01181,BIP-197,Almaty,Other,Economy,10.0,100.0,2024-12-23,6,Acceptance,30.0,30.0,0.0,0.0,0.0,53.0,0.0
+R01182,BIP-198,Shymkent,Other,Business,17.0,170.0,2023-10-31,1,Foundation,94.0,96.0,2.0,3.0,0.0,129.0,0.0
+R01183,BIP-198,Shymkent,Other,Business,17.0,170.0,2024-02-02,2,Frame,204.0,224.0,20.0,10.0,2.0,129.0,0.0
+R01184,BIP-198,Shymkent,Other,Business,17.0,170.0,2024-08-24,3,Walls & masonry,156.0,217.0,61.0,43.0,2.0,129.0,0.0
+R01185,BIP-198,Shymkent,Other,Business,17.0,170.0,2025-01-27,4,Networks & utilities,87.0,121.0,34.0,1.0,11.0,129.0,0.0
+R01186,BIP-198,Shymkent,Other,Business,17.0,170.0,2025-04-24,5,Facade & finishing,151.0,161.0,10.0,1.0,2.0,129.0,0.0
+R01187,BIP-198,Shymkent,Other,Business,17.0,170.0,2025-09-22,6,Acceptance,30.0,32.0,2.0,2.0,1.0,129.0,0.0
+R01188,BIP-199,Karaganda,Other,Business,15.0,90.0,2022-09-21,1,Foundation,90.0,86.0,-4.0,2.0,2.0,67.0,0.0
+R01189,BIP-199,Karaganda,Other,Business,15.0,90.0,2022-12-20,2,Frame,180.0,196.0,16.0,8.0,1.0,67.0,0.0
+R01190,BIP-199,Karaganda,Other,Business,15.0,90.0,2023-06-18,3,Walls & masonry,140.0,159.0,19.0,8.0,2.0,67.0,0.0
+R01191,BIP-199,Karaganda,Other,Business,15.0,90.0,2023-11-05,4,Networks & utilities,85.0,110.0,25.0,3.0,17.0,67.0,0.0
+R01192,BIP-199,Karaganda,Other,Business,15.0,90.0,2024-01-29,5,Facade & finishing,145.0,157.0,12.0,2.0,0.0,67.0,0.0
+R01193,BIP-199,Karaganda,Other,Business,15.0,90.0,2024-06-22,6,Acceptance,30.0,29.0,-1.0,3.0,0.0,67.0,0.0
+R01194,BIP-200,Aktau,West,Comfort,12.0,72.0,2023-09-13,1,Foundation,84.0,81.0,-3.0,1.0,1.0,160.0,1.0
+R01195,BIP-200,Aktau,West,Comfort,12.0,72.0,2023-12-06,2,Frame,144.0,165.0,21.0,11.0,1.0,160.0,1.0
+R01196,BIP-200,Aktau,West,Comfort,12.0,72.0,2024-04-28,3,Walls & masonry,116.0,143.0,27.0,13.0,1.0,160.0,1.0
+R01197,BIP-200,Aktau,West,Comfort,12.0,72.0,2024-08-22,4,Networks & utilities,82.0,160.0,78.0,2.0,25.0,160.0,1.0
+R01198,BIP-200,Aktau,West,Comfort,12.0,72.0,2024-11-12,5,Facade & finishing,136.0,161.0,25.0,0.0,2.0,160.0,1.0
+R01199,BIP-200,Aktau,West,Comfort,12.0,72.0,2025-03-28,6,Acceptance,30.0,42.0,12.0,3.0,4.0,160.0,1.0
+R01200,BIP-201,Almaty,Other,Economy,17.0,119.0,2022-07-18,1,Foundation,94.0,106.0,12.0,3.0,2.0,237.0,1.0
+R01201,BIP-201,Almaty,Other,Economy,17.0,119.0,2022-10-20,2,Frame,204.0,239.0,35.0,14.0,1.0,237.0,1.0
+R01202,BIP-201,Almaty,Other,Economy,17.0,119.0,2023-05-12,3,Walls & masonry,156.0,229.0,73.0,48.0,0.0,237.0,1.0
+R01203,BIP-201,Almaty,Other,Economy,17.0,119.0,2023-10-15,4,Networks & utilities,87.0,159.0,72.0,0.0,,237.0,1.0
+R01204,BIP-201,Almaty,Other,Economy,17.0,119.0,2024-01-10,5,Facade & finishing,151.0,182.0,31.0,1.0,0.0,237.0,1.0
+R01205,BIP-201,Almaty,Other,Economy,17.0,119.0,2024-06-09,6,Acceptance,30.0,44.0,14.0,0.0,5.0,237.0,1.0
+R01206,BIP-202,Shymkent,Other,Comfort,14.0,126.0,2022-07-29,1,Foundation,88.0,112.0,24.0,0.0,1.0,77.0,0.0
+R01207,BIP-202,Shymkent,Other,Comfort,14.0,126.0,2022-10-25,2,Frame,168.0,182.0,14.0,11.0,2.0,77.0,0.0
+R01208,BIP-202,Shymkent,Other,Comfort,14.0,126.0,2023-04-11,3,Walls & masonry,132.0,143.0,11.0,5.0,1.0,77.0,0.0
+R01209,BIP-202,Shymkent,Other,Comfort,14.0,126.0,2023-08-21,4,Networks & utilities,84.0,93.0,9.0,0.0,5.0,77.0,0.0
+R01210,BIP-202,Shymkent,Other,Comfort,14.0,126.0,2023-11-13,5,Facade & finishing,142.0,154.0,12.0,1.0,0.0,77.0,0.0
+R01211,BIP-202,Shymkent,Other,Comfort,14.0,126.0,2024-04-03,6,Acceptance,30.0,37.0,7.0,0.0,3.0,77.0,0.0
+R01212,BIP-203,Astana,Other,Comfort,16.0,128.0,2023-03-08,1,Foundation,92.0,104.0,12.0,3.0,1.0,199.0,1.0
+R01213,BIP-203,Astana,Other,Comfort,16.0,128.0,2023-06-08,2,Frame,192.0,212.0,20.0,11.0,1.0,199.0,1.0
+R01214,BIP-203,Astana,Other,Comfort,16.0,128.0,2023-12-17,3,Walls & masonry,148.0,205.0,57.0,45.0,0.0,199.0,1.0
+R01215,BIP-203,Astana,Other,Comfort,16.0,128.0,2024-05-13,4,Networks & utilities,86.0,129.0,43.0,,22.0,199.0,1.0
+R01216,BIP-203,Astana,Other,Comfort,16.0,128.0,2024-08-07,5,Facade & finishing,148.0,194.0,46.0,2.0,1.0,199.0,1.0
+R01217,BIP-203,Astana,Other,Comfort,16.0,128.0,2025-01-02,6,Acceptance,30.0,51.0,21.0,0.0,14.0,199.0,1.0
+R01218,BIP-204,Astana,Other,Economy,11.0,99.0,2023-06-07,1,Foundation,82.0,94.0,12.0,3.0,2.0,70.0,0.0
+R01219,BIP-204,Astana,Other,Economy,11.0,99.0,2023-08-28,2,Frame,132.0,138.0,6.0,,1.0,70.0,0.0
+R01220,BIP-204,Astana,Other,Economy,11.0,99.0,2024-01-07,3,Walls & masonry,108.0,139.0,31.0,13.0,1.0,70.0,0.0
+R01221,BIP-204,Astana,Other,Economy,11.0,99.0,2024-04-24,4,Networks & utilities,81.0,99.0,18.0,1.0,7.0,70.0,0.0
+R01222,BIP-204,Astana,Other,Economy,11.0,99.0,2024-07-14,5,Facade & finishing,133.0,132.0,-1.0,0.0,2.0,70.0,0.0
+R01223,BIP-204,Astana,Other,Economy,11.0,99.0,2024-11-24,6,Acceptance,30.0,34.0,4.0,3.0,2.0,70.0,0.0
+R01224,BIP-205,Astana,Other,Comfort,12.0,96.0,2023-04-17,1,Foundation,84.0,95.0,11.0,0.0,0.0,132.0,0.0
+R01225,BIP-205,Astana,Other,Comfort,12.0,96.0,2023-07-10,2,Frame,144.0,151.0,7.0,3.0,,132.0,0.0
+R01226,BIP-205,Astana,Other,Comfort,12.0,96.0,2023-12-01,3,Walls & masonry,116.0,157.0,41.0,24.0,2.0,132.0,0.0
+R01227,BIP-205,Astana,Other,Comfort,12.0,96.0,2024-03-26,4,Networks & utilities,82.0,104.0,22.0,0.0,7.0,132.0,0.0
+R01228,BIP-205,Astana,Other,Comfort,12.0,96.0,2024-06-16,5,Facade & finishing,136.0,163.0,27.0,0.0,1.0,132.0,0.0
+R01229,BIP-205,Astana,Other,Comfort,12.0,96.0,2024-10-30,6,Acceptance,30.0,54.0,24.0,0.0,10.0,132.0,0.0
+R01230,BIP-206,Aktobe,West,Economy,9.0,63.0,2023-01-13,1,Foundation,78.0,82.0,4.0,0.0,2.0,239.0,1.0
+R01231,BIP-206,Aktobe,West,Economy,9.0,63.0,2023-04-01,2,Frame,108.0,132.0,24.0,11.0,2.0,239.0,1.0
+R01232,BIP-206,Aktobe,West,Economy,9.0,63.0,2023-07-18,3,Walls & masonry,92.0,176.0,84.0,62.0,0.0,239.0,1.0
+R01233,BIP-206,Aktobe,West,Economy,9.0,63.0,2023-10-18,4,Networks & utilities,79.0,164.0,85.0,3.0,46.0,239.0,1.0
+R01234,BIP-206,Aktobe,West,Economy,9.0,63.0,2024-01-05,5,Facade & finishing,127.0,148.0,21.0,0.0,0.0,239.0,1.0
+R01235,BIP-206,Aktobe,West,Economy,9.0,63.0,2024-05-11,6,Acceptance,30.0,51.0,21.0,2.0,13.0,239.0,1.0
+R01236,BIP-207,Astana,Other,Comfort,10.0,80.0,2023-05-26,1,Foundation,80.0,79.0,-1.0,2.0,0.0,-3.0,0.0
+R01237,BIP-207,Astana,Other,Comfort,10.0,80.0,2023-08-14,2,Frame,120.0,117.0,-3.0,1.0,2.0,-3.0,0.0
+R01238,BIP-207,Astana,Other,Comfort,10.0,80.0,2023-12-12,3,Walls & masonry,100.0,98.0,-2.0,1.0,2.0,-3.0,0.0
+R01239,BIP-207,Astana,Other,Comfort,10.0,80.0,2024-03-21,4,Networks & utilities,80.0,72.0,-8.0,3.0,0.0,-3.0,0.0
+R01240,BIP-207,Astana,Other,Comfort,10.0,80.0,2024-06-09,5,Facade & finishing,130.0,141.0,11.0,0.0,1.0,-3.0,0.0
+R01241,BIP-207,Astana,Other,Comfort,10.0,80.0,2024-10-17,6,Acceptance,30.0,30.0,0.0,2.0,2.0,-3.0,0.0
+R01242,BIP-208,Shymkent,Other,Comfort,14.0,98.0,2023-11-26,1,Foundation,88.0,91.0,3.0,3.0,1.0,24.0,0.0
+R01243,BIP-208,Shymkent,Other,Comfort,14.0,98.0,2024-02-22,2,Frame,168.0,170.0,2.0,1.0,2.0,24.0,0.0
+R01244,BIP-208,Shymkent,Other,Comfort,14.0,98.0,2024-08-08,3,Walls & masonry,132.0,136.0,4.0,2.0,1.0,24.0,0.0
+R01245,BIP-208,Shymkent,Other,Comfort,14.0,98.0,2024-12-18,4,Networks & utilities,84.0,87.0,3.0,1.0,2.0,24.0,0.0
+R01246,BIP-208,Shymkent,Other,Comfort,14.0,98.0,2025-03-12,5,Facade & finishing,142.0,146.0,4.0,1.0,1.0,24.0,0.0
+R01247,BIP-208,Shymkent,Other,Comfort,14.0,98.0,2025-08-01,6,Acceptance,30.0,38.0,8.0,2.0,3.0,24.0,0.0
+R01248,BIP-209,Astana,Other,Comfort,17.0,136.0,2023-04-27,1,Foundation,94.0,94.0,0.0,0.0,0.0,3.0,0.0
+R01249,BIP-209,Astana,Other,Comfort,17.0,136.0,2023-07-30,2,Frame,204.0,197.0,-7.0,1.0,0.0,3.0,0.0
+R01250,BIP-209,Astana,Other,Comfort,17.0,136.0,2024-02-19,3,Walls & masonry,156.0,164.0,8.0,4.0,1.0,3.0,0.0
+R01251,BIP-209,Astana,Other,Comfort,17.0,136.0,2024-07-24,4,Networks & utilities,87.0,89.0,2.0,0.0,1.0,3.0,0.0
+R01252,BIP-209,Astana,Other,Comfort,17.0,136.0,2024-10-19,5,Facade & finishing,151.0,155.0,4.0,1.0,1.0,3.0,0.0
+R01253,BIP-209,Astana,Other,Comfort,17.0,136.0,2025-03-19,6,Acceptance,30.0,26.0,-4.0,2.0,1.0,3.0,0.0
+R01254,BIP-210,Astana,Other,Economy,18.0,180.0,2022-09-11,1,Foundation,96.0,96.0,0.0,2.0,1.0,10.0,0.0
+R01255,BIP-210,Astana,Other,Economy,18.0,180.0,2022-12-16,2,Frame,216.0,213.0,-3.0,3.0,0.0,10.0,0.0
+R01256,BIP-210,Astana,Other,Economy,18.0,180.0,2023-07-20,3,Walls & masonry,164.0,175.0,11.0,,1.0,10.0,0.0
+R01257,BIP-210,Astana,Other,Economy,18.0,180.0,2023-12-31,4,Networks & utilities,88.0,90.0,2.0,2.0,,10.0,0.0
+R01258,BIP-210,Astana,Other,Economy,18.0,180.0,2024-03-28,5,Facade & finishing,154.0,151.0,-3.0,0.0,0.0,10.0,0.0
+R01259,BIP-210,Astana,Other,Economy,18.0,180.0,2024-08-29,6,Acceptance,30.0,33.0,3.0,2.0,1.0,10.0,0.0
+R01260,BIP-211,Aktau,West,Economy,19.0,114.0,2022-12-26,1,Foundation,98.0,104.0,6.0,1.0,2.0,228.0,1.0
+R01261,BIP-211,Aktau,West,Economy,19.0,114.0,2023-04-03,2,Frame,228.0,254.0,26.0,17.0,1.0,228.0,1.0
+R01262,BIP-211,Aktau,West,Economy,19.0,114.0,2023-11-17,3,Walls & masonry,172.0,206.0,34.0,26.0,2.0,228.0,1.0
+R01263,BIP-211,Aktau,West,Economy,19.0,114.0,2024-05-07,4,Networks & utilities,89.0,155.0,66.0,0.0,32.0,228.0,1.0
+R01264,BIP-211,Aktau,West,Economy,19.0,114.0,2024-08-04,5,Facade & finishing,157.0,191.0,34.0,2.0,0.0,228.0,1.0
+R01265,BIP-211,Aktau,West,Economy,19.0,114.0,2025-01-08,6,Acceptance,30.0,92.0,62.0,3.0,22.0,228.0,1.0
+R01266,BIP-212,Astana,Other,Comfort,20.0,160.0,2024-01-16,1,Foundation,100.0,117.0,17.0,0.0,2.0,129.0,0.0
+R01267,BIP-212,Astana,Other,Comfort,20.0,160.0,2024-04-25,2,Frame,240.0,249.0,9.0,6.0,2.0,129.0,0.0
+R01268,BIP-212,Astana,Other,Comfort,20.0,160.0,2024-12-21,3,Walls & masonry,180.0,210.0,30.0,18.0,,129.0,0.0
+R01269,BIP-212,Astana,Other,Comfort,20.0,160.0,2025-06-19,4,Networks & utilities,90.0,142.0,52.0,2.0,24.0,129.0,0.0
+R01270,BIP-212,Astana,Other,Comfort,20.0,160.0,2025-09-17,5,Facade & finishing,160.0,177.0,17.0,0.0,0.0,129.0,0.0
+R01271,BIP-212,Astana,Other,Comfort,20.0,160.0,2026-02-24,6,Acceptance,30.0,34.0,4.0,1.0,2.0,129.0,0.0
+R01272,BIP-213,Shymkent,Other,Comfort,14.0,84.0,2023-10-14,1,Foundation,88.0,86.0,-2.0,0.0,2.0,-18.0,0.0
+R01273,BIP-213,Shymkent,Other,Comfort,14.0,84.0,2024-01-10,2,Frame,168.0,158.0,-10.0,2.0,0.0,-18.0,0.0
+R01274,BIP-213,Shymkent,Other,Comfort,14.0,84.0,2024-06-26,3,Walls & masonry,132.0,145.0,13.0,5.0,0.0,-18.0,0.0
+R01275,BIP-213,Shymkent,Other,Comfort,14.0,84.0,2024-11-05,4,Networks & utilities,84.0,74.0,-10.0,,0.0,-18.0,0.0
+R01276,BIP-213,Shymkent,Other,Comfort,14.0,84.0,2025-01-28,5,Facade & finishing,142.0,139.0,-3.0,2.0,2.0,-18.0,0.0
+R01277,BIP-213,Shymkent,Other,Comfort,14.0,84.0,2025-06-19,6,Acceptance,30.0,24.0,-6.0,3.0,1.0,-18.0,0.0
+R01278,BIP-214,Karaganda,Other,Business,14.0,126.0,2022-07-17,1,Foundation,88.0,113.0,25.0,3.0,1.0,129.0,0.0
+R01279,BIP-214,Karaganda,Other,Business,14.0,126.0,2022-10-13,2,Frame,168.0,182.0,14.0,11.0,2.0,129.0,0.0
+R01280,BIP-214,Karaganda,Other,Business,14.0,126.0,2023-03-30,3,Walls & masonry,132.0,175.0,43.0,33.0,0.0,129.0,0.0
+R01281,BIP-214,Karaganda,Other,Business,14.0,126.0,2023-08-09,4,Networks & utilities,84.0,113.0,29.0,2.0,15.0,129.0,0.0
+R01282,BIP-214,Karaganda,Other,Business,14.0,126.0,2023-11-01,5,Facade & finishing,142.0,159.0,17.0,1.0,1.0,129.0,0.0
+R01283,BIP-214,Karaganda,Other,Business,14.0,126.0,2024-03-22,6,Acceptance,30.0,31.0,1.0,0.0,1.0,129.0,0.0
+R01284,BIP-215,Almaty,Other,Business,14.0,84.0,2022-09-03,1,Foundation,88.0,90.0,2.0,1.0,0.0,38.0,0.0
+R01285,BIP-215,Almaty,Other,Business,14.0,84.0,2022-11-30,2,Frame,168.0,170.0,2.0,1.0,0.0,38.0,0.0
+R01286,BIP-215,Almaty,Other,Business,14.0,84.0,2023-05-17,3,Walls & masonry,132.0,137.0,5.0,2.0,0.0,38.0,0.0
+R01287,BIP-215,Almaty,Other,Business,14.0,84.0,2023-09-26,4,Networks & utilities,84.0,93.0,9.0,1.0,6.0,38.0,0.0
+R01288,BIP-215,Almaty,Other,Business,14.0,84.0,2023-12-19,5,Facade & finishing,142.0,157.0,15.0,0.0,2.0,38.0,0.0
+R01289,BIP-215,Almaty,Other,Business,14.0,84.0,2024-05-09,6,Acceptance,30.0,35.0,5.0,0.0,2.0,38.0,0.0
+R01290,BIP-216,Almaty,Other,Comfort,15.0,150.0,2022-08-16,1,Foundation,90.0,94.0,4.0,1.0,2.0,328.0,1.0
+R01291,BIP-216,Almaty,Other,Comfort,15.0,150.0,2022-11-14,2,Frame,180.0,240.0,60.0,30.0,0.0,328.0,1.0
+R01292,BIP-216,Almaty,Other,Comfort,15.0,150.0,2023-05-13,3,Walls & masonry,140.0,297.0,157.0,86.0,1.0,328.0,1.0
+R01293,BIP-216,Almaty,Other,Comfort,15.0,150.0,2023-09-30,4,Networks & utilities,85.0,119.0,34.0,2.0,22.0,328.0,1.0
+R01294,BIP-216,Almaty,Other,Comfort,15.0,150.0,2023-12-24,5,Facade & finishing,145.0,193.0,48.0,2.0,0.0,328.0,1.0
+R01295,BIP-216,Almaty,Other,Comfort,15.0,150.0,2024-05-17,6,Acceptance,30.0,55.0,25.0,0.0,8.0,328.0,1.0
+R01296,BIP-217,Atyrau,West,Comfort,14.0,126.0,2022-11-19,1,Foundation,88.0,118.0,30.0,3.0,2.0,326.0,1.0
+R01297,BIP-217,Atyrau,West,Comfort,14.0,126.0,2023-02-15,2,Frame,168.0,228.0,60.0,29.0,0.0,326.0,1.0
+R01298,BIP-217,Atyrau,West,Comfort,14.0,126.0,2023-08-02,3,Walls & masonry,132.0,269.0,137.0,78.0,1.0,326.0,1.0
+R01299,BIP-217,Atyrau,West,Comfort,14.0,126.0,2023-12-12,4,Networks & utilities,84.0,124.0,40.0,0.0,27.0,326.0,1.0
+R01300,BIP-217,Atyrau,West,Comfort,14.0,126.0,2024-03-05,5,Facade & finishing,142.0,156.0,14.0,0.0,0.0,326.0,1.0
+R01301,BIP-217,Atyrau,West,Comfort,14.0,126.0,2024-07-25,6,Acceptance,30.0,75.0,45.0,2.0,17.0,326.0,1.0
+R01302,BIP-218,Atyrau,West,Economy,10.0,90.0,2023-02-12,1,Foundation,80.0,99.0,19.0,0.0,2.0,102.0,0.0
+R01303,BIP-218,Atyrau,West,Economy,10.0,90.0,2023-05-03,2,Frame,120.0,129.0,9.0,5.0,,102.0,0.0
+R01304,BIP-218,Atyrau,West,Economy,10.0,90.0,2023-08-31,3,Walls & masonry,100.0,132.0,32.0,14.0,0.0,102.0,0.0
+R01305,BIP-218,Atyrau,West,Economy,10.0,90.0,2023-12-09,4,Networks & utilities,80.0,110.0,30.0,3.0,13.0,102.0,0.0
+R01306,BIP-218,Atyrau,West,Economy,10.0,90.0,2024-02-27,5,Facade & finishing,130.0,139.0,9.0,1.0,1.0,102.0,0.0
+R01307,BIP-218,Atyrau,West,Economy,10.0,90.0,2024-07-06,6,Acceptance,30.0,33.0,3.0,0.0,2.0,102.0,0.0
+R01308,BIP-219,Astana,Other,Economy,17.0,102.0,2023-05-26,1,Foundation,94.0,92.0,-2.0,1.0,0.0,27.0,0.0
+R01309,BIP-219,Astana,Other,Economy,17.0,102.0,2023-08-28,2,Frame,204.0,210.0,6.0,4.0,0.0,27.0,0.0
+R01310,BIP-219,Astana,Other,Economy,17.0,102.0,2024-03-19,3,Walls & masonry,156.0,166.0,10.0,6.0,1.0,27.0,0.0
+R01311,BIP-219,Astana,Other,Economy,17.0,102.0,2024-08-22,4,Networks & utilities,87.0,98.0,11.0,2.0,6.0,27.0,0.0
+R01312,BIP-219,Astana,Other,Economy,17.0,102.0,2024-11-17,5,Facade & finishing,151.0,154.0,3.0,0.0,2.0,27.0,0.0
+R01313,BIP-219,Astana,Other,Economy,17.0,102.0,2025-04-17,6,Acceptance,30.0,29.0,-1.0,2.0,2.0,27.0,0.0
+R01314,BIP-220,Shymkent,Other,Business,10.0,60.0,2022-12-10,1,Foundation,80.0,101.0,21.0,3.0,1.0,8.0,0.0
+R01315,BIP-220,Shymkent,Other,Business,10.0,60.0,2023-02-28,2,Frame,120.0,115.0,-5.0,1.0,0.0,8.0,0.0
+R01316,BIP-220,Shymkent,Other,Business,10.0,60.0,2023-06-28,3,Walls & masonry,100.0,103.0,3.0,1.0,2.0,8.0,0.0
+R01317,BIP-220,Shymkent,Other,Business,10.0,60.0,2023-10-06,4,Networks & utilities,80.0,70.0,-10.0,1.0,2.0,8.0,0.0
+R01318,BIP-220,Shymkent,Other,Business,10.0,60.0,2023-12-25,5,Facade & finishing,130.0,128.0,-2.0,1.0,0.0,8.0,0.0
+R01319,BIP-220,Shymkent,Other,Business,10.0,60.0,2024-05-03,6,Acceptance,30.0,31.0,1.0,,1.0,8.0,0.0
+R01320,BIP-221,Karaganda,Other,Comfort,18.0,108.0,2023-11-16,1,Foundation,96.0,95.0,-1.0,1.0,0.0,138.0,0.0
+R01321,BIP-221,Karaganda,Other,Comfort,18.0,108.0,2024-02-20,2,Frame,216.0,243.0,27.0,17.0,,138.0,0.0
+R01322,BIP-221,Karaganda,Other,Comfort,18.0,108.0,2024-09-23,3,Walls & masonry,164.0,218.0,54.0,28.0,2.0,138.0,0.0
+R01323,BIP-221,Karaganda,Other,Comfort,18.0,108.0,2025-03-06,4,Networks & utilities,88.0,121.0,33.0,0.0,22.0,138.0,0.0
+R01324,BIP-221,Karaganda,Other,Comfort,18.0,108.0,2025-06-02,5,Facade & finishing,154.0,168.0,14.0,3.0,0.0,138.0,0.0
+R01325,BIP-221,Karaganda,Other,Comfort,18.0,108.0,2025-11-03,6,Acceptance,30.0,41.0,11.0,1.0,4.0,138.0,0.0
+R01326,BIP-222,Astana,Other,Comfort,19.0,152.0,2022-07-22,1,Foundation,98.0,130.0,32.0,0.0,0.0,449.0,1.0
+R01327,BIP-222,Astana,Other,Comfort,19.0,152.0,2022-10-28,2,Frame,228.0,288.0,60.0,27.0,2.0,449.0,1.0
+R01328,BIP-222,Astana,Other,Comfort,19.0,152.0,2023-06-13,3,Walls & masonry,172.0,377.0,205.0,98.0,2.0,449.0,1.0
+R01329,BIP-222,Astana,Other,Comfort,19.0,152.0,2023-12-02,4,Networks & utilities,89.0,154.0,65.0,0.0,,449.0,1.0
+R01330,BIP-222,Astana,Other,Comfort,19.0,152.0,2024-02-29,5,Facade & finishing,157.0,231.0,74.0,3.0,1.0,449.0,1.0
+R01331,BIP-222,Astana,Other,Comfort,19.0,152.0,2024-08-04,6,Acceptance,30.0,43.0,13.0,0.0,6.0,449.0,1.0
+R01332,BIP-223,Astana,Other,Economy,13.0,130.0,2022-12-22,1,Foundation,86.0,106.0,20.0,3.0,0.0,186.0,1.0
+R01333,BIP-223,Astana,Other,Economy,13.0,130.0,2023-03-18,2,Frame,156.0,174.0,18.0,9.0,1.0,186.0,1.0
+R01334,BIP-223,Astana,Other,Economy,13.0,130.0,2023-08-21,3,Walls & masonry,124.0,157.0,33.0,19.0,2.0,186.0,1.0
+R01335,BIP-223,Astana,Other,Economy,13.0,130.0,2023-12-23,4,Networks & utilities,83.0,139.0,56.0,1.0,39.0,186.0,1.0
+R01336,BIP-223,Astana,Other,Economy,13.0,130.0,2024-03-15,5,Facade & finishing,139.0,186.0,47.0,2.0,1.0,186.0,1.0
+R01337,BIP-223,Astana,Other,Economy,13.0,130.0,2024-08-01,6,Acceptance,30.0,42.0,12.0,0.0,8.0,186.0,1.0
+R01338,BIP-224,Almaty,Other,Comfort,19.0,114.0,2022-07-08,1,Foundation,98.0,98.0,0.0,1.0,1.0,0.0,0.0
+R01339,BIP-224,Almaty,Other,Comfort,19.0,114.0,2022-10-14,2,Frame,228.0,224.0,-4.0,0.0,0.0,0.0,0.0
+R01340,BIP-224,Almaty,Other,Comfort,19.0,114.0,2023-05-30,3,Walls & masonry,172.0,169.0,-3.0,2.0,0.0,0.0,0.0
+R01341,BIP-224,Almaty,Other,Comfort,19.0,114.0,2023-11-18,4,Networks & utilities,89.0,89.0,0.0,2.0,0.0,0.0,0.0
+R01342,BIP-224,Almaty,Other,Comfort,19.0,114.0,2024-02-15,5,Facade & finishing,157.0,161.0,4.0,3.0,1.0,0.0,0.0
+R01343,BIP-224,Almaty,Other,Comfort,19.0,114.0,2024-07-21,6,Acceptance,30.0,33.0,3.0,1.0,1.0,0.0,0.0
+R01344,BIP-225,Shymkent,Other,Comfort,15.0,150.0,2023-03-10,1,Foundation,90.0,96.0,6.0,1.0,0.0,20.0,0.0
+R01345,BIP-225,Shymkent,Other,Comfort,15.0,150.0,2023-06-08,2,Frame,180.0,180.0,0.0,0.0,0.0,20.0,0.0
+R01346,BIP-225,Shymkent,Other,Comfort,15.0,150.0,2023-12-05,3,Walls & masonry,140.0,148.0,8.0,4.0,0.0,20.0,0.0
+R01347,BIP-225,Shymkent,Other,Comfort,15.0,150.0,2024-04-23,4,Networks & utilities,85.0,88.0,3.0,0.0,2.0,20.0,0.0
+R01348,BIP-225,Shymkent,Other,Comfort,15.0,150.0,2024-07-17,5,Facade & finishing,145.0,145.0,0.0,2.0,,20.0,0.0
+R01349,BIP-225,Shymkent,Other,Comfort,15.0,150.0,2024-12-09,6,Acceptance,30.0,33.0,3.0,1.0,2.0,20.0,0.0
+R01350,BIP-226,Atyrau,West,Business,13.0,117.0,2023-02-12,1,Foundation,86.0,87.0,1.0,1.0,2.0,3.0,0.0
+R01351,BIP-226,Atyrau,West,Business,13.0,117.0,2023-05-09,2,Frame,156.0,150.0,-6.0,1.0,2.0,3.0,0.0
+R01352,BIP-226,Atyrau,West,Business,13.0,117.0,2023-10-12,3,Walls & masonry,124.0,125.0,1.0,1.0,1.0,3.0,0.0
+R01353,BIP-226,Atyrau,West,Business,13.0,117.0,2024-02-13,4,Networks & utilities,83.0,84.0,1.0,3.0,1.0,3.0,0.0
+R01354,BIP-226,Atyrau,West,Business,13.0,117.0,2024-05-06,5,Facade & finishing,139.0,140.0,1.0,2.0,2.0,3.0,0.0
+R01355,BIP-226,Atyrau,West,Business,13.0,117.0,2024-09-22,6,Acceptance,30.0,35.0,5.0,2.0,3.0,3.0,0.0
+R01356,BIP-227,Almaty,Other,Comfort,9.0,81.0,2023-05-30,1,Foundation,78.0,81.0,3.0,2.0,2.0,4.0,0.0
+R01357,BIP-227,Almaty,Other,Comfort,9.0,81.0,2023-08-16,2,Frame,108.0,109.0,1.0,0.0,0.0,4.0,0.0
+R01358,BIP-227,Almaty,Other,Comfort,9.0,81.0,2023-12-02,3,Walls & masonry,92.0,93.0,1.0,0.0,2.0,4.0,0.0
+R01359,BIP-227,Almaty,Other,Comfort,9.0,81.0,2024-03-03,4,Networks & utilities,79.0,77.0,-2.0,1.0,0.0,4.0,0.0
+R01360,BIP-227,Almaty,Other,Comfort,9.0,81.0,2024-05-21,5,Facade & finishing,127.0,130.0,3.0,1.0,2.0,4.0,0.0
+R01361,BIP-227,Almaty,Other,Comfort,9.0,81.0,2024-09-25,6,Acceptance,30.0,28.0,-2.0,1.0,2.0,4.0,0.0
+R01362,BIP-228,Shymkent,Other,Business,14.0,140.0,2022-07-10,1,Foundation,88.0,88.0,0.0,1.0,2.0,81.0,0.0
+R01363,BIP-228,Shymkent,Other,Business,14.0,140.0,2022-10-06,2,Frame,168.0,180.0,12.0,8.0,0.0,81.0,0.0
+R01364,BIP-228,Shymkent,Other,Business,14.0,140.0,2023-03-23,3,Walls & masonry,132.0,165.0,33.0,18.0,2.0,81.0,0.0
+R01365,BIP-228,Shymkent,Other,Business,14.0,140.0,2023-08-02,4,Networks & utilities,84.0,98.0,14.0,0.0,8.0,81.0,0.0
+R01366,BIP-228,Shymkent,Other,Business,14.0,140.0,2023-10-25,5,Facade & finishing,142.0,142.0,0.0,0.0,2.0,81.0,0.0
+R01367,BIP-228,Shymkent,Other,Business,14.0,140.0,2024-03-15,6,Acceptance,30.0,52.0,22.0,3.0,10.0,81.0,0.0
+R01368,BIP-229,Astana,Other,Business,15.0,120.0,2022-08-23,1,Foundation,90.0,93.0,3.0,2.0,0.0,2.0,0.0
+R01369,BIP-229,Astana,Other,Business,15.0,120.0,2022-11-21,2,Frame,180.0,180.0,0.0,1.0,0.0,2.0,0.0
+R01370,BIP-229,Astana,Other,Business,15.0,120.0,2023-05-20,3,Walls & masonry,140.0,144.0,4.0,3.0,2.0,2.0,0.0
+R01371,BIP-229,Astana,Other,Business,15.0,120.0,2023-10-07,4,Networks & utilities,85.0,83.0,-2.0,3.0,2.0,2.0,0.0
+R01372,BIP-229,Astana,Other,Business,15.0,120.0,2023-12-31,5,Facade & finishing,145.0,143.0,-2.0,3.0,2.0,2.0,0.0
+R01373,BIP-229,Astana,Other,Business,15.0,120.0,2024-05-24,6,Acceptance,30.0,29.0,-1.0,1.0,2.0,2.0,0.0
+R01374,BIP-230,Astana,Other,Business,13.0,78.0,2023-12-12,1,Foundation,86.0,81.0,-5.0,1.0,2.0,-14.0,0.0
+R01375,BIP-230,Astana,Other,Business,13.0,78.0,2024-03-07,2,Frame,156.0,148.0,-8.0,0.0,1.0,-14.0,0.0
+R01376,BIP-230,Astana,Other,Business,13.0,78.0,2024-08-10,3,Walls & masonry,124.0,135.0,11.0,8.0,2.0,-14.0,0.0
+R01377,BIP-230,Astana,Other,Business,13.0,78.0,2024-12-12,4,Networks & utilities,83.0,84.0,1.0,2.0,1.0,-14.0,0.0
+R01378,BIP-230,Astana,Other,Business,13.0,78.0,2025-03-05,5,Facade & finishing,139.0,129.0,-10.0,3.0,1.0,-14.0,0.0
+R01379,BIP-230,Astana,Other,Business,13.0,78.0,2025-07-22,6,Acceptance,30.0,27.0,-3.0,2.0,2.0,-14.0,0.0
+R01380,BIP-231,Astana,Other,Comfort,10.0,90.0,2022-11-03,1,Foundation,80.0,82.0,2.0,1.0,1.0,21.0,0.0
+R01381,BIP-231,Astana,Other,Comfort,10.0,90.0,2023-01-22,2,Frame,120.0,116.0,-4.0,3.0,0.0,21.0,0.0
+R01382,BIP-231,Astana,Other,Comfort,10.0,90.0,2023-05-22,3,Walls & masonry,100.0,111.0,11.0,6.0,0.0,21.0,0.0
+R01383,BIP-231,Astana,Other,Comfort,10.0,90.0,2023-08-30,4,Networks & utilities,80.0,92.0,12.0,3.0,8.0,21.0,0.0
+R01384,BIP-231,Astana,Other,Comfort,10.0,90.0,2023-11-18,5,Facade & finishing,130.0,131.0,1.0,2.0,0.0,21.0,0.0
+R01385,BIP-231,Astana,Other,Comfort,10.0,90.0,2024-03-27,6,Acceptance,30.0,29.0,-1.0,1.0,2.0,21.0,0.0
+R01386,BIP-232,Karaganda,Other,Comfort,19.0,152.0,2024-01-04,1,Foundation,98.0,90.0,-8.0,2.0,2.0,-22.0,0.0
+R01387,BIP-232,Karaganda,Other,Comfort,19.0,152.0,2024-04-11,2,Frame,228.0,231.0,3.0,1.0,0.0,-22.0,0.0
+R01388,BIP-232,Karaganda,Other,Comfort,19.0,152.0,2024-11-25,3,Walls & masonry,172.0,170.0,-2.0,1.0,0.0,-22.0,0.0
+R01389,BIP-232,Karaganda,Other,Comfort,19.0,152.0,2025-05-16,4,Networks & utilities,89.0,82.0,-7.0,0.0,2.0,-22.0,0.0
+R01390,BIP-232,Karaganda,Other,Comfort,19.0,152.0,2025-08-13,5,Facade & finishing,157.0,147.0,-10.0,3.0,1.0,-22.0,0.0
+R01391,BIP-232,Karaganda,Other,Comfort,19.0,152.0,2026-01-17,6,Acceptance,30.0,32.0,2.0,1.0,1.0,-22.0,0.0
+R01392,BIP-233,Shymkent,Other,Comfort,16.0,144.0,2024-01-23,1,Foundation,92.0,106.0,14.0,3.0,1.0,106.0,0.0
+R01393,BIP-233,Shymkent,Other,Comfort,16.0,144.0,2024-04-24,2,Frame,192.0,207.0,15.0,9.0,2.0,106.0,0.0
+R01394,BIP-233,Shymkent,Other,Comfort,16.0,144.0,2024-11-02,3,Walls & masonry,148.0,183.0,35.0,19.0,1.0,106.0,0.0
+R01395,BIP-233,Shymkent,Other,Comfort,16.0,144.0,2025-03-30,4,Networks & utilities,86.0,106.0,20.0,2.0,8.0,106.0,0.0
+R01396,BIP-233,Shymkent,Other,Comfort,16.0,144.0,2025-06-24,5,Facade & finishing,148.0,165.0,17.0,2.0,0.0,106.0,0.0
+R01397,BIP-233,Shymkent,Other,Comfort,16.0,144.0,2025-11-19,6,Acceptance,30.0,35.0,5.0,,2.0,106.0,0.0
+R01398,BIP-234,Astana,Other,Business,19.0,114.0,2022-12-12,1,Foundation,98.0,98.0,0.0,1.0,0.0,-5.0,0.0
+R01399,BIP-234,Astana,Other,Business,19.0,114.0,2023-03-20,2,Frame,228.0,220.0,-8.0,2.0,0.0,-5.0,0.0
+R01400,BIP-234,Astana,Other,Business,19.0,114.0,2023-11-03,3,Walls & masonry,172.0,162.0,-10.0,3.0,0.0,-5.0,0.0
+R01401,BIP-234,Astana,Other,Business,19.0,114.0,2024-04-23,4,Networks & utilities,89.0,88.0,-1.0,2.0,,-5.0,0.0
+R01402,BIP-234,Astana,Other,Business,19.0,114.0,2024-07-21,5,Facade & finishing,157.0,155.0,-2.0,2.0,0.0,-5.0,0.0
+R01403,BIP-234,Astana,Other,Business,19.0,114.0,2024-12-25,6,Acceptance,30.0,46.0,16.0,2.0,6.0,-5.0,0.0
+R01404,BIP-235,Atyrau,West,Comfort,19.0,171.0,2023-01-16,1,Foundation,98.0,105.0,7.0,3.0,0.0,14.0,0.0
+R01405,BIP-235,Atyrau,West,Comfort,19.0,171.0,2023-04-24,2,Frame,228.0,229.0,1.0,0.0,2.0,14.0,0.0
+R01406,BIP-235,Atyrau,West,Comfort,19.0,171.0,2023-12-08,3,Walls & masonry,172.0,183.0,11.0,5.0,1.0,14.0,0.0
+R01407,BIP-235,Atyrau,West,Comfort,19.0,171.0,2024-05-28,4,Networks & utilities,89.0,85.0,-4.0,3.0,0.0,14.0,0.0
+R01408,BIP-235,Atyrau,West,Comfort,19.0,171.0,2024-08-25,5,Facade & finishing,157.0,152.0,-5.0,1.0,1.0,14.0,0.0
+R01409,BIP-235,Atyrau,West,Comfort,19.0,171.0,2025-01-29,6,Acceptance,30.0,34.0,4.0,1.0,3.0,14.0,0.0
+R01410,BIP-236,Almaty,Other,Business,12.0,84.0,2022-11-11,1,Foundation,84.0,83.0,-1.0,3.0,,1.0,0.0
+R01411,BIP-236,Almaty,Other,Business,12.0,84.0,2023-02-03,2,Frame,144.0,142.0,-2.0,2.0,2.0,1.0,0.0
+R01412,BIP-236,Almaty,Other,Business,12.0,84.0,2023-06-27,3,Walls & masonry,116.0,128.0,12.0,9.0,1.0,1.0,0.0
+R01413,BIP-236,Almaty,Other,Business,12.0,84.0,2023-10-21,4,Networks & utilities,82.0,73.0,-9.0,0.0,0.0,1.0,0.0
+R01414,BIP-236,Almaty,Other,Business,12.0,84.0,2024-01-11,5,Facade & finishing,136.0,140.0,4.0,0.0,2.0,1.0,0.0
+R01415,BIP-236,Almaty,Other,Business,12.0,84.0,2024-05-26,6,Acceptance,30.0,27.0,-3.0,0.0,0.0,1.0,0.0
+R01416,BIP-237,Astana,Other,Business,9.0,72.0,2023-06-13,1,Foundation,78.0,76.0,-2.0,,1.0,33.0,0.0
+R01417,BIP-237,Astana,Other,Business,9.0,72.0,2023-08-30,2,Frame,108.0,111.0,3.0,2.0,0.0,33.0,0.0
+R01418,BIP-237,Astana,Other,Business,9.0,72.0,2023-12-16,3,Walls & masonry,92.0,102.0,10.0,6.0,1.0,33.0,0.0
+R01419,BIP-237,Astana,Other,Business,9.0,72.0,2024-03-17,4,Networks & utilities,79.0,84.0,5.0,1.0,3.0,33.0,0.0
+R01420,BIP-237,Astana,Other,Business,9.0,72.0,2024-06-04,5,Facade & finishing,127.0,135.0,8.0,,0.0,33.0,0.0
+R01421,BIP-237,Astana,Other,Business,9.0,72.0,2024-10-09,6,Acceptance,30.0,39.0,9.0,0.0,6.0,33.0,0.0
+R01422,BIP-238,Astana,Other,Comfort,19.0,114.0,2023-06-27,1,Foundation,98.0,105.0,7.0,2.0,,113.0,0.0
+R01423,BIP-238,Astana,Other,Comfort,19.0,114.0,2023-10-03,2,Frame,228.0,269.0,41.0,30.0,0.0,113.0,0.0
+R01424,BIP-238,Astana,Other,Comfort,19.0,114.0,2024-05-18,3,Walls & masonry,172.0,204.0,32.0,13.0,1.0,113.0,0.0
+R01425,BIP-238,Astana,Other,Comfort,19.0,114.0,2024-11-06,4,Networks & utilities,89.0,101.0,12.0,1.0,8.0,113.0,0.0
+R01426,BIP-238,Astana,Other,Comfort,19.0,114.0,2025-02-03,5,Facade & finishing,157.0,167.0,10.0,0.0,0.0,113.0,0.0
+R01427,BIP-238,Astana,Other,Comfort,19.0,114.0,2025-07-10,6,Acceptance,30.0,41.0,11.0,1.0,5.0,113.0,0.0
+R01428,BIP-239,Astana,Other,Economy,16.0,160.0,2023-05-01,1,Foundation,92.0,100.0,8.0,2.0,2.0,-9.0,0.0
+R01429,BIP-239,Astana,Other,Economy,16.0,160.0,2023-08-01,2,Frame,192.0,187.0,-5.0,1.0,1.0,-9.0,0.0
+R01430,BIP-239,Astana,Other,Economy,16.0,160.0,2024-02-09,3,Walls & masonry,148.0,144.0,-4.0,3.0,1.0,-9.0,0.0
+R01431,BIP-239,Astana,Other,Economy,16.0,160.0,2024-07-06,4,Networks & utilities,86.0,86.0,0.0,0.0,0.0,-9.0,0.0
+R01432,BIP-239,Astana,Other,Economy,16.0,160.0,2024-09-30,5,Facade & finishing,148.0,143.0,-5.0,0.0,0.0,-9.0,0.0
+R01433,BIP-239,Astana,Other,Economy,16.0,160.0,2025-02-25,6,Acceptance,30.0,27.0,-3.0,0.0,0.0,-9.0,0.0
+R01434,BIP-240,Karaganda,Other,Business,18.0,180.0,2023-02-07,1,Foundation,96.0,102.0,6.0,3.0,0.0,50.0,0.0
+R01435,BIP-240,Karaganda,Other,Business,18.0,180.0,2023-05-14,2,Frame,216.0,228.0,12.0,6.0,0.0,50.0,0.0
+R01436,BIP-240,Karaganda,Other,Business,18.0,180.0,2023-12-16,3,Walls & masonry,164.0,173.0,9.0,7.0,1.0,50.0,0.0
+R01437,BIP-240,Karaganda,Other,Business,18.0,180.0,2024-05-28,4,Networks & utilities,88.0,96.0,8.0,3.0,4.0,50.0,0.0
+R01438,BIP-240,Karaganda,Other,Business,18.0,180.0,2024-08-24,5,Facade & finishing,154.0,163.0,9.0,3.0,0.0,50.0,0.0
+R01439,BIP-240,Karaganda,Other,Business,18.0,180.0,2025-01-25,6,Acceptance,30.0,36.0,6.0,1.0,2.0,50.0,0.0
+R01440,BIP-241,Atyrau,West,Comfort,11.0,99.0,2024-01-06,1,Foundation,82.0,91.0,9.0,1.0,2.0,15.0,0.0
+R01441,BIP-241,Atyrau,West,Comfort,11.0,99.0,2024-03-28,2,Frame,132.0,131.0,-1.0,1.0,0.0,15.0,0.0
+R01442,BIP-241,Atyrau,West,Comfort,11.0,99.0,2024-08-07,3,Walls & masonry,108.0,113.0,5.0,3.0,2.0,15.0,0.0
+R01443,BIP-241,Atyrau,West,Comfort,11.0,99.0,2024-11-23,4,Networks & utilities,81.0,83.0,2.0,0.0,1.0,15.0,0.0
+R01444,BIP-241,Atyrau,West,Comfort,11.0,99.0,2025-02-12,5,Facade & finishing,133.0,125.0,-8.0,1.0,,15.0,0.0
+R01445,BIP-241,Atyrau,West,Comfort,11.0,99.0,2025-06-25,6,Acceptance,30.0,38.0,8.0,2.0,5.0,15.0,0.0
